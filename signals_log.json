@@ -3,6 +3,22 @@
   "check_candles": 24,
   "signals": [
     {
+      "id": "ETHUSDT|60|1795935600000|SHORT",
+      "ts": 1795939680,
+      "candle": 1795935600000,
+      "symbol": "ETHUSDT",
+      "side": "SHORT",
+      "entry": 1647.72,
+      "tp": 1630.2575,
+      "sl": 1658.1975,
+      "votes": {
+        "long": 3,
+        "short": 10,
+        "neutral": 21
+      },
+      "outcome": null
+    },
+    {
       "id": "ARBUSDT|60|1795928400000|LONG",
       "ts": 1795932429,
       "candle": 1795928400000,
@@ -5458,14 +5474,20 @@
       "outcome_candle": 1795366800000
     }
   ],
-  "updated_at": "2026-11-29 10:53:03",
+  "updated_at": "2026-11-29 11:08:16",
   "stats": {
-    "total": 292,
-    "pending": 31,
+    "total": 293,
+    "pending": 32,
     "checked": 261,
     "wins": 152,
     "win_pct": 58.2,
     "by_symbol": {
+      "ETHUSDT": {
+        "total": 50,
+        "checked": 46,
+        "wins": 24,
+        "win_pct": 52.2
+      },
       "ARBUSDT": {
         "total": 60,
         "checked": 50,
@@ -5477,12 +5499,6 @@
         "checked": 59,
         "wins": 36,
         "win_pct": 61.0
-      },
-      "ETHUSDT": {
-        "total": 49,
-        "checked": 46,
-        "wins": 24,
-        "win_pct": 52.2
       },
       "TIAUSDT": {
         "total": 52,
