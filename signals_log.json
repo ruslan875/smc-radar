@@ -3,6 +3,22 @@
   "check_candles": 24,
   "signals": [
     {
+      "id": "ARBUSDT|60|1795906800000|LONG",
+      "ts": 1795910471,
+      "candle": 1795906800000,
+      "symbol": "ARBUSDT",
+      "side": "LONG",
+      "entry": 0.11133,
+      "tp": 0.11342285714285714,
+      "sl": 0.11007428571428571,
+      "votes": {
+        "long": 12,
+        "short": 1,
+        "neutral": 21
+      },
+      "outcome": null
+    },
+    {
       "id": "TIAUSDT|60|1795903200000|LONG",
       "ts": 1795906849,
       "candle": 1795903200000,
@@ -5245,14 +5261,20 @@
       "outcome_candle": 1795366800000
     }
   ],
-  "updated_at": "2026-11-29 02:46:11",
+  "updated_at": "2026-11-29 03:01:21",
   "stats": {
-    "total": 280,
-    "pending": 26,
+    "total": 281,
+    "pending": 27,
     "checked": 254,
     "wins": 147,
     "win_pct": 57.9,
     "by_symbol": {
+      "ARBUSDT": {
+        "total": 56,
+        "checked": 48,
+        "wins": 26,
+        "win_pct": 54.2
+      },
       "TIAUSDT": {
         "total": 50,
         "checked": 42,
@@ -5264,12 +5286,6 @@
         "checked": 59,
         "wins": 33,
         "win_pct": 55.9
-      },
-      "ARBUSDT": {
-        "total": 55,
-        "checked": 48,
-        "wins": 26,
-        "win_pct": 54.2
       },
       "SOLUSDT": {
         "total": 62,
