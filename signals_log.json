@@ -3,6 +3,38 @@
   "check_candles": 24,
   "signals": [
     {
+      "id": "SOLUSDT|60|1795982400000|SHORT",
+      "ts": 1795986610,
+      "candle": 1795982400000,
+      "symbol": "SOLUSDT",
+      "side": "SHORT",
+      "entry": 71.91,
+      "tp": 69.87071428571427,
+      "sl": 73.13357142857143,
+      "votes": {
+        "long": 2,
+        "short": 8,
+        "neutral": 24
+      },
+      "outcome": null
+    },
+    {
+      "id": "ETHUSDT|60|1795982400000|SHORT",
+      "ts": 1795986608,
+      "candle": 1795982400000,
+      "symbol": "ETHUSDT",
+      "side": "SHORT",
+      "entry": 1664.9,
+      "tp": 1619.9803571428572,
+      "sl": 1691.8517857142858,
+      "votes": {
+        "long": 3,
+        "short": 11,
+        "neutral": 20
+      },
+      "outcome": null
+    },
+    {
       "id": "ARBUSDT|60|1795978800000|SHORT",
       "ts": 1795982921,
       "candle": 1795978800000,
@@ -640,7 +672,10 @@
         "short": 2,
         "neutral": 20
       },
-      "outcome": null
+      "outcome": "loss",
+      "outcome_pct": -0.136,
+      "outcome_close": 0.11018,
+      "outcome_candle": 1795986000000
     },
     {
       "id": "INJUSDT|60|1795892400000|LONG",
@@ -5868,31 +5903,31 @@
       "outcome_candle": 1795366800000
     }
   ],
-  "updated_at": "2026-11-29 23:55:06",
+  "updated_at": "2026-11-30 00:10:29",
   "stats": {
-    "total": 315,
-    "pending": 40,
-    "checked": 275,
+    "total": 317,
+    "pending": 41,
+    "checked": 276,
     "wins": 161,
-    "win_pct": 58.5,
+    "win_pct": 58.3,
     "by_symbol": {
-      "ARBUSDT": {
-        "total": 63,
-        "checked": 53,
-        "wins": 29,
-        "win_pct": 54.7
-      },
       "SOLUSDT": {
-        "total": 69,
+        "total": 70,
         "checked": 61,
         "wins": 37,
         "win_pct": 60.7
       },
       "ETHUSDT": {
-        "total": 56,
+        "total": 57,
         "checked": 47,
         "wins": 25,
         "win_pct": 53.2
+      },
+      "ARBUSDT": {
+        "total": 63,
+        "checked": 54,
+        "wins": 29,
+        "win_pct": 53.7
       },
       "INJUSDT": {
         "total": 72,
