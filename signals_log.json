@@ -3,6 +3,22 @@
   "check_candles": 24,
   "signals": [
     {
+      "id": "ETHUSDT|60|1795917600000|LONG",
+      "ts": 1795921425,
+      "candle": 1795917600000,
+      "symbol": "ETHUSDT",
+      "side": "LONG",
+      "entry": 1644.83,
+      "tp": 1667.6567857142857,
+      "sl": 1631.1339285714284,
+      "votes": {
+        "long": 10,
+        "short": 3,
+        "neutral": 21
+      },
+      "outcome": null
+    },
+    {
       "id": "TIAUSDT|60|1795914000000|LONG",
       "ts": 1795917781,
       "candle": 1795914000000,
@@ -5324,14 +5340,20 @@
       "outcome_candle": 1795366800000
     }
   ],
-  "updated_at": "2026-11-29 05:48:45",
+  "updated_at": "2026-11-29 06:03:58",
   "stats": {
-    "total": 284,
-    "pending": 25,
+    "total": 285,
+    "pending": 26,
     "checked": 259,
     "wins": 152,
     "win_pct": 58.7,
     "by_symbol": {
+      "ETHUSDT": {
+        "total": 48,
+        "checked": 46,
+        "wins": 24,
+        "win_pct": 52.2
+      },
       "TIAUSDT": {
         "total": 51,
         "checked": 44,
@@ -5355,12 +5377,6 @@
         "checked": 59,
         "wins": 36,
         "win_pct": 61.0
-      },
-      "ETHUSDT": {
-        "total": 47,
-        "checked": 46,
-        "wins": 24,
-        "win_pct": 52.2
       }
     }
   }
