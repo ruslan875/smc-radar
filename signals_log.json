@@ -3,6 +3,22 @@
   "check_candles": 24,
   "signals": [
     {
+      "id": "SOLUSDT|60|1795939200000|SHORT",
+      "ts": 1795943365,
+      "candle": 1795939200000,
+      "symbol": "SOLUSDT",
+      "side": "SHORT",
+      "entry": 69.75,
+      "tp": 68.53035714285714,
+      "sl": 70.48178571428572,
+      "votes": {
+        "long": 7,
+        "short": 14,
+        "neutral": 13
+      },
+      "outcome": null
+    },
+    {
       "id": "ETHUSDT|60|1795935600000|SHORT",
       "ts": 1795939680,
       "candle": 1795935600000,
@@ -5474,14 +5490,20 @@
       "outcome_candle": 1795366800000
     }
   ],
-  "updated_at": "2026-11-29 11:54:24",
+  "updated_at": "2026-11-29 12:09:39",
   "stats": {
-    "total": 293,
-    "pending": 32,
+    "total": 294,
+    "pending": 33,
     "checked": 261,
     "wins": 152,
     "win_pct": 58.2,
     "by_symbol": {
+      "SOLUSDT": {
+        "total": 65,
+        "checked": 59,
+        "wins": 36,
+        "win_pct": 61.0
+      },
       "ETHUSDT": {
         "total": 50,
         "checked": 46,
@@ -5493,12 +5515,6 @@
         "checked": 50,
         "wins": 27,
         "win_pct": 54.0
-      },
-      "SOLUSDT": {
-        "total": 64,
-        "checked": 59,
-        "wins": 36,
-        "win_pct": 61.0
       },
       "TIAUSDT": {
         "total": 52,
