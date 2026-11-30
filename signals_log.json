@@ -3,6 +3,54 @@
   "check_candles": 24,
   "signals": [
     {
+      "id": "TIAUSDT|60|1796072400000|LONG",
+      "ts": 1796076802,
+      "candle": 1796072400000,
+      "symbol": "TIAUSDT",
+      "side": "LONG",
+      "entry": 0.3239,
+      "tp": 0.3357214285714286,
+      "sl": 0.31680714285714284,
+      "votes": {
+        "long": 11,
+        "short": 2,
+        "neutral": 21
+      },
+      "outcome": null
+    },
+    {
+      "id": "SOLUSDT|60|1796072400000|LONG",
+      "ts": 1796076799,
+      "candle": 1796072400000,
+      "symbol": "SOLUSDT",
+      "side": "LONG",
+      "entry": 71.43,
+      "tp": 73.33357142857143,
+      "sl": 70.28785714285715,
+      "votes": {
+        "long": 10,
+        "short": 3,
+        "neutral": 21
+      },
+      "outcome": null
+    },
+    {
+      "id": "ETHUSDT|60|1796072400000|LONG",
+      "ts": 1796076797,
+      "candle": 1796072400000,
+      "symbol": "ETHUSDT",
+      "side": "LONG",
+      "entry": 1646.16,
+      "tp": 1691.904642857143,
+      "sl": 1618.7132142857142,
+      "votes": {
+        "long": 11,
+        "short": 2,
+        "neutral": 21
+      },
+      "outcome": null
+    },
+    {
       "id": "TIAUSDT|60|1796068800000|LONG",
       "ts": 1796073162,
       "candle": 1796068800000,
@@ -6659,19 +6707,31 @@
       "outcome_candle": 1795366800000
     }
   ],
-  "updated_at": "2026-12-01 00:58:23",
+  "updated_at": "2026-12-01 01:13:33",
   "stats": {
-    "total": 356,
-    "pending": 36,
+    "total": 359,
+    "pending": 39,
     "checked": 320,
     "wins": 184,
     "win_pct": 57.5,
     "by_symbol": {
       "TIAUSDT": {
-        "total": 61,
+        "total": 62,
         "checked": 56,
         "wins": 38,
         "win_pct": 67.9
+      },
+      "SOLUSDT": {
+        "total": 79,
+        "checked": 71,
+        "wins": 44,
+        "win_pct": 62.0
+      },
+      "ETHUSDT": {
+        "total": 65,
+        "checked": 58,
+        "wins": 34,
+        "win_pct": 58.6
       },
       "INJUSDT": {
         "total": 82,
@@ -6684,18 +6744,6 @@
         "checked": 63,
         "wins": 31,
         "win_pct": 49.2
-      },
-      "SOLUSDT": {
-        "total": 78,
-        "checked": 71,
-        "wins": 44,
-        "win_pct": 62.0
-      },
-      "ETHUSDT": {
-        "total": 64,
-        "checked": 58,
-        "wins": 34,
-        "win_pct": 58.6
       }
     }
   }
