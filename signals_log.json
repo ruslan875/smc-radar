@@ -672,7 +672,10 @@
         "short": 9,
         "neutral": 22
       },
-      "outcome": null
+      "outcome": "win",
+      "outcome_pct": 2.148,
+      "outcome_close": 0.328,
+      "outcome_candle": 1796191200000
     },
     {
       "id": "SOLUSDT|60|1796104800000|SHORT",
@@ -688,7 +691,10 @@
         "short": 9,
         "neutral": 23
       },
-      "outcome": null
+      "outcome": "win",
+      "outcome_pct": 1.04,
+      "outcome_close": 72.32,
+      "outcome_candle": 1796191200000
     },
     {
       "id": "TIAUSDT|60|1796101200000|SHORT",
@@ -7740,19 +7746,19 @@
       "outcome_candle": 1795366800000
     }
   ],
-  "updated_at": "2026-12-02 08:59:37",
+  "updated_at": "2026-12-02 09:13:47",
   "stats": {
     "total": 414,
-    "pending": 43,
-    "checked": 371,
-    "wins": 226,
-    "win_pct": 60.9,
+    "pending": 41,
+    "checked": 373,
+    "wins": 228,
+    "win_pct": 61.1,
     "by_symbol": {
       "TIAUSDT": {
         "total": 75,
-        "checked": 65,
-        "wins": 45,
-        "win_pct": 69.2
+        "checked": 66,
+        "wins": 46,
+        "win_pct": 69.7
       },
       "INJUSDT": {
         "total": 94,
@@ -7774,9 +7780,9 @@
       },
       "SOLUSDT": {
         "total": 89,
-        "checked": 81,
-        "wins": 51,
-        "win_pct": 63.0
+        "checked": 82,
+        "wins": 52,
+        "win_pct": 63.4
       }
     }
   }
