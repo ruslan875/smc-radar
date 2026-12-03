@@ -3,6 +3,22 @@
   "check_candles": 24,
   "signals": [
     {
+      "id": "INJUSDT|60|1796324400000|SHORT",
+      "ts": 1796328539,
+      "candle": 1796324400000,
+      "symbol": "INJUSDT",
+      "side": "SHORT",
+      "entry": 6.093,
+      "tp": 5.568892857142857,
+      "sl": 6.407464285714286,
+      "votes": {
+        "long": 3,
+        "short": 9,
+        "neutral": 22
+      },
+      "outcome": null
+    },
+    {
       "id": "SOLUSDT|60|1796320800000|LONG",
       "ts": 1796324857,
       "candle": 1796320800000,
@@ -8986,25 +9002,25 @@
       "outcome_candle": 1795366800000
     }
   ],
-  "updated_at": "2026-12-03 22:54:11",
+  "updated_at": "2026-12-03 23:09:18",
   "stats": {
-    "total": 481,
-    "pending": 52,
+    "total": 482,
+    "pending": 53,
     "checked": 429,
     "wins": 260,
     "win_pct": 60.6,
     "by_symbol": {
+      "INJUSDT": {
+        "total": 109,
+        "checked": 100,
+        "wins": 56,
+        "win_pct": 56.0
+      },
       "SOLUSDT": {
         "total": 104,
         "checked": 90,
         "wins": 56,
         "win_pct": 62.2
-      },
-      "INJUSDT": {
-        "total": 108,
-        "checked": 100,
-        "wins": 56,
-        "win_pct": 56.0
       },
       "ETHUSDT": {
         "total": 90,
