@@ -3,6 +3,22 @@
   "check_candles": 24,
   "signals": [
     {
+      "id": "SOLUSDT|60|1796320800000|LONG",
+      "ts": 1796324857,
+      "candle": 1796320800000,
+      "symbol": "SOLUSDT",
+      "side": "LONG",
+      "entry": 67.13,
+      "tp": 71.47821428571427,
+      "sl": 64.52107142857143,
+      "votes": {
+        "long": 9,
+        "short": 2,
+        "neutral": 23
+      },
+      "outcome": null
+    },
+    {
       "id": "INJUSDT|60|1796313600000|SHORT",
       "ts": 1796317478,
       "candle": 1796313600000,
@@ -832,7 +848,10 @@
         "short": 3,
         "neutral": 19
       },
-      "outcome": null
+      "outcome": "loss",
+      "outcome_pct": -6.973,
+      "outcome_close": 67.64,
+      "outcome_candle": 1796324400000
     },
     {
       "id": "ETHUSDT|60|1796238000000|LONG",
@@ -848,7 +867,10 @@
         "short": 5,
         "neutral": 18
       },
-      "outcome": null
+      "outcome": "loss",
+      "outcome_pct": -5.501,
+      "outcome_close": 1584.83,
+      "outcome_candle": 1796324400000
     },
     {
       "id": "INJUSDT|60|1796234400000|SHORT",
@@ -8964,31 +8986,31 @@
       "outcome_candle": 1795366800000
     }
   ],
-  "updated_at": "2026-12-03 21:52:47",
+  "updated_at": "2026-12-03 22:08:03",
   "stats": {
-    "total": 480,
-    "pending": 53,
-    "checked": 427,
+    "total": 481,
+    "pending": 52,
+    "checked": 429,
     "wins": 260,
-    "win_pct": 60.9,
+    "win_pct": 60.6,
     "by_symbol": {
+      "SOLUSDT": {
+        "total": 104,
+        "checked": 90,
+        "wins": 56,
+        "win_pct": 62.2
+      },
       "INJUSDT": {
         "total": 108,
         "checked": 100,
         "wins": 56,
         "win_pct": 56.0
       },
-      "SOLUSDT": {
-        "total": 103,
-        "checked": 89,
-        "wins": 56,
-        "win_pct": 62.9
-      },
       "ETHUSDT": {
         "total": 90,
-        "checked": 76,
+        "checked": 77,
         "wins": 48,
-        "win_pct": 63.2
+        "win_pct": 62.3
       },
       "TIAUSDT": {
         "total": 90,
