@@ -3,6 +3,54 @@
   "check_candles": 24,
   "signals": [
     {
+      "id": "INJUSDT|60|1796490000000|LONG",
+      "ts": 1796493795,
+      "candle": 1796490000000,
+      "symbol": "INJUSDT",
+      "side": "LONG",
+      "entry": 4.901,
+      "tp": 5.3449285714285715,
+      "sl": 4.634642857142857,
+      "votes": {
+        "long": 10,
+        "short": 1,
+        "neutral": 23
+      },
+      "outcome": null
+    },
+    {
+      "id": "SOLUSDT|60|1796490000000|LONG",
+      "ts": 1796493792,
+      "candle": 1796490000000,
+      "symbol": "SOLUSDT",
+      "side": "LONG",
+      "entry": 56.93,
+      "tp": 61.08892857142857,
+      "sl": 54.434642857142855,
+      "votes": {
+        "long": 10,
+        "short": 2,
+        "neutral": 22
+      },
+      "outcome": null
+    },
+    {
+      "id": "ETHUSDT|60|1796490000000|LONG",
+      "ts": 1796493791,
+      "candle": 1796490000000,
+      "symbol": "ETHUSDT",
+      "side": "LONG",
+      "entry": 1356.87,
+      "tp": 1471.4217857142858,
+      "sl": 1288.1389285714283,
+      "votes": {
+        "long": 9,
+        "short": 3,
+        "neutral": 22
+      },
+      "outcome": null
+    },
+    {
       "id": "TIAUSDT|60|1796486400000|LONG",
       "ts": 1796490137,
       "candle": 1796486400000,
@@ -9264,102 +9312,45 @@
       "outcome_pct": 5.676,
       "outcome_close": 69.46,
       "outcome_candle": 1795539600000
-    },
-    {
-      "id": "ETHUSDT|60|1795453200000|SHORT",
-      "ts": 1795457064,
-      "candle": 1795453200000,
-      "symbol": "ETHUSDT",
-      "side": "SHORT",
-      "entry": 1741.97,
-      "tp": 1674.945,
-      "sl": 1782.185,
-      "votes": {
-        "long": 3,
-        "short": 10,
-        "neutral": 21
-      },
-      "outcome": "win",
-      "outcome_pct": 3.654,
-      "outcome_close": 1678.32,
-      "outcome_candle": 1795539600000
-    },
-    {
-      "id": "INJUSDT|60|1795446000000|SHORT",
-      "ts": 1795450154,
-      "candle": 1795446000000,
-      "symbol": "INJUSDT",
-      "side": "SHORT",
-      "entry": 6.766,
-      "tp": 6.390821428571428,
-      "sl": 6.991107142857143,
-      "votes": {
-        "long": 5,
-        "short": 12,
-        "neutral": 17
-      },
-      "outcome": "win",
-      "outcome_pct": 12.918,
-      "outcome_close": 5.892,
-      "outcome_candle": 1795532400000
-    },
-    {
-      "id": "SOLUSDT|60|1795446000000|SHORT",
-      "ts": 1795450108,
-      "candle": 1795446000000,
-      "symbol": "SOLUSDT",
-      "side": "SHORT",
-      "entry": 75.62,
-      "tp": 72.44857142857143,
-      "sl": 77.52285714285715,
-      "votes": {
-        "long": 4,
-        "short": 11,
-        "neutral": 19
-      },
-      "outcome": "win",
-      "outcome_pct": 8.41,
-      "outcome_close": 69.26,
-      "outcome_candle": 1795532400000
     }
   ],
-  "updated_at": "2026-12-05 20:51:22",
+  "updated_at": "2026-12-05 21:03:50",
   "stats": {
     "total": 500,
-    "pending": 60,
-    "checked": 440,
-    "wins": 257,
-    "win_pct": 58.4,
+    "pending": 63,
+    "checked": 437,
+    "wins": 254,
+    "win_pct": 58.1,
     "by_symbol": {
+      "INJUSDT": {
+        "total": 112,
+        "checked": 96,
+        "wins": 54,
+        "win_pct": 56.2
+      },
+      "SOLUSDT": {
+        "total": 100,
+        "checked": 89,
+        "wins": 50,
+        "win_pct": 56.2
+      },
+      "ETHUSDT": {
+        "total": 96,
+        "checked": 84,
+        "wins": 51,
+        "win_pct": 60.7
+      },
       "TIAUSDT": {
         "total": 101,
         "checked": 86,
         "wins": 51,
         "win_pct": 59.3
       },
-      "INJUSDT": {
-        "total": 112,
-        "checked": 97,
-        "wins": 55,
-        "win_pct": 56.7
-      },
       "ARBUSDT": {
         "total": 91,
         "checked": 82,
         "wins": 48,
         "win_pct": 58.5
-      },
-      "SOLUSDT": {
-        "total": 100,
-        "checked": 90,
-        "wins": 51,
-        "win_pct": 56.7
-      },
-      "ETHUSDT": {
-        "total": 96,
-        "checked": 85,
-        "wins": 52,
-        "win_pct": 61.2
       }
     }
   }
