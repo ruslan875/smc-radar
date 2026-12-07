@@ -3,6 +3,22 @@
   "check_candles": 24,
   "signals": [
     {
+      "id": "INJUSDT|60|1796652000000|LONG",
+      "ts": 1796656479,
+      "candle": 1796652000000,
+      "symbol": "INJUSDT",
+      "side": "LONG",
+      "entry": 5.205,
+      "tp": 5.403035714285714,
+      "sl": 5.086178571428571,
+      "votes": {
+        "long": 9,
+        "short": 3,
+        "neutral": 22
+      },
+      "outcome": null
+    },
+    {
       "id": "ARBUSDT|60|1796648400000|LONG",
       "ts": 1796652755,
       "candle": 1796648400000,
@@ -672,7 +688,10 @@
         "short": 11,
         "neutral": 20
       },
-      "outcome": null
+      "outcome": "win",
+      "outcome_pct": 8.656,
+      "outcome_close": 0.10426,
+      "outcome_candle": 1796655600000
     },
     {
       "id": "TIAUSDT|60|1796565600000|SHORT",
@@ -9356,28 +9375,9 @@
       "outcome_pct": 5.444,
       "outcome_close": 0.11331,
       "outcome_candle": 1795701600000
-    },
-    {
-      "id": "SOLUSDT|60|1795615200000|LONG",
-      "ts": 1795619096,
-      "candle": 1795615200000,
-      "symbol": "SOLUSDT",
-      "side": "LONG",
-      "entry": 67.35,
-      "tp": 69.52857142857142,
-      "sl": 66.04285714285714,
-      "votes": {
-        "long": 14,
-        "short": 2,
-        "neutral": 18
-      },
-      "outcome": "win",
-      "outcome_pct": 5.865,
-      "outcome_close": 71.3,
-      "outcome_candle": 1795701600000
     }
   ],
-  "updated_at": "2026-12-07 17:59:22",
+  "updated_at": "2026-12-07 18:14:53",
   "stats": {
     "total": 500,
     "pending": 42,
@@ -9385,11 +9385,17 @@
     "wins": 253,
     "win_pct": 55.2,
     "by_symbol": {
+      "INJUSDT": {
+        "total": 110,
+        "checked": 102,
+        "wins": 55,
+        "win_pct": 53.9
+      },
       "ARBUSDT": {
         "total": 87,
-        "checked": 82,
-        "wins": 49,
-        "win_pct": 59.8
+        "checked": 83,
+        "wins": 50,
+        "win_pct": 60.2
       },
       "ETHUSDT": {
         "total": 100,
@@ -9398,22 +9404,16 @@
         "win_pct": 53.9
       },
       "SOLUSDT": {
-        "total": 102,
-        "checked": 92,
-        "wins": 48,
-        "win_pct": 52.2
+        "total": 101,
+        "checked": 91,
+        "wins": 47,
+        "win_pct": 51.6
       },
       "TIAUSDT": {
         "total": 102,
         "checked": 93,
         "wins": 53,
         "win_pct": 57.0
-      },
-      "INJUSDT": {
-        "total": 109,
-        "checked": 102,
-        "wins": 55,
-        "win_pct": 53.9
       }
     }
   }
