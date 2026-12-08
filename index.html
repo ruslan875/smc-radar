@@ -4150,8 +4150,8 @@ vRenderHome();
       </button>`).join("")}
       <div class="v-note">Сетап подобран автоматически: лучший проверенный по профит-фактору под направление сигнала. Вход — только по сигналу «МОЖНО БРАТЬ».</div></div>`
       : (pk ? `<div class="card"><div class="v-label">⚡ Авто</div><div class="v-note">Сейчас ни по одной монете нет активного сигнала — подбирать нечего. Появится — будет здесь.</div></div>` : "");
-    return head("🧠", "Подбор ИИ", "Какие проверенные стратегии лучше работают на монете") + (pk ? autoHtml + `
-    <div id="pkAll"><div class="card"><div class="v-label" style="margin-bottom:6px">Вручную: выбери монету</div><div class="v-row" style="flex-wrap:wrap;gap:6px" id="pkCoins">${coins.map((c) => `<button class="btn secondary" style="width:auto;padding:6px 10px;font-size:12px" data-c="${c}">${c.replace("USDT", "")}</button>`).join("")}</div></div>
+    return head("🧠", "Подбор ИИ", "Какие проверенные стратегии лучше работают на монете") + (pk ? `
+    <div id="pkAll">${autoHtml}<div class="card"><div class="v-label" style="margin-bottom:6px">Вручную: выбери монету</div><div class="v-row" style="flex-wrap:wrap;gap:6px" id="pkCoins">${coins.map((c) => `<button class="btn secondary" style="width:auto;padding:6px 10px;font-size:12px" data-c="${c}">${c.replace("USDT", "")}</button>`).join("")}</div></div>
     <div id="pkOut"><div class="v-empty">Выбери монету.</div></div></div>
     <div class="v-note">Тест: ${esc(pk.period)} · <b>данные на ${esc(pk.generated || "?")}</b>. ✅ — плюс в обеих половинах истории и PF > 1.1. Черепахи, Donchian, UT и Хейкен-Аши считаются только в лонг. Входить всё равно только по сигналу «МОЖНО БРАТЬ».</div>`
     : '<div class="v-empty">Нет данных — компьютер с ботами ещё не опубликовал подбор (раз в 15 мин).</div>'); },
