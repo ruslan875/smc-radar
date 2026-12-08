@@ -4129,16 +4129,35 @@ vRenderHome();
   /* === Аналитика: подбор ИИ === */
   PAGES.aipick = { sec: "analytics", html: () => {
     /* 2026-11-09: «Подбор ИИ» перебирает ПРОВЕРЕННЫЕ стратегии на монете (тест 3 года), а не 34 индикатора */
+    /* 2026-12-08: добавлен режим «Авто». Владельцу не нужно выбирать монету: сверху сразу
+       список монет, где СЕЙЧАС есть активный сигнал, и лучший проверенный сетап под его
+       направление (для шорта отбрасываются стратегии «только лонг»). */
     const pk = lastHealth && lastHealth.tested_signals && lastHealth.tested_signals.pick;
+    const act = (lastHealth && lastHealth.tested_signals && lastHealth.tested_signals.active) || [];
     const coins = pk ? Object.keys(pk.coins) : [];
-    return head("🧠", "Подбор ИИ", "Какие проверенные стратегии лучше работают на монете") + (pk ? `
-    <div class="card"><div class="v-row" style="flex-wrap:wrap;gap:6px" id="pkCoins">${coins.map((c) => `<button class="btn secondary" style="width:auto;padding:6px 10px;font-size:12px" data-c="${c}">${c.replace("USDT", "")}</button>`).join("")}</div></div>
-    <div id="pkOut"><div class="v-empty">Выбери монету.</div></div>
+    const bestPick = (sym, side) => {
+      const rows = (((pk && pk.coins[sym]) || []).filter((r) => r.ok))
+        .filter((r) => side !== "SHORT" || !/только лонг/i.test(r.name || ""));
+      rows.sort((a, b) => (b.pf || 0) - (a.pf || 0));
+      return rows[0] || null;
+    };
+    const auto = act.map((x) => ({ x, r: bestPick(x.symbol, x.side) })).filter((o) => o.r).slice(0, 8);
+    const autoHtml = auto.length ? `<div class="card">
+      <div class="v-label" style="margin-bottom:6px">⚡ Авто: где сигнал есть сейчас</div>
+      ${auto.map(({ x, r }) => `<button class="btn secondary" data-c="${x.symbol}" style="width:100%;text-align:left;margin:4px 0;padding:8px 10px;font-size:13px">
+        <b>${esc(x.symbol.replace("USDT", ""))}</b> ${x.side === "LONG" ? "🟢 ЛОНГ" : "🔴 ШОРТ"} — ${esc(r.name)}<br>
+        <span style="opacity:.85">PF ${r.pf} · ${r.n} сд · половины ${r.h1 > 0 && r.h2 > 0 ? "✅ в плюсе" : "нет"} · 180 дн ${r.d180 > 0 ? "+" : ""}${r.d180}%</span>
+      </button>`).join("")}
+      <div class="v-note">Сетап подобран автоматически: лучший проверенный по профит-фактору под направление сигнала. Вход — только по сигналу «МОЖНО БРАТЬ».</div></div>`
+      : (pk ? `<div class="card"><div class="v-label">⚡ Авто</div><div class="v-note">Сейчас ни по одной монете нет активного сигнала — подбирать нечего. Появится — будет здесь.</div></div>` : "");
+    return head("🧠", "Подбор ИИ", "Какие проверенные стратегии лучше работают на монете") + (pk ? autoHtml + `
+    <div id="pkAll"><div class="card"><div class="v-label" style="margin-bottom:6px">Вручную: выбери монету</div><div class="v-row" style="flex-wrap:wrap;gap:6px" id="pkCoins">${coins.map((c) => `<button class="btn secondary" style="width:auto;padding:6px 10px;font-size:12px" data-c="${c}">${c.replace("USDT", "")}</button>`).join("")}</div></div>
+    <div id="pkOut"><div class="v-empty">Выбери монету.</div></div></div>
     <div class="v-note">Тест: ${esc(pk.period)} · <b>данные на ${esc(pk.generated || "?")}</b>. ✅ — плюс в обеих половинах истории и PF > 1.1. Черепахи, Donchian, UT и Хейкен-Аши считаются только в лонг. Входить всё равно только по сигналу «МОЖНО БРАТЬ».</div>`
     : '<div class="v-empty">Нет данных — компьютер с ботами ещё не опубликовал подбор (раз в 15 мин).</div>'); },
     init() {
-      const box = $("pkCoins"); if (!box) return;
-      box.addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return;
+      const box = $("pkAll") || $("pkCoins"); if (!box) return;
+      box.addEventListener("click", (e) => { const b = e.target.closest("button[data-c]"); if (!b) return;
         const rows = lastHealth.tested_signals.pick.coins[b.dataset.c] || [];
         const act = ((lastHealth.tested_signals || {}).active || []).filter((x) => x.symbol === b.dataset.c);
         $("pkOut").innerHTML = `<div class="card"><b>${esc(b.dataset.c.replace("USDT", ""))}</b>${act.length ? ` · сейчас сигнал: ${act.map((x) => `${x.side === "LONG" ? "🟢 ЛОНГ" : "🔴 ШОРТ"} (${esc(x.name)}, ${x.v === "ok" ? "можно брать" : x.v === "warn" ? "осторожно" : "не брать"})`).join(", ")}` : " · сейчас сигнала нет"}
