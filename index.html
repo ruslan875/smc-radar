@@ -4146,9 +4146,11 @@ vRenderHome();
       <div class="v-label" style="margin-bottom:6px">⚡ Авто: где сигнал есть сейчас</div>
       ${auto.map(({ x, r }) => `<button class="btn secondary" data-c="${x.symbol}" style="width:100%;text-align:left;margin:4px 0;padding:8px 10px;font-size:13px">
         <b>${esc(x.symbol.replace("USDT", ""))}</b> ${x.side === "LONG" ? "🟢 ЛОНГ" : "🔴 ШОРТ"} — ${esc(r.name)}<br>
-        <span style="opacity:.85">PF ${r.pf} · ${r.n} сд · половины ${r.h1 > 0 && r.h2 > 0 ? "✅ в плюсе" : "нет"} · 180 дн ${r.d180 > 0 ? "+" : ""}${r.d180}%</span>
+        <span style="opacity:.95">вход <b>${fmt(x.entry, 6)}</b> · стоп <b>${fmt(x.sl, 6)}</b>${x.tp ? ` · тейк ${fmt(x.tp, 6)}` : " · выход по сигналу"}</span><br>
+        <span style="opacity:.85">PF ${r.pf} · ${r.n} сд · половины ${r.h1 > 0 && r.h2 > 0 ? "✅ в плюсе" : "нет"} · 180 дн ${r.d180 > 0 ? "+" : ""}${r.d180}%</span><br>
+        <span style="opacity:.9">${x.v === "ok" ? "✅ можно брать" : x.v === "warn" ? "🟡 осторожно" : "⚪ не брать — " + esc(String(x.vt || "поздно"))}</span>
       </button>`).join("")}
-      <div class="v-note">Сетап подобран автоматически: лучший проверенный по профит-фактору под направление сигнала. Вход — только по сигналу «МОЖНО БРАТЬ».</div></div>`
+      <div class="v-note">Сетап подобран автоматически: лучший проверенный по профит-фактору под направление сигнала. Вход, стоп и тейк — из самого сигнала. Входить только при «МОЖНО БРАТЬ».</div></div>`
       : (pk ? `<div class="card"><div class="v-label">⚡ Авто</div><div class="v-note">Сейчас ни по одной монете нет активного сигнала — подбирать нечего. Появится — будет здесь.</div></div>` : "");
     return head("🧠", "Подбор ИИ", "Какие проверенные стратегии лучше работают на монете") + (pk ? `
     <div id="pkAll">${autoHtml}<div class="card"><div class="v-label" style="margin-bottom:6px">Вручную: выбери монету</div><div class="v-row" style="flex-wrap:wrap;gap:6px" id="pkCoins">${coins.map((c) => `<button class="btn secondary" style="width:auto;padding:6px 10px;font-size:12px" data-c="${c}">${c.replace("USDT", "")}</button>`).join("")}</div></div>
