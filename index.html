@@ -4129,11 +4129,15 @@ vRenderHome();
   /* === Аналитика: подбор ИИ === */
   PAGES.aipick = { sec: "analytics", html: () => {
     /* 2026-11-09: «Подбор ИИ» перебирает ПРОВЕРЕННЫЕ стратегии на монете (тест 3 года), а не 34 индикатора */
-    /* 2026-12-08: добавлен режим «Авто». Владельцу не нужно выбирать монету: сверху сразу
-       список монет, где СЕЙЧАС есть активный сигнал, и лучший проверенный сетап под его
-       направление (для шорта отбрасываются стратегии «только лонг»). */
-    const pk = lastHealth && lastHealth.tested_signals && lastHealth.tested_signals.pick;
-    const act = (lastHealth && lastHealth.tested_signals && lastHealth.tested_signals.active) || [];
+    /* 2026-12-09 (по замечанию владельца «все старые сигналы, брать нельзя — должен сканировать
+       и давать новые свежие»): сверху теперь СКАН СВЕЖИХ ВХОДОВ по 88 монетам — те же правила,
+       что в честных бэктестах, но на ПОСЛЕДНЕЙ ЗАКРЫТОЙ свече (fresh_scan.py, раз в 15 мин).
+       Открытые сигналы ботов идут ниже и честно помечены «не брать», если просрочены. */
+    const hs = (lastHealth && lastHealth.tested_signals) || {};
+    const pk = hs.pick;
+    const freshMeta = hs.fresh || {};
+    const fresh = freshMeta.items || [];
+    const act = hs.active || [];
     const coins = pk ? Object.keys(pk.coins) : [];
     const bestPick = (sym, side) => {
       const rows = (((pk && pk.coins[sym]) || []).filter((r) => r.ok))
@@ -4142,27 +4146,38 @@ vRenderHome();
       return rows[0] || null;
     };
     const auto = act.map((x) => ({ x, r: bestPick(x.symbol, x.side) })).filter((o) => o.r).slice(0, 8);
+    const freshHtml = `<div class="card">
+      <div class="v-label" style="margin-bottom:6px">⚡ Свежие входы — скан рынка</div>
+      ${fresh.length ? fresh.slice(0, 12).map((f) => `<button class="btn secondary" data-c="${f.symbol}" style="width:100%;text-align:left;margin:4px 0;padding:8px 10px;font-size:13px">
+        <b>${esc(f.symbol.replace("USDT", ""))}</b> ${f.side === "LONG" ? "🟢 ЛОНГ" : "🔴 ШОРТ"} — ${esc(f.name)}<br>
+        <span style="opacity:.95">вход <b>${fmt(f.entry, 6)}</b> · стоп <b>${fmt(f.sl, 6)}</b>${f.tp ? ` · тейк ${fmt(f.tp, 6)}` : " · выход по сигналу"}</span><br>
+        <span style="opacity:.85">риск ${f.risk_pct}% · свеча ${esc(f.bar)} UTC · ${esc(f.tf)}</span>
+      </button>`).join("") : `<div class="v-note">Свежих входов нет: ни одна проверенная стратегия не дала сигнал на последней закрытой свече. Скан повторяется каждые 15 минут — как появится, будет здесь.</div>`}
+      <div class="v-note">Эти входы посчитаны теми же правилами, что в честных бэктестах: вход по закрытию свечи, стоп и тейк — из стратегии. Скан: ${esc(freshMeta.generated || "ещё не запускался")}, монет ${freshMeta.coins || 0}.</div></div>`;
     const autoHtml = auto.length ? `<div class="card">
-      <div class="v-label" style="margin-bottom:6px">⚡ Авто: где сигнал есть сейчас</div>
+      <div class="v-label" style="margin-bottom:6px">Открытые сигналы ботов</div>
       ${auto.map(({ x, r }) => `<button class="btn secondary" data-c="${x.symbol}" style="width:100%;text-align:left;margin:4px 0;padding:8px 10px;font-size:13px">
         <b>${esc(x.symbol.replace("USDT", ""))}</b> ${x.side === "LONG" ? "🟢 ЛОНГ" : "🔴 ШОРТ"} — ${esc(r.name)}<br>
         <span style="opacity:.95">вход <b>${fmt(x.entry, 6)}</b> · стоп <b>${fmt(x.sl, 6)}</b>${x.tp ? ` · тейк ${fmt(x.tp, 6)}` : " · выход по сигналу"}</span><br>
         <span style="opacity:.85">PF ${r.pf} · ${r.n} сд · половины ${r.h1 > 0 && r.h2 > 0 ? "✅ в плюсе" : "нет"} · 180 дн ${r.d180 > 0 ? "+" : ""}${r.d180}%</span><br>
         <span style="opacity:.9">${x.v === "ok" ? "✅ можно брать" : x.v === "warn" ? "🟡 осторожно" : "⚪ не брать — " + esc(String(x.vt || "поздно"))}</span>
       </button>`).join("")}
-      <div class="v-note">Сетап подобран автоматически: лучший проверенный по профит-фактору под направление сигнала. Вход, стоп и тейк — из самого сигнала. Входить только при «МОЖНО БРАТЬ».</div></div>`
-      : (pk ? `<div class="card"><div class="v-label">⚡ Авто</div><div class="v-note">Сейчас ни по одной монете нет активного сигнала — подбирать нечего. Появится — будет здесь.</div></div>` : "");
-    return head("🧠", "Подбор ИИ", "Какие проверенные стратегии лучше работают на монете") + (pk ? `
-    <div id="pkAll">${autoHtml}<div class="card"><div class="v-label" style="margin-bottom:6px">Вручную: выбери монету</div><div class="v-row" style="flex-wrap:wrap;gap:6px" id="pkCoins">${coins.map((c) => `<button class="btn secondary" style="width:auto;padding:6px 10px;font-size:12px" data-c="${c}">${c.replace("USDT", "")}</button>`).join("")}</div></div>
-    <div id="pkOut"><div class="v-empty">Выбери монету.</div></div></div>
-    <div class="v-note">Тест: ${esc(pk.period)} · <b>данные на ${esc(pk.generated || "?")}</b>. ✅ — плюс в обеих половинах истории и PF > 1.1. Черепахи, Donchian, UT и Хейкен-Аши считаются только в лонг. Входить всё равно только по сигналу «МОЖНО БРАТЬ».</div>`
-    : '<div class="v-empty">Нет данных — компьютер с ботами ещё не опубликовал подбор (раз в 15 мин).</div>'); },
+      <div class="v-note">Это позиции, которые стратегии уже держат: часто они старые, и входить по ним нельзя — строка «⚪ не брать» об этом и говорит. Новые входы — в блоке «Свежие входы» выше.</div></div>` : "";
+    return head("🧠", "Подбор ИИ", "Свежие входы и проверенные стратегии на монете") + `
+    <div id="pkAll">${freshHtml}${pk ? autoHtml + `<div class="card"><div class="v-label" style="margin-bottom:6px">Вручную: выбери монету</div><div class="v-row" style="flex-wrap:wrap;gap:6px" id="pkCoins">${coins.map((c) => `<button class="btn secondary" style="width:auto;padding:6px 10px;font-size:12px" data-c="${c}">${c.replace("USDT", "")}</button>`).join("")}</div></div>
+    <div id="pkOut"><div class="v-empty">Выбери монету.</div></div>
+    <div class="v-note">Тест: ${esc(pk.period)} · <b>данные на ${esc(pk.generated || "?")}</b>. ✅ — плюс в обеих половинах истории и PF > 1.1. Черепахи, Donchian, UT и Хейкен-Аши считаются только в лонг.</div>`
+    : `<div class="v-empty">База подбора ещё не опубликована (обновляется раз в 15 минут).</div>`}</div>`; },
     init() {
-      const box = $("pkAll") || $("pkCoins"); if (!box) return;
+      const box = $("pkAll"); if (!box) return;
       box.addEventListener("click", (e) => { const b = e.target.closest("button[data-c]"); if (!b) return;
-        const rows = lastHealth.tested_signals.pick.coins[b.dataset.c] || [];
-        const act = ((lastHealth.tested_signals || {}).active || []).filter((x) => x.symbol === b.dataset.c);
-        $("pkOut").innerHTML = `<div class="card"><b>${esc(b.dataset.c.replace("USDT", ""))}</b>${act.length ? ` · сейчас сигнал: ${act.map((x) => `${x.side === "LONG" ? "🟢 ЛОНГ" : "🔴 ШОРТ"} (${esc(x.name)}, ${x.v === "ok" ? "можно брать" : x.v === "warn" ? "осторожно" : "не брать"})`).join(", ")}` : " · сейчас сигнала нет"}
+        const hh = (lastHealth && lastHealth.tested_signals) || {};
+        const rows = (hh.pick && hh.pick.coins && hh.pick.coins[b.dataset.c]) || [];
+        const act = (hh.active || []).filter((x) => x.symbol === b.dataset.c);
+        const fr = ((hh.fresh || {}).items || []).filter((x) => x.symbol === b.dataset.c);
+        const out = $("pkOut"); if (!out) return;
+        out.innerHTML = `<div class="card"><b>${esc(b.dataset.c.replace("USDT", ""))}</b>${act.length ? ` · сейчас сигнал: ${act.map((x) => `${x.side === "LONG" ? "🟢 ЛОНГ" : "🔴 ШОРТ"} (${esc(x.name)}, ${x.v === "ok" ? "можно брать" : x.v === "warn" ? "осторожно" : "не брать"})`).join(", ")}` : " · сейчас сигнала нет"}
+          ${fr.length ? `<div style="margin-top:6px;font-size:13px">⚡ Свежий вход: ${fr.map((f) => `${f.side === "LONG" ? "🟢 ЛОНГ" : "🔴 ШОРТ"} ${esc(f.name)} — вход ${fmt(f.entry, 6)} · стоп ${fmt(f.sl, 6)}${f.tp ? ` · тейк ${fmt(f.tp, 6)}` : ""}`).join("; ")}</div>` : ""}
           <div style="margin-top:8px;font-size:13px;line-height:1.55">${rows.map((r, i) => `<div style="padding:5px 0;border-top:1px solid rgba(128,128,128,.2);${r.ok ? "" : "opacity:.55"}">${r.ok ? "✅" : "✗"} <b>${esc(r.name)}</b><br>PF ${r.pf} · ${r.n} сделок · в плюс ${r.win}% · итог ${r.sum > 0 ? "+" : ""}${r.sum}% · 1-я половина ${r.h1 > 0 ? "+" : ""}${r.h1}% · 2-я ${r.h2 > 0 ? "+" : ""}${r.h2}% · 180 дн ${r.d180 > 0 ? "+" : ""}${r.d180}%</div>`).join("")}</div></div>`; });
     } };
 
