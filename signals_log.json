@@ -3,6 +3,54 @@
   "check_candles": 24,
   "signals": [
     {
+      "id": "TIAUSDT|60|1796770800000|LONG",
+      "ts": 1796775347,
+      "candle": 1796770800000,
+      "symbol": "TIAUSDT",
+      "side": "LONG",
+      "entry": 0.2463,
+      "tp": 0.25599642857142857,
+      "sl": 0.24048214285714287,
+      "votes": {
+        "long": 10,
+        "short": 3,
+        "neutral": 21
+      },
+      "outcome": null
+    },
+    {
+      "id": "INJUSDT|60|1796770800000|SHORT",
+      "ts": 1796775344,
+      "candle": 1796770800000,
+      "symbol": "INJUSDT",
+      "side": "SHORT",
+      "entry": 5.063,
+      "tp": 4.868892857142857,
+      "sl": 5.179464285714285,
+      "votes": {
+        "long": 2,
+        "short": 12,
+        "neutral": 20
+      },
+      "outcome": null
+    },
+    {
+      "id": "SOLUSDT|60|1796770800000|SHORT",
+      "ts": 1796775340,
+      "candle": 1796770800000,
+      "symbol": "SOLUSDT",
+      "side": "SHORT",
+      "entry": 59.66,
+      "tp": 57.85107142857143,
+      "sl": 60.74535714285714,
+      "votes": {
+        "long": 4,
+        "short": 10,
+        "neutral": 20
+      },
+      "outcome": null
+    },
+    {
       "id": "INJUSDT|60|1796767200000|LONG",
       "ts": 1796771784,
       "candle": 1796767200000,
@@ -9402,78 +9450,33 @@
       "outcome_pct": 0.01,
       "outcome_close": 1691.69,
       "outcome_candle": 1795734000000
-    },
-    {
-      "id": "INJUSDT|60|1795644000000|SHORT",
-      "ts": 1795647764,
-      "candle": 1795644000000,
-      "symbol": "INJUSDT",
-      "side": "SHORT",
-      "entry": 5.907,
-      "tp": 5.621642857142858,
-      "sl": 6.078214285714286,
-      "votes": {
-        "long": 2,
-        "short": 10,
-        "neutral": 22
-      },
-      "outcome": "loss",
-      "outcome_pct": -5.214,
-      "outcome_close": 6.215,
-      "outcome_candle": 1795730400000
-    },
-    {
-      "id": "SOLUSDT|60|1795644000000|SHORT",
-      "ts": 1795647761,
-      "candle": 1795644000000,
-      "symbol": "SOLUSDT",
-      "side": "SHORT",
-      "entry": 70.54,
-      "tp": 68.0382142857143,
-      "sl": 72.04107142857143,
-      "votes": {
-        "long": 2,
-        "short": 12,
-        "neutral": 20
-      },
-      "outcome": "loss",
-      "outcome_pct": -0.964,
-      "outcome_close": 71.22,
-      "outcome_candle": 1795730400000
-    },
-    {
-      "id": "ETHUSDT|60|1795644000000|SHORT",
-      "ts": 1795647758,
-      "candle": 1795644000000,
-      "symbol": "ETHUSDT",
-      "side": "SHORT",
-      "entry": 1685.82,
-      "tp": 1628.2360714285714,
-      "sl": 1720.370357142857,
-      "votes": {
-        "long": 3,
-        "short": 10,
-        "neutral": 21
-      },
-      "outcome": "loss",
-      "outcome_pct": -0.671,
-      "outcome_close": 1697.14,
-      "outcome_candle": 1795730400000
     }
   ],
-  "updated_at": "2026-12-09 02:59:48",
+  "updated_at": "2026-12-09 03:15:52",
   "stats": {
     "total": 500,
-    "pending": 14,
-    "checked": 486,
+    "pending": 17,
+    "checked": 483,
     "wins": 268,
-    "win_pct": 55.1,
+    "win_pct": 55.5,
     "by_symbol": {
+      "TIAUSDT": {
+        "total": 101,
+        "checked": 99,
+        "wins": 58,
+        "win_pct": 58.6
+      },
       "INJUSDT": {
         "total": 111,
-        "checked": 106,
+        "checked": 105,
         "wins": 56,
-        "win_pct": 52.8
+        "win_pct": 53.3
+      },
+      "SOLUSDT": {
+        "total": 99,
+        "checked": 96,
+        "wins": 53,
+        "win_pct": 55.2
       },
       "ARBUSDT": {
         "total": 92,
@@ -9482,22 +9485,10 @@
         "win_pct": 55.7
       },
       "ETHUSDT": {
-        "total": 98,
-        "checked": 96,
+        "total": 97,
+        "checked": 95,
         "wins": 52,
-        "win_pct": 54.2
-      },
-      "TIAUSDT": {
-        "total": 100,
-        "checked": 99,
-        "wins": 58,
-        "win_pct": 58.6
-      },
-      "SOLUSDT": {
-        "total": 99,
-        "checked": 97,
-        "wins": 53,
-        "win_pct": 54.6
+        "win_pct": 54.7
       }
     }
   }
