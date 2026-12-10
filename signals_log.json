@@ -480,7 +480,10 @@
         "short": 3,
         "neutral": 19
       },
-      "outcome": null
+      "outcome": "win",
+      "outcome_pct": 2.191,
+      "outcome_close": 0.104,
+      "outcome_candle": 1796878800000
     },
     {
       "id": "TIAUSDT|60|1796785200000|LONG",
@@ -9413,13 +9416,13 @@
       "outcome_candle": 1795788000000
     }
   ],
-  "updated_at": "2026-12-10 07:53:23",
+  "updated_at": "2026-12-10 08:08:24",
   "stats": {
     "total": 500,
-    "pending": 30,
-    "checked": 470,
-    "wins": 274,
-    "win_pct": 58.3,
+    "pending": 29,
+    "checked": 471,
+    "wins": 275,
+    "win_pct": 58.4,
     "by_symbol": {
       "TIAUSDT": {
         "total": 103,
@@ -9447,9 +9450,9 @@
       },
       "ARBUSDT": {
         "total": 91,
-        "checked": 85,
-        "wins": 50,
-        "win_pct": 58.8
+        "checked": 86,
+        "wins": 51,
+        "win_pct": 59.3
       }
     }
   }
