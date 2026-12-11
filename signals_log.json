@@ -624,7 +624,10 @@
         "short": 4,
         "neutral": 19
       },
-      "outcome": null
+      "outcome": "loss",
+      "outcome_pct": -4.936,
+      "outcome_close": 0.09475,
+      "outcome_candle": 1797001200000
     },
     {
       "id": "SOLUSDT|60|1796900400000|LONG",
@@ -9386,13 +9389,13 @@
       "outcome_candle": 1795903200000
     }
   ],
-  "updated_at": "2026-12-11 17:52:14",
+  "updated_at": "2026-12-11 18:07:56",
   "stats": {
     "total": 500,
-    "pending": 39,
-    "checked": 461,
+    "pending": 38,
+    "checked": 462,
     "wins": 266,
-    "win_pct": 57.7,
+    "win_pct": 57.6,
     "by_symbol": {
       "INJUSDT": {
         "total": 109,
@@ -9402,9 +9405,9 @@
       },
       "ARBUSDT": {
         "total": 94,
-        "checked": 87,
+        "checked": 88,
         "wins": 49,
-        "win_pct": 56.3
+        "win_pct": 55.7
       },
       "SOLUSDT": {
         "total": 99,
