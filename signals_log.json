@@ -3,6 +3,22 @@
   "check_candles": 24,
   "signals": [
     {
+      "id": "ETHUSDT|60|1797069600000|SHORT",
+      "ts": 1797073847,
+      "candle": 1797069600000,
+      "symbol": "ETHUSDT",
+      "side": "SHORT",
+      "entry": 1462.86,
+      "tp": 1442.7492857142856,
+      "sl": 1474.9264285714285,
+      "votes": {
+        "long": 3,
+        "short": 11,
+        "neutral": 20
+      },
+      "outcome": null
+    },
+    {
       "id": "ARBUSDT|60|1797066000000|SHORT",
       "ts": 1797070186,
       "candle": 1797066000000,
@@ -9347,35 +9363,22 @@
       "outcome_pct": 1.091,
       "outcome_close": 1655.36,
       "outcome_candle": 1796036400000
-    },
-    {
-      "id": "INJUSDT|60|1795946400000|LONG",
-      "ts": 1795950686,
-      "candle": 1795946400000,
-      "symbol": "INJUSDT",
-      "side": "LONG",
-      "entry": 5.993,
-      "tp": 6.160678571428571,
-      "sl": 5.892392857142857,
-      "votes": {
-        "long": 13,
-        "short": 4,
-        "neutral": 17
-      },
-      "outcome": "loss",
-      "outcome_pct": -2.52,
-      "outcome_close": 5.842,
-      "outcome_candle": 1796032800000
     }
   ],
-  "updated_at": "2026-12-12 13:56:06",
+  "updated_at": "2026-12-12 14:11:05",
   "stats": {
     "total": 500,
-    "pending": 45,
-    "checked": 455,
+    "pending": 46,
+    "checked": 454,
     "wins": 250,
-    "win_pct": 54.9,
+    "win_pct": 55.1,
     "by_symbol": {
+      "ETHUSDT": {
+        "total": 98,
+        "checked": 88,
+        "wins": 49,
+        "win_pct": 55.7
+      },
       "ARBUSDT": {
         "total": 91,
         "checked": 82,
@@ -9388,12 +9391,6 @@
         "wins": 52,
         "win_pct": 56.5
       },
-      "ETHUSDT": {
-        "total": 97,
-        "checked": 88,
-        "wins": 49,
-        "win_pct": 55.7
-      },
       "TIAUSDT": {
         "total": 99,
         "checked": 94,
@@ -9401,10 +9398,10 @@
         "win_pct": 52.1
       },
       "INJUSDT": {
-        "total": 110,
-        "checked": 99,
+        "total": 109,
+        "checked": 98,
         "wins": 54,
-        "win_pct": 54.5
+        "win_pct": 55.1
       }
     }
   }
