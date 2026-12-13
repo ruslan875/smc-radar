@@ -3,6 +3,22 @@
   "check_candles": 24,
   "signals": [
     {
+      "id": "TIAUSDT|60|1797192000000|LONG",
+      "ts": 1797196058,
+      "candle": 1797192000000,
+      "symbol": "TIAUSDT",
+      "side": "LONG",
+      "entry": 0.2348,
+      "tp": 0.23956785714285714,
+      "sl": 0.23193928571428574,
+      "votes": {
+        "long": 9,
+        "short": 2,
+        "neutral": 23
+      },
+      "outcome": null
+    },
+    {
       "id": "INJUSDT|60|1797184800000|LONG",
       "ts": 1797188488,
       "candle": 1797184800000,
@@ -512,7 +528,10 @@
         "short": 3,
         "neutral": 22
       },
-      "outcome": null
+      "outcome": "loss",
+      "outcome_pct": -0.409,
+      "outcome_close": 4.871,
+      "outcome_candle": 1797195600000
     },
     {
       "id": "TIAUSDT|60|1797102000000|LONG",
@@ -9386,46 +9405,27 @@
       "outcome_pct": 5.022,
       "outcome_close": 73.82,
       "outcome_candle": 1796151600000
-    },
-    {
-      "id": "INJUSDT|60|1796061600000|LONG",
-      "ts": 1796065862,
-      "candle": 1796061600000,
-      "symbol": "INJUSDT",
-      "side": "LONG",
-      "entry": 5.901,
-      "tp": 6.136714285714286,
-      "sl": 5.759571428571428,
-      "votes": {
-        "long": 10,
-        "short": 2,
-        "neutral": 22
-      },
-      "outcome": "win",
-      "outcome_pct": 5.236,
-      "outcome_close": 6.21,
-      "outcome_candle": 1796148000000
     }
   ],
-  "updated_at": "2026-12-13 23:52:22",
+  "updated_at": "2026-12-14 00:07:48",
   "stats": {
     "total": 500,
     "pending": 32,
     "checked": 468,
-    "wins": 247,
-    "win_pct": 52.8,
+    "wins": 246,
+    "win_pct": 52.6,
     "by_symbol": {
-      "INJUSDT": {
-        "total": 105,
-        "checked": 100,
-        "wins": 53,
-        "win_pct": 53.0
-      },
       "TIAUSDT": {
-        "total": 103,
+        "total": 104,
         "checked": 95,
         "wins": 48,
         "win_pct": 50.5
+      },
+      "INJUSDT": {
+        "total": 104,
+        "checked": 100,
+        "wins": 52,
+        "win_pct": 52.0
       },
       "SOLUSDT": {
         "total": 103,
