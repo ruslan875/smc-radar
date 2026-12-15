@@ -720,7 +720,10 @@
         "short": 4,
         "neutral": 20
       },
-      "outcome": null
+      "outcome": "loss",
+      "outcome_pct": -0.726,
+      "outcome_close": 4.788,
+      "outcome_candle": 1797343200000
     },
     {
       "id": "INJUSDT|60|1797253200000|LONG",
@@ -9368,13 +9371,13 @@
       "outcome_candle": 1796288400000
     }
   ],
-  "updated_at": "2026-12-15 16:54:45",
+  "updated_at": "2026-12-15 17:09:54",
   "stats": {
     "total": 500,
-    "pending": 45,
-    "checked": 455,
+    "pending": 44,
+    "checked": 456,
     "wins": 218,
-    "win_pct": 47.9,
+    "win_pct": 47.8,
     "by_symbol": {
       "TIAUSDT": {
         "total": 101,
@@ -9396,9 +9399,9 @@
       },
       "INJUSDT": {
         "total": 102,
-        "checked": 93,
+        "checked": 94,
         "wins": 44,
-        "win_pct": 47.3
+        "win_pct": 46.8
       },
       "SOLUSDT": {
         "total": 103,
