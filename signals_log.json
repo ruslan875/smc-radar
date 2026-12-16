@@ -3,6 +3,22 @@
   "check_candles": 24,
   "signals": [
     {
+      "id": "ETHUSDT|60|1797444000000|LONG",
+      "ts": 1797449433,
+      "candle": 1797444000000,
+      "symbol": "ETHUSDT",
+      "side": "LONG",
+      "entry": 1341.3,
+      "tp": 1392.0874999999999,
+      "sl": 1310.8274999999999,
+      "votes": {
+        "long": 11,
+        "short": 2,
+        "neutral": 21
+      },
+      "outcome": null
+    },
+    {
       "id": "SOLUSDT|60|1797444000000|LONG",
       "ts": 1797448522,
       "candle": 1797444000000,
@@ -9374,40 +9390,27 @@
       "outcome_pct": 5.183,
       "outcome_close": 0.11812,
       "outcome_candle": 1796382000000
-    },
-    {
-      "id": "SOLUSDT|60|1796295600000|LONG",
-      "ts": 1796299255,
-      "candle": 1796295600000,
-      "symbol": "SOLUSDT",
-      "side": "LONG",
-      "entry": 64.17,
-      "tp": 67.14142857142858,
-      "sl": 62.38714285714286,
-      "votes": {
-        "long": 13,
-        "short": 7,
-        "neutral": 14
-      },
-      "outcome": "win",
-      "outcome_pct": 4.145,
-      "outcome_close": 66.83,
-      "outcome_candle": 1796382000000
     }
   ],
-  "updated_at": "2026-12-16 22:15:39",
+  "updated_at": "2026-12-16 22:30:55",
   "stats": {
     "total": 500,
-    "pending": 36,
-    "checked": 464,
-    "wins": 238,
-    "win_pct": 51.3,
+    "pending": 37,
+    "checked": 463,
+    "wins": 237,
+    "win_pct": 51.2,
     "by_symbol": {
+      "ETHUSDT": {
+        "total": 104,
+        "checked": 97,
+        "wins": 43,
+        "win_pct": 44.3
+      },
       "SOLUSDT": {
-        "total": 103,
-        "checked": 96,
-        "wins": 54,
-        "win_pct": 56.2
+        "total": 102,
+        "checked": 95,
+        "wins": 53,
+        "win_pct": 55.8
       },
       "TIAUSDT": {
         "total": 100,
@@ -9426,12 +9429,6 @@
         "checked": 82,
         "wins": 42,
         "win_pct": 51.2
-      },
-      "ETHUSDT": {
-        "total": 103,
-        "checked": 97,
-        "wins": 43,
-        "win_pct": 44.3
       }
     }
   }
