@@ -3,6 +3,22 @@
   "check_candles": 24,
   "signals": [
     {
+      "id": "ARBUSDT|60|1797454800000|SHORT",
+      "ts": 1797458537,
+      "candle": 1797454800000,
+      "symbol": "ARBUSDT",
+      "side": "SHORT",
+      "entry": 0.09879,
+      "tp": 0.09402214285714286,
+      "sl": 0.10165071428571429,
+      "votes": {
+        "long": 2,
+        "short": 8,
+        "neutral": 24
+      },
+      "outcome": null
+    },
+    {
       "id": "ETHUSDT|60|1797444000000|LONG",
       "ts": 1797449433,
       "candle": 1797444000000,
@@ -544,7 +560,10 @@
         "short": 2,
         "neutral": 20
       },
-      "outcome": null
+      "outcome": "win",
+      "outcome_pct": 0.95,
+      "outcome_close": 0.09887,
+      "outcome_candle": 1797458400000
     },
     {
       "id": "TIAUSDT|60|1797368400000|SHORT",
@@ -9380,28 +9399,9 @@
       "outcome_pct": 3.59,
       "outcome_close": 6.088,
       "outcome_candle": 1796382000000
-    },
-    {
-      "id": "ARBUSDT|60|1796295600000|LONG",
-      "ts": 1796299257,
-      "candle": 1796295600000,
-      "symbol": "ARBUSDT",
-      "side": "LONG",
-      "entry": 0.1123,
-      "tp": 0.11856071428571428,
-      "sl": 0.10854357142857143,
-      "votes": {
-        "long": 10,
-        "short": 2,
-        "neutral": 22
-      },
-      "outcome": "win",
-      "outcome_pct": 5.183,
-      "outcome_close": 0.11812,
-      "outcome_candle": 1796382000000
     }
   ],
-  "updated_at": "2026-12-17 00:47:30",
+  "updated_at": "2026-12-17 01:02:29",
   "stats": {
     "total": 500,
     "pending": 34,
@@ -9409,6 +9409,12 @@
     "wins": 240,
     "win_pct": 51.5,
     "by_symbol": {
+      "ARBUSDT": {
+        "total": 91,
+        "checked": 82,
+        "wins": 42,
+        "win_pct": 51.2
+      },
       "ETHUSDT": {
         "total": 104,
         "checked": 98,
@@ -9432,12 +9438,6 @@
         "checked": 97,
         "wins": 52,
         "win_pct": 53.6
-      },
-      "ARBUSDT": {
-        "total": 91,
-        "checked": 82,
-        "wins": 42,
-        "win_pct": 51.2
       }
     }
   }
