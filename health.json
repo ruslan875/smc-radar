@@ -5,24 +5,24 @@
       "trades_total": 50,
       "losing_streak": 1,
       "risk_budget_usdt": 50.0,
-      "risk_used_usdt_week": 24.74,
+      "risk_used_usdt_week": 24.83,
       "daily_risk_limit_usdt": 15.0,
-      "risk_used_usdt_today": 23.91,
+      "risk_used_usdt_today": 24.0,
       "median_risk_recent_usdt": 12.93,
       "last_risk_usdt": 19.97,
       "position_size_ratio": 1.54,
       "win_rate_pct": 84.0,
       "avg_net_r": null,
-      "note": "R \u043d\u0435 \u0441\u0447\u0438\u0442\u0430\u0435\u0442\u0441\u044f \u0434\u043b\u044f \u0430\u0432\u0442\u043e-\u0438\u043c\u043f\u043e\u0440\u0442\u0430 \u0441 \u0431\u0438\u0440\u0436 -- \u043d\u0435\u0442 \u0434\u0430\u043d\u043d\u044b\u0445 \u043e \u0442\u0432\u043e\u0451\u043c \u043f\u043b\u0430\u043d\u043e\u0432\u043e\u043c \u0441\u0442\u043e\u043f\u0435, \u0442\u043e\u043b\u044c\u043a\u043e \u0444\u0430\u043a\u0442 \u0432\u0445\u043e\u0434\u0430/\u0432\u044b\u0445\u043e\u0434\u0430. \u0423\u0447\u0442\u0435\u043d\u043e \u043e\u0442\u043a\u0440\u044b\u0442\u044b\u0445 \u043f\u043e\u0437\u0438\u0446\u0438\u0439: 2 (\u0440\u0438\u0441\u043a \u0441\u0435\u0439\u0447\u0430\u0441: 23.91 USDT).",
+      "note": "R \u043d\u0435 \u0441\u0447\u0438\u0442\u0430\u0435\u0442\u0441\u044f \u0434\u043b\u044f \u0430\u0432\u0442\u043e-\u0438\u043c\u043f\u043e\u0440\u0442\u0430 \u0441 \u0431\u0438\u0440\u0436 -- \u043d\u0435\u0442 \u0434\u0430\u043d\u043d\u044b\u0445 \u043e \u0442\u0432\u043e\u0451\u043c \u043f\u043b\u0430\u043d\u043e\u0432\u043e\u043c \u0441\u0442\u043e\u043f\u0435, \u0442\u043e\u043b\u044c\u043a\u043e \u0444\u0430\u043a\u0442 \u0432\u0445\u043e\u0434\u0430/\u0432\u044b\u0445\u043e\u0434\u0430. \u0423\u0447\u0442\u0435\u043d\u043e \u043e\u0442\u043a\u0440\u044b\u0442\u044b\u0445 \u043f\u043e\u0437\u0438\u0446\u0438\u0439: 2 (\u0440\u0438\u0441\u043a \u0441\u0435\u0439\u0447\u0430\u0441: 24.0 USDT).",
       "open_positions": [
         {
           "symbol": "ARBUSDT",
           "side": "long",
           "qty": 481.3,
           "avg_entry_price": 0.11761608,
-          "mark_price": 0.1048,
-          "unrealized_pnl": -6.17,
-          "position_value": 50.44,
+          "mark_price": 0.10467,
+          "unrealized_pnl": -6.23,
+          "position_value": 50.38,
           "leverage": 5.0,
           "stop_loss": 0.03426,
           "take_profit": null
@@ -32,18 +32,18 @@
           "side": "long",
           "qty": 0.06,
           "avg_entry_price": 1762.715,
-          "mark_price": 1466.99,
-          "unrealized_pnl": -17.74,
-          "position_value": 88.02,
+          "mark_price": 1466.59,
+          "unrealized_pnl": -17.77,
+          "position_value": 88.0,
           "leverage": 5.0,
           "stop_loss": 573.92,
           "take_profit": null
         }
       ],
       "risk_used_closed_usdt": 0.83,
-      "risk_used_open_now_usdt": 23.91,
-      "risk_used_pct": 49.5,
-      "daily_risk_used_pct": 159.4,
+      "risk_used_open_now_usdt": 24.0,
+      "risk_used_pct": 49.7,
+      "daily_risk_used_pct": 160.0,
       "state": "critical",
       "state_label": "\u041a\u0440\u0438\u0442\u0438\u0447\u0435\u0441\u043a\u043e\u0435 \u0441\u043e\u0441\u0442\u043e\u044f\u043d\u0438\u0435",
       "display_name": "Bybit",
@@ -866,11 +866,11 @@
         ]
       ],
       "balance": {
-        "equity": 41.48,
-        "wallet_balance": 65.38,
-        "available": 13.7,
-        "unrealized_pnl": -23.9,
-        "initial_margin": 27.79,
+        "equity": 41.4,
+        "wallet_balance": 65.37,
+        "available": 13.62,
+        "unrealized_pnl": -23.97,
+        "initial_margin": 27.78,
         "maintenance_margin": 0.87,
         "margin_ratio_pct": 2.1
       }
@@ -6177,9 +6177,29 @@
       ]
     }
   },
-  "generated_at": "2026-12-17T18:53:31",
+  "generated_at": "2026-12-17T19:08:35",
   "tested_signals": {
     "signals": [
+      {
+        "symbol": "DOGEUSDT",
+        "side": "LONG",
+        "entry": 0.04663,
+        "sl": 0.045534919690073956,
+        "tp": null,
+        "since": 1797508800000,
+        "bars": 1.0,
+        "fresh": true,
+        "be": false,
+        "strategy": "\u043f\u0440\u043e\u0431\u043e\u0439 10-\u0441\u0432\u0435\u0447\u043d\u043e\u0433\u043e \u043c\u0430\u043a\u0441\u0438\u043c\u0443\u043c\u0430 \u00b7 \u043e\u0431\u044a\u0451\u043c \u00d71.5 \u00b7 \u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433 1.0 ATR",
+        "tf": "4h",
+        "exchange": "Bybit",
+        "proof": "\u0431\u044d\u043a\u0442\u0435\u0441\u0442: DOGE \u0432\u043f\u0435\u0440\u0451\u0434: 40 \u0441\u0434\u0435\u043b\u043e\u043a, PF 2.22, +27.9R (\u043f\u043e\u043b\u043e\u0432\u0438\u043d\u044b +1.1/+26.7R); \u043d\u0430 \u0441\u043b\u0443\u0447\u0430\u0439\u043d\u044b\u0445 \u0434\u0430\u043d \u00b7 \u0431\u0443\u043c\u0430\u0433\u0430 \u0441 28.10",
+        "status": "\u0440\u0430\u0431\u043e\u0442\u0430\u0435\u0442",
+        "dur": {
+          "n": 2
+        },
+        "eta": null
+      },
       {
         "symbol": "LINKUSDT",
         "side": "LONG",
@@ -6265,12 +6285,12 @@
         "proof": "OKX 4h +14.9R, 11/12",
         "status": "\u0440\u0430\u0431\u043e\u0442\u0430\u0435\u0442",
         "dur": {
-          "n": 89,
+          "n": 91,
           "med_h": 52.0,
-          "win_h": 164.0,
-          "loss_h": 32.0
+          "win_h": 156.0,
+          "loss_h": 36.0
         },
-        "eta": 1798070400000
+        "eta": 1798041600000
       },
       {
         "symbol": "LINKUSDT",
@@ -6325,7 +6345,7 @@
         "sl": 43791.67034710043,
         "tp": null,
         "since": 1797465600000,
-        "bars": 7.9,
+        "bars": 8.1,
         "fresh": false,
         "be": false,
         "strategy": "\u0440\u0430\u0437\u0432\u043e\u0440\u043e\u0442 Supertrend \u00d72 \u00b7 \u0441\u0442\u043e\u043f 1.5 ATR \u00b7 \u0432\u044b\u0445\u043e\u0434 \u043f\u043e \u043e\u0431\u0440\u0430\u0442\u043d\u043e\u043c\u0443 \u043f",
@@ -6348,7 +6368,7 @@
         "sl": 0.07295932673267327,
         "tp": 0.05973134653465345,
         "since": 1797436800000,
-        "bars": 11.9,
+        "bars": 12.1,
         "fresh": false,
         "be": false,
         "strategy": "\u041f\u0440\u043e\u0431\u043e\u0439 \u043a\u0430\u043d\u0430\u043b\u0430 100 \u00b7 2R",
@@ -6357,35 +6377,12 @@
         "proof": "\u0442\u0435\u0441\u0442: \u0441\u043c. \u043f\u0435\u0440\u0435\u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 180/90/30 \u0434\u043d\u0435\u0439 \u043d\u0438\u0436\u0435",
         "status": "\u0440\u0430\u0431\u043e\u0442\u0430\u0435\u0442",
         "dur": {
-          "n": 157,
-          "med_h": 28.0,
+          "n": 158,
+          "med_h": 30.0,
           "win_h": 42.0,
           "loss_h": 24.0
         },
         "eta": 1797588000000
-      },
-      {
-        "symbol": "BTCUSDT",
-        "side": "SHORT",
-        "entry": 42820.9,
-        "sl": 46040.7,
-        "tp": 33161.500000000015,
-        "since": 1797422400000,
-        "bars": 7.0,
-        "fresh": false,
-        "be": false,
-        "strategy": "Donchian 20 \u043f\u043e \u0442\u0440\u0435\u043d\u0434\u0443 \u00b7 3R",
-        "tf": "4h",
-        "exchange": "Bybit",
-        "proof": "\u043e\u0431\u0435 \u043f\u043e\u043b\u043e\u0432\u0438\u043d\u044b \u0432 \u043f\u043b\u044e\u0441\u0435, 11/12",
-        "status": "\u0440\u0430\u0431\u043e\u0442\u0430\u0435\u0442",
-        "dur": {
-          "n": 44,
-          "med_h": 128.0,
-          "win_h": 208.0,
-          "loss_h": 32.0
-        },
-        "eta": 1798171200000
       },
       {
         "symbol": "LTCUSDT",
@@ -6495,81 +6492,12 @@
         "proof": "OKX 4h +14.9R, 11/12",
         "status": "\u0440\u0430\u0431\u043e\u0442\u0430\u0435\u0442",
         "dur": {
-          "n": 89,
+          "n": 91,
           "med_h": 52.0,
-          "win_h": 164.0,
-          "loss_h": 32.0
+          "win_h": 156.0,
+          "loss_h": 36.0
         },
-        "eta": 1797912000000
-      },
-      {
-        "symbol": "BNBUSDT",
-        "side": "SHORT",
-        "entry": 420.7,
-        "sl": 444.5,
-        "tp": 349.3,
-        "since": 1797321600000,
-        "bars": 14.0,
-        "fresh": false,
-        "be": false,
-        "strategy": "Donchian 20 \u043f\u043e \u0442\u0440\u0435\u043d\u0434\u0443 \u00b7 3R",
-        "tf": "4h",
-        "exchange": "OKX",
-        "proof": "OKX 4h +14.9R, 11/12",
-        "status": "\u0440\u0430\u0431\u043e\u0442\u0430\u0435\u0442",
-        "dur": {
-          "n": 89,
-          "med_h": 52.0,
-          "win_h": 164.0,
-          "loss_h": 32.0
-        },
-        "eta": 1797912000000
-      },
-      {
-        "symbol": "XRPUSDT",
-        "side": "SHORT",
-        "entry": 0.7455,
-        "sl": 0.778088930693069,
-        "tp": 0.6803221386138623,
-        "since": 1797285600000,
-        "bars": 32.9,
-        "fresh": false,
-        "be": false,
-        "strategy": "\u041f\u0440\u043e\u0431\u043e\u0439 \u043a\u0430\u043d\u0430\u043b\u0430 100 \u00b7 2R",
-        "tf": "2h",
-        "exchange": "Bybit",
-        "proof": "\u0442\u0435\u0441\u0442: \u0441\u043c. \u043f\u0435\u0440\u0435\u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 180/90/30 \u0434\u043d\u0435\u0439 \u043d\u0438\u0436\u0435",
-        "status": "\u0440\u0430\u0431\u043e\u0442\u0430\u0435\u0442",
-        "dur": {
-          "n": 157,
-          "med_h": 28.0,
-          "win_h": 42.0,
-          "loss_h": 24.0
-        },
-        "eta": 1797436800000
-      },
-      {
-        "symbol": "XRPUSDT",
-        "side": "SHORT",
-        "entry": 0.7455,
-        "sl": 0.77745,
-        "tp": 0.6496500000000003,
-        "since": 1797278400000,
-        "bars": 17.0,
-        "fresh": false,
-        "be": false,
-        "strategy": "Donchian 20 \u043f\u043e \u0442\u0440\u0435\u043d\u0434\u0443 \u00b7 3R",
-        "tf": "4h",
-        "exchange": "Bybit",
-        "proof": "\u043e\u0431\u0435 \u043f\u043e\u043b\u043e\u0432\u0438\u043d\u044b \u0432 \u043f\u043b\u044e\u0441\u0435, 11/12",
-        "status": "\u0440\u0430\u0431\u043e\u0442\u0430\u0435\u0442",
-        "dur": {
-          "n": 44,
-          "med_h": 128.0,
-          "win_h": 208.0,
-          "loss_h": 32.0
-        },
-        "eta": 1798027200000
+        "eta": 1797883200000
       },
       {
         "symbol": "XRPUSDT",
@@ -6593,29 +6521,6 @@
           "loss_h": 32.0
         },
         "eta": 1797307200000
-      },
-      {
-        "symbol": "SOLUSDT",
-        "side": "SHORT",
-        "entry": 57.94,
-        "sl": 57.6465,
-        "tp": 49.135,
-        "since": 1796947200000,
-        "bars": 40.0,
-        "fresh": false,
-        "be": false,
-        "strategy": "Donchian 20 \u043f\u043e \u0442\u0440\u0435\u043d\u0434\u0443 \u00b7 3R",
-        "tf": "4h",
-        "exchange": "OKX",
-        "proof": "OKX 4h +14.9R, 11/12",
-        "status": "\u0440\u0430\u0431\u043e\u0442\u0430\u0435\u0442",
-        "dur": {
-          "n": 89,
-          "med_h": 52.0,
-          "win_h": 164.0,
-          "loss_h": 32.0
-        },
-        "eta": 1797537600000
       },
       {
         "symbol": "DOGEUSDT",
@@ -6673,12 +6578,12 @@
         "proof": "OKX 4h +14.9R, 11/12",
         "status": "\u0440\u0430\u0431\u043e\u0442\u0430\u0435\u0442",
         "dur": {
-          "n": 89,
+          "n": 91,
           "med_h": 52.0,
-          "win_h": 164.0,
-          "loss_h": 32.0
+          "win_h": 156.0,
+          "loss_h": 36.0
         },
-        "eta": 1797076800000
+        "eta": 1797048000000
       },
       {
         "symbol": "DOGEUSDT",
@@ -6696,8 +6601,8 @@
         "proof": "\u043e\u0431\u0435 \u043f\u043e\u043b\u043e\u0432\u0438\u043d\u044b \u0432 \u043f\u043b\u044e\u0441\u0435, 11/12",
         "status": "\u0440\u0430\u0431\u043e\u0442\u0430\u0435\u0442",
         "dur": {
-          "n": 44,
-          "med_h": 128.0,
+          "n": 46,
+          "med_h": 116.0,
           "win_h": 208.0,
           "loss_h": 32.0
         },
@@ -6857,12 +6762,12 @@
         "proof": "OKX 4h +14.9R, 11/12",
         "status": "\u0440\u0430\u0431\u043e\u0442\u0430\u0435\u0442",
         "dur": {
-          "n": 89,
+          "n": 91,
           "med_h": 52.0,
-          "win_h": 164.0,
-          "loss_h": 32.0
+          "win_h": 156.0,
+          "loss_h": 36.0
         },
-        "eta": 1797019200000
+        "eta": 1796990400000
       },
       {
         "symbol": "ETHUSDT",
@@ -7032,7 +6937,7 @@
         "sl": 55770.73105296408,
         "tp": null,
         "since": 1796378400000,
-        "bars": 158.9,
+        "bars": 159.1,
         "fresh": false,
         "be": false,
         "strategy": "HA \u00d718 \u043f\u0435\u0440\u0435\u0432\u043e\u0440\u043e\u0442 (LE VAN DO)",
@@ -7055,7 +6960,7 @@
         "sl": 0.1485148044836466,
         "tp": null,
         "since": 1796378400000,
-        "bars": 158.9,
+        "bars": 159.1,
         "fresh": false,
         "be": false,
         "strategy": "HA \u00d718 \u043f\u0435\u0440\u0435\u0432\u043e\u0440\u043e\u0442 (LE VAN DO)",
@@ -7078,7 +6983,7 @@
         "sl": 71.85730737662774,
         "tp": null,
         "since": 1796378400000,
-        "bars": 158.9,
+        "bars": 159.1,
         "fresh": false,
         "be": false,
         "strategy": "HA \u00d718 \u043f\u0435\u0440\u0435\u0432\u043e\u0440\u043e\u0442 (LE VAN DO)",
@@ -7147,7 +7052,7 @@
         "sl": 194.2302812550042,
         "tp": null,
         "since": 1795212000000,
-        "bars": 320.9,
+        "bars": 321.1,
         "fresh": false,
         "be": false,
         "strategy": "HA \u00d718 \u043f\u0435\u0440\u0435\u0432\u043e\u0440\u043e\u0442 (LE VAN DO)",
@@ -7170,7 +7075,7 @@
         "sl": 7.668183142637108,
         "tp": null,
         "since": 1794693600000,
-        "bars": 392.9,
+        "bars": 393.1,
         "fresh": false,
         "be": false,
         "strategy": "HA \u00d718 \u043f\u0435\u0440\u0435\u0432\u043e\u0440\u043e\u0442 (LE VAN DO)",
@@ -7216,7 +7121,7 @@
         "sl": 228.54339567574402,
         "tp": null,
         "since": 1794373200000,
-        "bars": 874.9,
+        "bars": 875.1,
         "fresh": false,
         "be": false,
         "strategy": "HA \u00d718 \u043f\u0435\u0440\u0435\u0432\u043e\u0440\u043e\u0442 (LE VAN DO)",
@@ -7262,7 +7167,7 @@
         "sl": 2305.9344773587127,
         "tp": null,
         "since": 1794045600000,
-        "bars": 482.9,
+        "bars": 483.1,
         "fresh": false,
         "be": false,
         "strategy": "HA \u00d718 \u043f\u0435\u0440\u0435\u0432\u043e\u0440\u043e\u0442 (LE VAN DO)",
@@ -7285,7 +7190,7 @@
         "sl": 2316.9076533321004,
         "tp": null,
         "since": 1793919600000,
-        "bars": 1000.9,
+        "bars": 1001.1,
         "fresh": false,
         "be": false,
         "strategy": "HA \u00d718 \u043f\u0435\u0440\u0435\u0432\u043e\u0440\u043e\u0442 (LE VAN DO)",
@@ -7308,7 +7213,7 @@
         "sl": 92.9457204441936,
         "tp": null,
         "since": 1793919600000,
-        "bars": 1000.9,
+        "bars": 1001.1,
         "fresh": false,
         "be": false,
         "strategy": "HA \u00d718 \u043f\u0435\u0440\u0435\u0432\u043e\u0440\u043e\u0442 (LE VAN DO)",
@@ -7331,7 +7236,7 @@
         "sl": 11.161045420928282,
         "tp": null,
         "since": 1793919600000,
-        "bars": 1000.9,
+        "bars": 1001.1,
         "fresh": false,
         "be": false,
         "strategy": "HA \u00d718 \u043f\u0435\u0440\u0435\u0432\u043e\u0440\u043e\u0442 (LE VAN DO)",
@@ -7354,7 +7259,7 @@
         "sl": 53.60196985234561,
         "tp": null,
         "since": 1793919600000,
-        "bars": 1000.9,
+        "bars": 1001.1,
         "fresh": false,
         "be": false,
         "strategy": "HA \u00d718 \u043f\u0435\u0440\u0435\u0432\u043e\u0440\u043e\u0442 (LE VAN DO)",
@@ -7377,7 +7282,7 @@
         "sl": 8.54349978124589,
         "tp": null,
         "since": 1793919600000,
-        "bars": 1000.9,
+        "bars": 1001.1,
         "fresh": false,
         "be": false,
         "strategy": "HA \u00d718 \u043f\u0435\u0440\u0435\u0432\u043e\u0440\u043e\u0442 (LE VAN DO)",
@@ -7400,7 +7305,7 @@
         "sl": 78126.16170860766,
         "tp": null,
         "since": 1793919600000,
-        "bars": 1000.9,
+        "bars": 1001.1,
         "fresh": false,
         "be": false,
         "strategy": "HA \u00d718 \u043f\u0435\u0440\u0435\u0432\u043e\u0440\u043e\u0442 (LE VAN DO)",
@@ -7423,7 +7328,7 @@
         "sl": 1.250395834038614,
         "tp": null,
         "since": 1793919600000,
-        "bars": 1000.9,
+        "bars": 1001.1,
         "fresh": false,
         "be": false,
         "strategy": "HA \u00d718 \u043f\u0435\u0440\u0435\u0432\u043e\u0440\u043e\u0442 (LE VAN DO)",
@@ -7446,7 +7351,7 @@
         "sl": 0.07389010493984588,
         "tp": null,
         "since": 1793919600000,
-        "bars": 1000.9,
+        "bars": 1001.1,
         "fresh": false,
         "be": false,
         "strategy": "HA \u00d718 \u043f\u0435\u0440\u0435\u0432\u043e\u0440\u043e\u0442 (LE VAN DO)",
@@ -7469,7 +7374,7 @@
         "sl": 704.9153959641095,
         "tp": null,
         "since": 1793919600000,
-        "bars": 1000.9,
+        "bars": 1001.1,
         "fresh": false,
         "be": false,
         "strategy": "HA \u00d718 \u043f\u0435\u0440\u0435\u0432\u043e\u0440\u043e\u0442 (LE VAN DO)",
@@ -7492,7 +7397,7 @@
         "sl": 0.1894421029413036,
         "tp": null,
         "since": 1793919600000,
-        "bars": 1000.9,
+        "bars": 1001.1,
         "fresh": false,
         "be": false,
         "strategy": "HA \u00d718 \u043f\u0435\u0440\u0435\u0432\u043e\u0440\u043e\u0442 (LE VAN DO)",
@@ -7515,7 +7420,7 @@
         "sl": 1.2679574384187495,
         "tp": null,
         "since": 1793916000000,
-        "bars": 500.9,
+        "bars": 501.1,
         "fresh": false,
         "be": false,
         "strategy": "HA \u00d718 \u043f\u0435\u0440\u0435\u0432\u043e\u0440\u043e\u0442 (LE VAN DO)",
@@ -7581,7 +7486,7 @@
         "sl": 2262.3156933060513,
         "tp": null,
         "since": 1793718000000,
-        "bars": 1056.9,
+        "bars": 1057.1,
         "fresh": false,
         "be": false,
         "strategy": "Trendilo",
@@ -7604,7 +7509,7 @@
         "sl": 0.07421284955853565,
         "tp": null,
         "since": 1793718000000,
-        "bars": 1056.9,
+        "bars": 1057.1,
         "fresh": false,
         "be": false,
         "strategy": "Trendilo",
@@ -7627,7 +7532,7 @@
         "sl": 84.737152141903,
         "tp": null,
         "since": 1793718000000,
-        "bars": 1056.9,
+        "bars": 1057.1,
         "fresh": false,
         "be": false,
         "strategy": "Trendilo",
@@ -7650,7 +7555,7 @@
         "sl": 2251.227669714209,
         "tp": null,
         "since": 1793718000000,
-        "bars": 1056.9,
+        "bars": 1057.1,
         "fresh": false,
         "be": false,
         "strategy": "Stocks Algo (Chandelier)",
@@ -7670,7 +7575,7 @@
         "sl": 76734.19186107826,
         "tp": null,
         "since": 1793718000000,
-        "bars": 1056.9,
+        "bars": 1057.1,
         "fresh": false,
         "be": false,
         "strategy": "Stocks Algo (Chandelier)",
@@ -7690,7 +7595,7 @@
         "sl": 0.07421284955853565,
         "tp": null,
         "since": 1793718000000,
-        "bars": 1056.9,
+        "bars": 1057.1,
         "fresh": false,
         "be": false,
         "strategy": "Stocks Algo (Chandelier)",
@@ -7710,7 +7615,7 @@
         "sl": 53.87341229979198,
         "tp": null,
         "since": 1793714400000,
-        "bars": 1057.9,
+        "bars": 1058.1,
         "fresh": false,
         "be": false,
         "strategy": "Stocks Algo (Chandelier)",
@@ -7730,7 +7635,7 @@
         "sl": 222.40408430076974,
         "tp": null,
         "since": 1793714400000,
-        "bars": 1057.9,
+        "bars": 1058.1,
         "fresh": false,
         "be": false,
         "strategy": "Stocks Algo (Chandelier)",
@@ -7750,7 +7655,7 @@
         "sl": 84.08971047226619,
         "tp": null,
         "since": 1793714400000,
-        "bars": 1057.9,
+        "bars": 1058.1,
         "fresh": false,
         "be": false,
         "strategy": "Stocks Algo (Chandelier)",
@@ -7770,7 +7675,7 @@
         "sl": 84.03481433849822,
         "tp": null,
         "since": 1793714400000,
-        "bars": 528.9,
+        "bars": 529.1,
         "fresh": false,
         "be": false,
         "strategy": "Stocks Algo (Chandelier)",
@@ -7790,7 +7695,7 @@
         "sl": 83.41275954023409,
         "tp": null,
         "since": 1793714400000,
-        "bars": 528.9,
+        "bars": 529.1,
         "fresh": false,
         "be": false,
         "strategy": "Magic TTSS",
@@ -7810,7 +7715,7 @@
         "sl": 2255.7667033976,
         "tp": null,
         "since": 1793714400000,
-        "bars": 528.9,
+        "bars": 529.1,
         "fresh": false,
         "be": false,
         "strategy": "RSITrend HMA30",
@@ -7833,7 +7738,7 @@
         "sl": 0.07394350128209476,
         "tp": null,
         "since": 1793714400000,
-        "bars": 528.9,
+        "bars": 529.1,
         "fresh": false,
         "be": false,
         "strategy": "RSITrend HMA30",
@@ -7856,7 +7761,7 @@
         "sl": 0.18640907005304433,
         "tp": null,
         "since": 1793714400000,
-        "bars": 528.9,
+        "bars": 529.1,
         "fresh": false,
         "be": false,
         "strategy": "RSITrend HMA30",
@@ -7879,7 +7784,7 @@
         "sl": 91.55166818930827,
         "tp": null,
         "since": 1793714400000,
-        "bars": 528.9,
+        "bars": 529.1,
         "fresh": false,
         "be": false,
         "strategy": "RSITrend HMA30",
@@ -7902,7 +7807,7 @@
         "sl": 53.203253545854054,
         "tp": null,
         "since": 1793714400000,
-        "bars": 528.9,
+        "bars": 529.1,
         "fresh": false,
         "be": false,
         "strategy": "RSITrend HMA30",
@@ -7925,7 +7830,7 @@
         "sl": 221.2890054835845,
         "tp": null,
         "since": 1793714400000,
-        "bars": 528.9,
+        "bars": 529.1,
         "fresh": false,
         "be": false,
         "strategy": "RSITrend HMA30",
@@ -7948,7 +7853,7 @@
         "sl": 84.39683496755396,
         "tp": null,
         "since": 1793714400000,
-        "bars": 528.9,
+        "bars": 529.1,
         "fresh": false,
         "be": false,
         "strategy": "RSITrend HMA30",
@@ -7971,7 +7876,7 @@
         "sl": 8.451741038608741,
         "tp": null,
         "since": 1793710800000,
-        "bars": 1058.9,
+        "bars": 1059.1,
         "fresh": false,
         "be": false,
         "strategy": "Stocks Algo (Chandelier)",
@@ -7991,7 +7896,7 @@
         "sl": 84.3357426420144,
         "tp": null,
         "since": 1793710800000,
-        "bars": 1058.9,
+        "bars": 1059.1,
         "fresh": false,
         "be": false,
         "strategy": "MultiST",
@@ -8011,7 +7916,7 @@
         "sl": 1.2677232631430966,
         "tp": 1.3400302105707103,
         "since": 1793707200000,
-        "bars": 529.9,
+        "bars": 530.1,
         "fresh": false,
         "be": false,
         "strategy": "Forecasting MACD+",
@@ -8051,7 +7956,7 @@
         "sl": 10.965336103823299,
         "tp": null,
         "since": 1793707200000,
-        "bars": 529.9,
+        "bars": 530.1,
         "fresh": false,
         "be": false,
         "strategy": "RSITrend HMA30",
@@ -8074,7 +7979,7 @@
         "sl": 8.375256871061744,
         "tp": null,
         "since": 1793707200000,
-        "bars": 529.9,
+        "bars": 530.1,
         "fresh": false,
         "be": false,
         "strategy": "RSITrend HMA30",
@@ -8097,7 +8002,7 @@
         "sl": 1.239257944984145,
         "tp": null,
         "since": 1793700000000,
-        "bars": 1061.9,
+        "bars": 1062.1,
         "fresh": false,
         "be": false,
         "strategy": "Trendilo",
@@ -8140,7 +8045,7 @@
         "sl": 705.9683186273471,
         "tp": null,
         "since": 1793692800000,
-        "bars": 531.9,
+        "bars": 532.1,
         "fresh": false,
         "be": false,
         "strategy": "SIMPLE EFE ALGO",
@@ -8160,7 +8065,7 @@
         "sl": 1.234910923676899,
         "tp": null,
         "since": 1793692800000,
-        "bars": 531.9,
+        "bars": 532.1,
         "fresh": false,
         "be": false,
         "strategy": "RSITrend HMA30",
@@ -8183,7 +8088,7 @@
         "sl": 94.17500461555335,
         "tp": null,
         "since": 1793685600000,
-        "bars": 532.9,
+        "bars": 533.1,
         "fresh": false,
         "be": false,
         "strategy": "Trendilo",
@@ -8243,7 +8148,7 @@
         "sl": 11.589780333604017,
         "tp": null,
         "since": 1793656800000,
-        "bars": 536.9,
+        "bars": 537.1,
         "fresh": false,
         "be": false,
         "strategy": "HA \u00d718 \u043f\u0435\u0440\u0435\u0432\u043e\u0440\u043e\u0442 (LE VAN DO)",
@@ -8266,7 +8171,7 @@
         "sl": 88.23709698200962,
         "tp": null,
         "since": 1793656800000,
-        "bars": 536.9,
+        "bars": 537.1,
         "fresh": false,
         "be": false,
         "strategy": "HA \u00d718 \u043f\u0435\u0440\u0435\u0432\u043e\u0440\u043e\u0442 (LE VAN DO)",
@@ -8335,7 +8240,7 @@
         "sl": 55.19284698470293,
         "tp": null,
         "since": 1793649600000,
-        "bars": 537.9,
+        "bars": 538.1,
         "fresh": false,
         "be": false,
         "strategy": "Trendilo",
@@ -8355,7 +8260,7 @@
         "sl": 229.7555132947996,
         "tp": null,
         "since": 1793649600000,
-        "bars": 537.9,
+        "bars": 538.1,
         "fresh": false,
         "be": false,
         "strategy": "Trendilo",
@@ -8535,7 +8440,7 @@
         "sl": 11.474595437668214,
         "tp": null,
         "since": 1793642400000,
-        "bars": 538.9,
+        "bars": 539.1,
         "fresh": false,
         "be": false,
         "strategy": "Trendilo",
@@ -8555,7 +8460,7 @@
         "sl": 78248.20929966851,
         "tp": null,
         "since": 1793642400000,
-        "bars": 538.9,
+        "bars": 539.1,
         "fresh": false,
         "be": false,
         "strategy": "Stocks Algo (Chandelier)",
@@ -8575,7 +8480,7 @@
         "sl": 78304.70435132523,
         "tp": null,
         "since": 1793635200000,
-        "bars": 1079.9,
+        "bars": 1080.1,
         "fresh": false,
         "be": false,
         "strategy": "Trendilo",
@@ -8598,7 +8503,7 @@
         "sl": 95.3584416109368,
         "tp": null,
         "since": 1793635200000,
-        "bars": 1079.9,
+        "bars": 1080.1,
         "fresh": false,
         "be": false,
         "strategy": "Trendilo",
@@ -8621,7 +8526,7 @@
         "sl": 95.3584416109368,
         "tp": null,
         "since": 1793635200000,
-        "bars": 1079.9,
+        "bars": 1080.1,
         "fresh": false,
         "be": false,
         "strategy": "Stocks Algo (Chandelier)",
@@ -8641,7 +8546,7 @@
         "sl": 11.555113875810102,
         "tp": null,
         "since": 1793635200000,
-        "bars": 539.9,
+        "bars": 540.1,
         "fresh": false,
         "be": false,
         "strategy": "Magic TTSS",
@@ -8701,7 +8606,7 @@
         "sl": 78198.92847155688,
         "tp": 75339.61458532939,
         "since": 1793628000000,
-        "bars": 540.9,
+        "bars": 541.1,
         "fresh": false,
         "be": false,
         "strategy": "Forecasting MACD+",
@@ -8721,7 +8626,7 @@
         "sl": 0.19287574284573342,
         "tp": 0.1805727714627997,
         "since": 1793628000000,
-        "bars": 540.9,
+        "bars": 541.1,
         "fresh": false,
         "be": false,
         "strategy": "Forecasting MACD+",
@@ -8741,7 +8646,7 @@
         "sl": 11.461081339864359,
         "tp": 10.520755980406925,
         "since": 1793628000000,
-        "bars": 540.9,
+        "bars": 541.1,
         "fresh": false,
         "be": false,
         "strategy": "Forecasting MACD+",
@@ -8761,7 +8666,7 @@
         "sl": 711.7807974140916,
         "tp": null,
         "since": 1793620800000,
-        "bars": 1083.9,
+        "bars": 1084.1,
         "fresh": false,
         "be": false,
         "strategy": "Trendilo",
@@ -8784,7 +8689,7 @@
         "sl": 713.0187433690215,
         "tp": null,
         "since": 1793620800000,
-        "bars": 1083.9,
+        "bars": 1084.1,
         "fresh": false,
         "be": false,
         "strategy": "Stocks Algo (Chandelier)",
@@ -8804,7 +8709,7 @@
         "sl": 78764.40693843318,
         "tp": null,
         "since": 1793620800000,
-        "bars": 541.9,
+        "bars": 542.1,
         "fresh": false,
         "be": false,
         "strategy": "Magic TTSS",
@@ -8844,7 +8749,7 @@
         "sl": 78783.49729249193,
         "tp": null,
         "since": 1793620800000,
-        "bars": 541.9,
+        "bars": 542.1,
         "fresh": false,
         "be": false,
         "strategy": "RSITrend HMA30",
@@ -8927,7 +8832,7 @@
         "sl": 55.603450503935385,
         "tp": 52.54964848819387,
         "since": 1793613600000,
-        "bars": 542.9,
+        "bars": 543.1,
         "fresh": false,
         "be": false,
         "strategy": "Forecasting MACD+",
@@ -8947,7 +8852,7 @@
         "sl": 55.79560244886238,
         "tp": null,
         "since": 1793606400000,
-        "bars": 1087.9,
+        "bars": 1088.1,
         "fresh": false,
         "be": false,
         "strategy": "Trendilo",
@@ -8970,7 +8875,7 @@
         "sl": 11.708813549667816,
         "tp": null,
         "since": 1793606400000,
-        "bars": 543.9,
+        "bars": 544.1,
         "fresh": false,
         "be": false,
         "strategy": "Stocks Algo (Chandelier)",
@@ -9010,7 +8915,7 @@
         "sl": 0.07661084165117549,
         "tp": null,
         "since": 1793606400000,
-        "bars": 543.9,
+        "bars": 544.1,
         "fresh": false,
         "be": false,
         "strategy": "Magic TTSS",
@@ -9030,7 +8935,7 @@
         "sl": 0.19482612975828484,
         "tp": null,
         "since": 1793606400000,
-        "bars": 543.9,
+        "bars": 544.1,
         "fresh": false,
         "be": false,
         "strategy": "Magic TTSS",
@@ -9050,7 +8955,7 @@
         "sl": 96.26135796341258,
         "tp": null,
         "since": 1793606400000,
-        "bars": 543.9,
+        "bars": 544.1,
         "fresh": false,
         "be": false,
         "strategy": "Magic TTSS",
@@ -9070,7 +8975,7 @@
         "sl": 56.16135987147851,
         "tp": null,
         "since": 1793606400000,
-        "bars": 543.9,
+        "bars": 544.1,
         "fresh": false,
         "be": false,
         "strategy": "Magic TTSS",
@@ -9090,7 +8995,7 @@
         "sl": 718.888753649646,
         "tp": null,
         "since": 1793606400000,
-        "bars": 543.9,
+        "bars": 544.1,
         "fresh": false,
         "be": false,
         "strategy": "Magic TTSS",
@@ -9110,7 +9015,7 @@
         "sl": 8.806473935590297,
         "tp": null,
         "since": 1793606400000,
-        "bars": 543.9,
+        "bars": 544.1,
         "fresh": false,
         "be": false,
         "strategy": "Magic TTSS",
@@ -9230,7 +9135,7 @@
         "sl": 717.8625032275781,
         "tp": null,
         "since": 1793606400000,
-        "bars": 543.9,
+        "bars": 544.1,
         "fresh": false,
         "be": false,
         "strategy": "RSITrend HMA30",
@@ -9273,7 +9178,7 @@
         "sl": 0.193161954763076,
         "tp": null,
         "since": 1793602800000,
-        "bars": 1088.9,
+        "bars": 1089.1,
         "fresh": false,
         "be": false,
         "strategy": "Trendilo",
@@ -9296,7 +9201,7 @@
         "sl": 8.736380308751603,
         "tp": null,
         "since": 1793602800000,
-        "bars": 1088.9,
+        "bars": 1089.1,
         "fresh": false,
         "be": false,
         "strategy": "Trendilo",
@@ -9319,7 +9224,7 @@
         "sl": 0.19346650631499904,
         "tp": null,
         "since": 1793602800000,
-        "bars": 1088.9,
+        "bars": 1089.1,
         "fresh": false,
         "be": false,
         "strategy": "Stocks Algo (Chandelier)",
@@ -9399,7 +9304,7 @@
         "sl": 238.8767224018463,
         "tp": null,
         "since": 1793584800000,
-        "bars": 546.9,
+        "bars": 547.1,
         "fresh": false,
         "be": false,
         "strategy": "Magic TTSS",
@@ -9419,7 +9324,7 @@
         "sl": 11.560072884234136,
         "tp": null,
         "since": 1793574000000,
-        "bars": 1096.9,
+        "bars": 1097.1,
         "fresh": false,
         "be": false,
         "strategy": "Trendilo",
@@ -9442,7 +9347,7 @@
         "sl": 91.66739181400303,
         "tp": null,
         "since": 1793466000000,
-        "bars": 1126.9,
+        "bars": 1127.1,
         "fresh": false,
         "be": false,
         "strategy": "HA \u00d718 \u043f\u0435\u0440\u0435\u0432\u043e\u0440\u043e\u0442 (LE VAN DO)",
@@ -9465,7 +9370,7 @@
         "sl": 0.07975948736232143,
         "tp": null,
         "since": 1793397600000,
-        "bars": 572.9,
+        "bars": 573.1,
         "fresh": false,
         "be": false,
         "strategy": "HA \u00d718 \u043f\u0435\u0440\u0435\u0432\u043e\u0440\u043e\u0442 (LE VAN DO)",
@@ -9488,7 +9393,7 @@
         "sl": 59.05004080788141,
         "tp": null,
         "since": 1793397600000,
-        "bars": 572.9,
+        "bars": 573.1,
         "fresh": false,
         "be": false,
         "strategy": "HA \u00d718 \u043f\u0435\u0440\u0435\u0432\u043e\u0440\u043e\u0442 (LE VAN DO)",
@@ -9511,7 +9416,7 @@
         "sl": 734.8642257414857,
         "tp": null,
         "since": 1793397600000,
-        "bars": 572.9,
+        "bars": 573.1,
         "fresh": false,
         "be": false,
         "strategy": "HA \u00d718 \u043f\u0435\u0440\u0435\u0432\u043e\u0440\u043e\u0442 (LE VAN DO)",
@@ -9600,7 +9505,7 @@
         "sl": null,
         "tp": null,
         "since": 1793246400000,
-        "bars": 593.9,
+        "bars": 594.1,
         "fresh": false,
         "be": false,
         "strategy": "Liquidity Range MACD",
@@ -9620,7 +9525,7 @@
         "sl": null,
         "tp": null,
         "since": 1792663200000,
-        "bars": 674.9,
+        "bars": 675.1,
         "fresh": false,
         "be": false,
         "strategy": "Liquidity Range MACD",
@@ -9640,7 +9545,7 @@
         "sl": null,
         "tp": null,
         "since": 1792663200000,
-        "bars": 674.9,
+        "bars": 675.1,
         "fresh": false,
         "be": false,
         "strategy": "Liquidity Range MACD",
@@ -9660,7 +9565,7 @@
         "sl": null,
         "tp": null,
         "since": 1792663200000,
-        "bars": 674.9,
+        "bars": 675.1,
         "fresh": false,
         "be": false,
         "strategy": "Liquidity Range MACD",
@@ -9680,7 +9585,7 @@
         "sl": null,
         "tp": null,
         "since": 1792656000000,
-        "bars": 675.9,
+        "bars": 676.1,
         "fresh": false,
         "be": false,
         "strategy": "Liquidity Range MACD",
@@ -9700,7 +9605,7 @@
         "sl": null,
         "tp": null,
         "since": 1792648800000,
-        "bars": 676.9,
+        "bars": 677.1,
         "fresh": false,
         "be": false,
         "strategy": "Liquidity Range MACD",
@@ -9720,7 +9625,7 @@
         "sl": null,
         "tp": null,
         "since": 1792641600000,
-        "bars": 677.9,
+        "bars": 678.1,
         "fresh": false,
         "be": false,
         "strategy": "Liquidity Range MACD",
@@ -9740,7 +9645,7 @@
         "sl": null,
         "tp": null,
         "since": 1792641600000,
-        "bars": 677.9,
+        "bars": 678.1,
         "fresh": false,
         "be": false,
         "strategy": "Liquidity Range MACD",
@@ -9760,7 +9665,7 @@
         "sl": null,
         "tp": null,
         "since": 1792641600000,
-        "bars": 677.9,
+        "bars": 678.1,
         "fresh": false,
         "be": false,
         "strategy": "Liquidity Range MACD",
@@ -9780,7 +9685,7 @@
         "sl": null,
         "tp": null,
         "since": 1792353600000,
-        "bars": 717.9,
+        "bars": 718.1,
         "fresh": false,
         "be": false,
         "strategy": "Liquidity Range MACD",
@@ -9800,7 +9705,7 @@
         "sl": null,
         "tp": null,
         "since": 1792274400000,
-        "bars": 728.9,
+        "bars": 729.1,
         "fresh": false,
         "be": false,
         "strategy": "Liquidity Range MACD",
@@ -9820,7 +9725,7 @@
         "sl": null,
         "tp": null,
         "since": 1792274400000,
-        "bars": 728.9,
+        "bars": 729.1,
         "fresh": false,
         "be": false,
         "strategy": "Liquidity Range MACD",
@@ -10111,8 +10016,8 @@
       },
       {
         "symbol": "BTCUSDT",
-        "side": "SHORT",
-        "entry": 47137.2,
+        "side": "LONG",
+        "entry": 45981.8,
         "sl": null,
         "tp": null,
         "since": null,
@@ -10122,12 +10027,12 @@
         "strategy": "ChoCh \u0440\u0430\u0437\u0432\u043e\u0440\u043e\u0442",
         "tf": "1h",
         "exchange": "Bybit",
-        "proof": "\u26a0 \u0441\u043b\u0430\u0431\u044b\u0439 \u043f\u0435\u0440\u0438\u043e\u0434: \u0432\u0436\u0438\u0432\u0443\u044e 30 \u0434\u043d -117.2% (164 \u0441\u0434) \u00b7 1h +103%, 11/12 (\u0432\u0436\u0438\u0432\u0443\u044e \u043f\u043e\u043a\u0430 \u0432 \u043c\u0438\u043d\u0443\u0441\u0435)",
+        "proof": "\u26a0 \u0441\u043b\u0430\u0431\u044b\u0439 \u043f\u0435\u0440\u0438\u043e\u0434: \u0432\u0436\u0438\u0432\u0443\u044e 30 \u0434\u043d -105.6% (162 \u0441\u0434) \u00b7 1h +103%, 11/12 (\u0432\u0436\u0438\u0432\u0443\u044e \u043f\u043e\u043a\u0430 \u0432 \u043c\u0438\u043d\u0443\u0441\u0435)",
         "status": "\u0441\u043b\u0430\u0431\u044b\u0439 \u043f\u0435\u0440\u0438\u043e\u0434",
         "dur": {
-          "n": 324,
+          "n": 326,
           "med_h": 43.0,
-          "win_h": 83.0,
+          "win_h": 84.0,
           "loss_h": 34.0
         },
         "eta": null
@@ -10145,12 +10050,12 @@
         "strategy": "ChoCh \u0440\u0430\u0437\u0432\u043e\u0440\u043e\u0442",
         "tf": "1h",
         "exchange": "Bybit",
-        "proof": "\u26a0 \u0441\u043b\u0430\u0431\u044b\u0439 \u043f\u0435\u0440\u0438\u043e\u0434: \u0432\u0436\u0438\u0432\u0443\u044e 30 \u0434\u043d -117.2% (164 \u0441\u0434) \u00b7 1h +103%, 11/12 (\u0432\u0436\u0438\u0432\u0443\u044e \u043f\u043e\u043a\u0430 \u0432 \u043c\u0438\u043d\u0443\u0441\u0435)",
+        "proof": "\u26a0 \u0441\u043b\u0430\u0431\u044b\u0439 \u043f\u0435\u0440\u0438\u043e\u0434: \u0432\u0436\u0438\u0432\u0443\u044e 30 \u0434\u043d -105.6% (162 \u0441\u0434) \u00b7 1h +103%, 11/12 (\u0432\u0436\u0438\u0432\u0443\u044e \u043f\u043e\u043a\u0430 \u0432 \u043c\u0438\u043d\u0443\u0441\u0435)",
         "status": "\u0441\u043b\u0430\u0431\u044b\u0439 \u043f\u0435\u0440\u0438\u043e\u0434",
         "dur": {
-          "n": 324,
+          "n": 326,
           "med_h": 43.0,
-          "win_h": 83.0,
+          "win_h": 84.0,
           "loss_h": 34.0
         },
         "eta": null
@@ -10168,12 +10073,12 @@
         "strategy": "ChoCh \u0440\u0430\u0437\u0432\u043e\u0440\u043e\u0442",
         "tf": "1h",
         "exchange": "Bybit",
-        "proof": "\u26a0 \u0441\u043b\u0430\u0431\u044b\u0439 \u043f\u0435\u0440\u0438\u043e\u0434: \u0432\u0436\u0438\u0432\u0443\u044e 30 \u0434\u043d -117.2% (164 \u0441\u0434) \u00b7 1h +103%, 11/12 (\u0432\u0436\u0438\u0432\u0443\u044e \u043f\u043e\u043a\u0430 \u0432 \u043c\u0438\u043d\u0443\u0441\u0435)",
+        "proof": "\u26a0 \u0441\u043b\u0430\u0431\u044b\u0439 \u043f\u0435\u0440\u0438\u043e\u0434: \u0432\u0436\u0438\u0432\u0443\u044e 30 \u0434\u043d -105.6% (162 \u0441\u0434) \u00b7 1h +103%, 11/12 (\u0432\u0436\u0438\u0432\u0443\u044e \u043f\u043e\u043a\u0430 \u0432 \u043c\u0438\u043d\u0443\u0441\u0435)",
         "status": "\u0441\u043b\u0430\u0431\u044b\u0439 \u043f\u0435\u0440\u0438\u043e\u0434",
         "dur": {
-          "n": 324,
+          "n": 326,
           "med_h": 43.0,
-          "win_h": 83.0,
+          "win_h": 84.0,
           "loss_h": 34.0
         },
         "eta": null
@@ -10191,12 +10096,12 @@
         "strategy": "ChoCh \u0440\u0430\u0437\u0432\u043e\u0440\u043e\u0442",
         "tf": "1h",
         "exchange": "Bybit",
-        "proof": "\u26a0 \u0441\u043b\u0430\u0431\u044b\u0439 \u043f\u0435\u0440\u0438\u043e\u0434: \u0432\u0436\u0438\u0432\u0443\u044e 30 \u0434\u043d -117.2% (164 \u0441\u0434) \u00b7 1h +103%, 11/12 (\u0432\u0436\u0438\u0432\u0443\u044e \u043f\u043e\u043a\u0430 \u0432 \u043c\u0438\u043d\u0443\u0441\u0435)",
+        "proof": "\u26a0 \u0441\u043b\u0430\u0431\u044b\u0439 \u043f\u0435\u0440\u0438\u043e\u0434: \u0432\u0436\u0438\u0432\u0443\u044e 30 \u0434\u043d -105.6% (162 \u0441\u0434) \u00b7 1h +103%, 11/12 (\u0432\u0436\u0438\u0432\u0443\u044e \u043f\u043e\u043a\u0430 \u0432 \u043c\u0438\u043d\u0443\u0441\u0435)",
         "status": "\u0441\u043b\u0430\u0431\u044b\u0439 \u043f\u0435\u0440\u0438\u043e\u0434",
         "dur": {
-          "n": 324,
+          "n": 326,
           "med_h": 43.0,
-          "win_h": 83.0,
+          "win_h": 84.0,
           "loss_h": 34.0
         },
         "eta": null
@@ -10214,12 +10119,12 @@
         "strategy": "ChoCh \u0440\u0430\u0437\u0432\u043e\u0440\u043e\u0442",
         "tf": "1h",
         "exchange": "Bybit",
-        "proof": "\u26a0 \u0441\u043b\u0430\u0431\u044b\u0439 \u043f\u0435\u0440\u0438\u043e\u0434: \u0432\u0436\u0438\u0432\u0443\u044e 30 \u0434\u043d -117.2% (164 \u0441\u0434) \u00b7 1h +103%, 11/12 (\u0432\u0436\u0438\u0432\u0443\u044e \u043f\u043e\u043a\u0430 \u0432 \u043c\u0438\u043d\u0443\u0441\u0435)",
+        "proof": "\u26a0 \u0441\u043b\u0430\u0431\u044b\u0439 \u043f\u0435\u0440\u0438\u043e\u0434: \u0432\u0436\u0438\u0432\u0443\u044e 30 \u0434\u043d -105.6% (162 \u0441\u0434) \u00b7 1h +103%, 11/12 (\u0432\u0436\u0438\u0432\u0443\u044e \u043f\u043e\u043a\u0430 \u0432 \u043c\u0438\u043d\u0443\u0441\u0435)",
         "status": "\u0441\u043b\u0430\u0431\u044b\u0439 \u043f\u0435\u0440\u0438\u043e\u0434",
         "dur": {
-          "n": 324,
+          "n": 326,
           "med_h": 43.0,
-          "win_h": 83.0,
+          "win_h": 84.0,
           "loss_h": 34.0
         },
         "eta": null
@@ -10237,12 +10142,12 @@
         "strategy": "ChoCh \u0440\u0430\u0437\u0432\u043e\u0440\u043e\u0442",
         "tf": "1h",
         "exchange": "Bybit",
-        "proof": "\u26a0 \u0441\u043b\u0430\u0431\u044b\u0439 \u043f\u0435\u0440\u0438\u043e\u0434: \u0432\u0436\u0438\u0432\u0443\u044e 30 \u0434\u043d -117.2% (164 \u0441\u0434) \u00b7 1h +103%, 11/12 (\u0432\u0436\u0438\u0432\u0443\u044e \u043f\u043e\u043a\u0430 \u0432 \u043c\u0438\u043d\u0443\u0441\u0435)",
+        "proof": "\u26a0 \u0441\u043b\u0430\u0431\u044b\u0439 \u043f\u0435\u0440\u0438\u043e\u0434: \u0432\u0436\u0438\u0432\u0443\u044e 30 \u0434\u043d -105.6% (162 \u0441\u0434) \u00b7 1h +103%, 11/12 (\u0432\u0436\u0438\u0432\u0443\u044e \u043f\u043e\u043a\u0430 \u0432 \u043c\u0438\u043d\u0443\u0441\u0435)",
         "status": "\u0441\u043b\u0430\u0431\u044b\u0439 \u043f\u0435\u0440\u0438\u043e\u0434",
         "dur": {
-          "n": 324,
+          "n": 326,
           "med_h": 43.0,
-          "win_h": 83.0,
+          "win_h": 84.0,
           "loss_h": 34.0
         },
         "eta": null
@@ -10260,12 +10165,12 @@
         "strategy": "ChoCh \u0440\u0430\u0437\u0432\u043e\u0440\u043e\u0442",
         "tf": "1h",
         "exchange": "Bybit",
-        "proof": "\u26a0 \u0441\u043b\u0430\u0431\u044b\u0439 \u043f\u0435\u0440\u0438\u043e\u0434: \u0432\u0436\u0438\u0432\u0443\u044e 30 \u0434\u043d -117.2% (164 \u0441\u0434) \u00b7 1h +103%, 11/12 (\u0432\u0436\u0438\u0432\u0443\u044e \u043f\u043e\u043a\u0430 \u0432 \u043c\u0438\u043d\u0443\u0441\u0435)",
+        "proof": "\u26a0 \u0441\u043b\u0430\u0431\u044b\u0439 \u043f\u0435\u0440\u0438\u043e\u0434: \u0432\u0436\u0438\u0432\u0443\u044e 30 \u0434\u043d -105.6% (162 \u0441\u0434) \u00b7 1h +103%, 11/12 (\u0432\u0436\u0438\u0432\u0443\u044e \u043f\u043e\u043a\u0430 \u0432 \u043c\u0438\u043d\u0443\u0441\u0435)",
         "status": "\u0441\u043b\u0430\u0431\u044b\u0439 \u043f\u0435\u0440\u0438\u043e\u0434",
         "dur": {
-          "n": 324,
+          "n": 326,
           "med_h": 43.0,
-          "win_h": 83.0,
+          "win_h": 84.0,
           "loss_h": 34.0
         },
         "eta": null
@@ -10283,12 +10188,12 @@
         "strategy": "ChoCh \u0440\u0430\u0437\u0432\u043e\u0440\u043e\u0442",
         "tf": "1h",
         "exchange": "Bybit",
-        "proof": "\u26a0 \u0441\u043b\u0430\u0431\u044b\u0439 \u043f\u0435\u0440\u0438\u043e\u0434: \u0432\u0436\u0438\u0432\u0443\u044e 30 \u0434\u043d -117.2% (164 \u0441\u0434) \u00b7 1h +103%, 11/12 (\u0432\u0436\u0438\u0432\u0443\u044e \u043f\u043e\u043a\u0430 \u0432 \u043c\u0438\u043d\u0443\u0441\u0435)",
+        "proof": "\u26a0 \u0441\u043b\u0430\u0431\u044b\u0439 \u043f\u0435\u0440\u0438\u043e\u0434: \u0432\u0436\u0438\u0432\u0443\u044e 30 \u0434\u043d -105.6% (162 \u0441\u0434) \u00b7 1h +103%, 11/12 (\u0432\u0436\u0438\u0432\u0443\u044e \u043f\u043e\u043a\u0430 \u0432 \u043c\u0438\u043d\u0443\u0441\u0435)",
         "status": "\u0441\u043b\u0430\u0431\u044b\u0439 \u043f\u0435\u0440\u0438\u043e\u0434",
         "dur": {
-          "n": 324,
+          "n": 326,
           "med_h": 43.0,
-          "win_h": 83.0,
+          "win_h": 84.0,
           "loss_h": 34.0
         },
         "eta": null
@@ -10306,20 +10211,20 @@
         "strategy": "ChoCh \u0440\u0430\u0437\u0432\u043e\u0440\u043e\u0442",
         "tf": "1h",
         "exchange": "Bybit",
-        "proof": "\u26a0 \u0441\u043b\u0430\u0431\u044b\u0439 \u043f\u0435\u0440\u0438\u043e\u0434: \u0432\u0436\u0438\u0432\u0443\u044e 30 \u0434\u043d -117.2% (164 \u0441\u0434) \u00b7 1h +103%, 11/12 (\u0432\u0436\u0438\u0432\u0443\u044e \u043f\u043e\u043a\u0430 \u0432 \u043c\u0438\u043d\u0443\u0441\u0435)",
+        "proof": "\u26a0 \u0441\u043b\u0430\u0431\u044b\u0439 \u043f\u0435\u0440\u0438\u043e\u0434: \u0432\u0436\u0438\u0432\u0443\u044e 30 \u0434\u043d -105.6% (162 \u0441\u0434) \u00b7 1h +103%, 11/12 (\u0432\u0436\u0438\u0432\u0443\u044e \u043f\u043e\u043a\u0430 \u0432 \u043c\u0438\u043d\u0443\u0441\u0435)",
         "status": "\u0441\u043b\u0430\u0431\u044b\u0439 \u043f\u0435\u0440\u0438\u043e\u0434",
         "dur": {
-          "n": 324,
+          "n": 326,
           "med_h": 43.0,
-          "win_h": 83.0,
+          "win_h": 84.0,
           "loss_h": 34.0
         },
         "eta": null
       },
       {
         "symbol": "BNBUSDT",
-        "side": "SHORT",
-        "entry": 448.75,
+        "side": "LONG",
+        "entry": 442.25,
         "sl": null,
         "tp": null,
         "since": null,
@@ -10329,12 +10234,12 @@
         "strategy": "ChoCh \u0440\u0430\u0437\u0432\u043e\u0440\u043e\u0442",
         "tf": "1h",
         "exchange": "Bybit",
-        "proof": "\u26a0 \u0441\u043b\u0430\u0431\u044b\u0439 \u043f\u0435\u0440\u0438\u043e\u0434: \u0432\u0436\u0438\u0432\u0443\u044e 30 \u0434\u043d -117.2% (164 \u0441\u0434) \u00b7 1h +103%, 11/12 (\u0432\u0436\u0438\u0432\u0443\u044e \u043f\u043e\u043a\u0430 \u0432 \u043c\u0438\u043d\u0443\u0441\u0435)",
+        "proof": "\u26a0 \u0441\u043b\u0430\u0431\u044b\u0439 \u043f\u0435\u0440\u0438\u043e\u0434: \u0432\u0436\u0438\u0432\u0443\u044e 30 \u0434\u043d -105.6% (162 \u0441\u0434) \u00b7 1h +103%, 11/12 (\u0432\u0436\u0438\u0432\u0443\u044e \u043f\u043e\u043a\u0430 \u0432 \u043c\u0438\u043d\u0443\u0441\u0435)",
         "status": "\u0441\u043b\u0430\u0431\u044b\u0439 \u043f\u0435\u0440\u0438\u043e\u0434",
         "dur": {
-          "n": 324,
+          "n": 326,
           "med_h": 43.0,
-          "win_h": 83.0,
+          "win_h": 84.0,
           "loss_h": 34.0
         },
         "eta": null
@@ -10352,12 +10257,12 @@
         "strategy": "ChoCh \u0440\u0430\u0437\u0432\u043e\u0440\u043e\u0442",
         "tf": "1h",
         "exchange": "Bybit",
-        "proof": "\u26a0 \u0441\u043b\u0430\u0431\u044b\u0439 \u043f\u0435\u0440\u0438\u043e\u0434: \u0432\u0436\u0438\u0432\u0443\u044e 30 \u0434\u043d -117.2% (164 \u0441\u0434) \u00b7 1h +103%, 11/12 (\u0432\u0436\u0438\u0432\u0443\u044e \u043f\u043e\u043a\u0430 \u0432 \u043c\u0438\u043d\u0443\u0441\u0435)",
+        "proof": "\u26a0 \u0441\u043b\u0430\u0431\u044b\u0439 \u043f\u0435\u0440\u0438\u043e\u0434: \u0432\u0436\u0438\u0432\u0443\u044e 30 \u0434\u043d -105.6% (162 \u0441\u0434) \u00b7 1h +103%, 11/12 (\u0432\u0436\u0438\u0432\u0443\u044e \u043f\u043e\u043a\u0430 \u0432 \u043c\u0438\u043d\u0443\u0441\u0435)",
         "status": "\u0441\u043b\u0430\u0431\u044b\u0439 \u043f\u0435\u0440\u0438\u043e\u0434",
         "dur": {
-          "n": 324,
+          "n": 326,
           "med_h": 43.0,
-          "win_h": 83.0,
+          "win_h": 84.0,
           "loss_h": 34.0
         },
         "eta": null
@@ -10375,12 +10280,12 @@
         "strategy": "ChoCh \u0440\u0430\u0437\u0432\u043e\u0440\u043e\u0442",
         "tf": "1h",
         "exchange": "Bybit",
-        "proof": "\u26a0 \u0441\u043b\u0430\u0431\u044b\u0439 \u043f\u0435\u0440\u0438\u043e\u0434: \u0432\u0436\u0438\u0432\u0443\u044e 30 \u0434\u043d -117.2% (164 \u0441\u0434) \u00b7 1h +103%, 11/12 (\u0432\u0436\u0438\u0432\u0443\u044e \u043f\u043e\u043a\u0430 \u0432 \u043c\u0438\u043d\u0443\u0441\u0435)",
+        "proof": "\u26a0 \u0441\u043b\u0430\u0431\u044b\u0439 \u043f\u0435\u0440\u0438\u043e\u0434: \u0432\u0436\u0438\u0432\u0443\u044e 30 \u0434\u043d -105.6% (162 \u0441\u0434) \u00b7 1h +103%, 11/12 (\u0432\u0436\u0438\u0432\u0443\u044e \u043f\u043e\u043a\u0430 \u0432 \u043c\u0438\u043d\u0443\u0441\u0435)",
         "status": "\u0441\u043b\u0430\u0431\u044b\u0439 \u043f\u0435\u0440\u0438\u043e\u0434",
         "dur": {
-          "n": 324,
+          "n": 326,
           "med_h": 43.0,
-          "win_h": 83.0,
+          "win_h": 84.0,
           "loss_h": 34.0
         },
         "eta": null
@@ -10604,7 +10509,7 @@
         "closed30": 71,
         "wins30": 71,
         "pnl30": 1735.0,
-        "updated": 1797522689124
+        "updated": 1797523663040
       },
       {
         "name": "HA \u00d718 \u043f\u0435\u0440\u0435\u0432\u043e\u0440\u043e\u0442 (LE VAN DO)",
@@ -10616,7 +10521,7 @@
         "closed30": 29,
         "wins30": 26,
         "pnl30": 557.88,
-        "updated": 1797522697425
+        "updated": 1797523671380
       },
       {
         "name": "Donchian 20 \u043f\u043e \u0442\u0440\u0435\u043d\u0434\u0443 \u00b7 3R",
@@ -10624,11 +10529,11 @@
         "exchange": "Bybit",
         "proof": "\u043e\u0431\u0435 \u043f\u043e\u043b\u043e\u0432\u0438\u043d\u044b \u0432 \u043f\u043b\u044e\u0441\u0435, 11/12",
         "status": "\u0440\u0430\u0431\u043e\u0442\u0430\u0435\u0442",
-        "open": 3,
-        "closed30": 23,
+        "open": 1,
+        "closed30": 25,
         "wins30": 17,
-        "pnl30": 231.58,
-        "updated": 1797522760546
+        "pnl30": 219.55,
+        "updated": 1797523682347
       },
       {
         "name": "Donchian 20 \u043f\u043e \u0442\u0440\u0435\u043d\u0434\u0443 \u00b7 3R",
@@ -10636,11 +10541,11 @@
         "exchange": "OKX",
         "proof": "OKX 4h +14.9R, 11/12",
         "status": "\u0440\u0430\u0431\u043e\u0442\u0430\u0435\u0442",
-        "open": 6,
-        "closed30": 43,
-        "wins30": 22,
-        "pnl30": 185.3,
-        "updated": 1797522668388
+        "open": 4,
+        "closed30": 45,
+        "wins30": 23,
+        "pnl30": 179.95,
+        "updated": 1797523686794
       },
       {
         "name": "\u0427\u0435\u0440\u0435\u043f\u0430\u0445\u0438 40/30",
@@ -10652,7 +10557,7 @@
         "closed30": 14,
         "wins30": 10,
         "pnl30": 140.15,
-        "updated": 1797522586649
+        "updated": 1797523545843
       },
       {
         "name": "\u0427\u0435\u0440\u0435\u043f\u0430\u0445\u0438 55/30",
@@ -10664,7 +10569,7 @@
         "closed30": 36,
         "wins30": 17,
         "pnl30": 107.31,
-        "updated": 1797522594587
+        "updated": 1797523555873
       },
       {
         "name": "HA \u00d718 \u043f\u0435\u0440\u0435\u0432\u043e\u0440\u043e\u0442 (LE VAN DO)",
@@ -10676,7 +10581,7 @@
         "closed30": 2,
         "wins30": 2,
         "pnl30": 34.37,
-        "updated": 1797522705450
+        "updated": 1797523679339
       },
       {
         "name": "\u041f\u0440\u043e\u0431\u043e\u0439 \u043a\u0430\u043d\u0430\u043b\u0430 100 \u00b7 2R",
@@ -10684,11 +10589,11 @@
         "exchange": "Bybit",
         "proof": "\u0442\u0435\u0441\u0442: \u0441\u043c. \u043f\u0435\u0440\u0435\u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 180/90/30 \u0434\u043d\u0435\u0439 \u043d\u0438\u0436\u0435",
         "status": "\u0440\u0430\u0431\u043e\u0442\u0430\u0435\u0442",
-        "open": 2,
-        "closed30": 57,
+        "open": 1,
+        "closed30": 58,
         "wins30": 24,
-        "pnl30": 21.75,
-        "updated": 1797522766029
+        "pnl30": 17.27,
+        "updated": 1797523664363
       },
       {
         "name": "\u0425\u0435\u0439\u043a\u0435\u043d-\u0410\u0448\u0438 \u0441\u0442\u0430\u0440\u0448\u0435\u0433\u043e \u0422\u0424 \u00d76 \u00b7 \u0441\u0442\u043e\u043f 1.5 ATR \u00b7 \u0442\u0435\u0439\u043a 3.0R",
@@ -10700,7 +10605,7 @@
         "closed30": 3,
         "wins30": 2,
         "pnl30": 14.57,
-        "updated": 1797522747536
+        "updated": 1797523708902
       },
       {
         "name": "\u041f\u0440\u043e\u0431\u043e\u0439 \u043a\u0430\u043d\u0430\u043b\u0430 100 \u00b7 2R",
@@ -10712,7 +10617,7 @@
         "closed30": 33,
         "wins30": 17,
         "pnl30": 14.4,
-        "updated": 1797522742768
+        "updated": 1797523642915
       },
       {
         "name": "\u0425\u0435\u0439\u043a\u0435\u043d-\u0410\u0448\u0438 \u0441\u0442\u0430\u0440\u0448\u0435\u0433\u043e \u0422\u0424 \u00d76 \u00b7 \u0441\u0442\u043e\u043f 1.5 ATR \u00b7 \u0442\u0435\u0439\u043a 3.0R",
@@ -10724,7 +10629,7 @@
         "closed30": 11,
         "wins30": 5,
         "pnl30": 12.8,
-        "updated": 1797522749782
+        "updated": 1797523711114
       },
       {
         "name": "\u043e\u0442\u043a\u0430\u0442 \u043a EMA50 \u043f\u043e \u0442\u0440\u0435\u043d\u0434\u0443 EMA200 \u00b7 \u043e\u0431\u044a\u0451\u043c \u00d71.5 \u00b7 \u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433 2.5 A",
@@ -10736,7 +10641,7 @@
         "closed30": 10,
         "wins30": 4,
         "pnl30": 3.33,
-        "updated": 1797522751000
+        "updated": 1797523712499
       },
       {
         "name": "Liquidity Range MACD",
@@ -11036,7 +10941,7 @@
         "closed30": 0,
         "wins30": 0,
         "pnl30": 0,
-        "updated": 1797522744553
+        "updated": 1797523705969
       },
       {
         "name": "\u043f\u0440\u043e\u0431\u043e\u0439 40-\u0441\u0432\u0435\u0447\u043d\u043e\u0433\u043e \u043c\u0430\u043a\u0441\u0438\u043c\u0443\u043c\u0430 \u00b7 \u0441\u0442\u043e\u043f 1.5 ATR \u00b7 \u0432\u044b\u0445\u043e\u0434 \u043f\u043e \u043e\u0431\u0440\u0430\u0442",
@@ -11048,7 +10953,7 @@
         "closed30": 0,
         "wins30": 0,
         "pnl30": 0,
-        "updated": 1797522745089
+        "updated": 1797523706500
       },
       {
         "name": "\u043e\u0442\u043a\u0430\u0442 \u043a EMA50 \u043f\u043e \u0442\u0440\u0435\u043d\u0434\u0443 EMA200 \u00b7 \u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433 1.0 ATR \u0431\u0435\u0437 \u0442\u0435\u0439\u043a\u0430",
@@ -11060,7 +10965,7 @@
         "closed30": 0,
         "wins30": 0,
         "pnl30": 0,
-        "updated": 1797522748730
+        "updated": 1797523710050
       },
       {
         "name": "\u0425\u0435\u0439\u043a\u0435\u043d-\u0410\u0448\u0438 \u0441\u0442\u0430\u0440\u0448\u0435\u0433\u043e \u0422\u0424 \u00d76 \u00b7 \u0441\u0442\u043e\u043f 1.5 ATR \u00b7 \u0442\u0435\u0439\u043a 2.0R",
@@ -11072,7 +10977,7 @@
         "closed30": 15,
         "wins30": 5,
         "pnl30": -0.23,
-        "updated": 1797522748101
+        "updated": 1797523709492
       },
       {
         "name": "\u0440\u0430\u0437\u0432\u043e\u0440\u043e\u0442 Supertrend \u00d74 \u00b7 \u043f\u043e \u0442\u0440\u0435\u043d\u0434\u0443 EMA200 \u00b7 \u0441\u0442\u043e\u043f 1.5 ATR \u00b7 \u0442",
@@ -11084,7 +10989,7 @@
         "closed30": 1,
         "wins30": 0,
         "pnl30": -1.68,
-        "updated": 1797522750456
+        "updated": 1797523711973
       },
       {
         "name": "\u043f\u0440\u043e\u0431\u043e\u0439 40-\u0441\u0432\u0435\u0447\u043d\u043e\u0433\u043e \u043c\u0430\u043a\u0441\u0438\u043c\u0443\u043c\u0430 \u00b7 \u043f\u043e \u0442\u0440\u0435\u043d\u0434\u0443 EMA200 \u00b7 \u0441\u0442\u043e\u043f 1.5 A",
@@ -11096,7 +11001,7 @@
         "closed30": 1,
         "wins30": 0,
         "pnl30": -2.36,
-        "updated": 1797522811546
+        "updated": 1797523705432
       },
       {
         "name": "\u043f\u0440\u043e\u0431\u043e\u0439 10-\u0441\u0432\u0435\u0447\u043d\u043e\u0433\u043e \u043c\u0430\u043a\u0441\u0438\u043c\u0443\u043c\u0430 \u00b7 \u043e\u0431\u044a\u0451\u043c \u00d71.5 \u00b7 \u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433 1.0 ATR",
@@ -11104,11 +11009,11 @@
         "exchange": "Bybit",
         "proof": "\u0431\u044d\u043a\u0442\u0435\u0441\u0442: DOGE \u0432\u043f\u0435\u0440\u0451\u0434: 40 \u0441\u0434\u0435\u043b\u043e\u043a, PF 2.22, +27.9R (\u043f\u043e\u043b\u043e\u0432\u0438\u043d\u044b +1.1/+26.7R); \u043d\u0430 \u0441\u043b\u0443\u0447\u0430\u0439\u043d\u044b\u0445 \u0434\u0430\u043d \u00b7 \u0431\u0443\u043c\u0430\u0433\u0430 \u0441 28.10",
         "status": "\u0440\u0430\u0431\u043e\u0442\u0430\u0435\u0442",
-        "open": 0,
+        "open": 1,
         "closed30": 1,
         "wins30": 0,
         "pnl30": -2.71,
-        "updated": 1797522746896
+        "updated": 1797523708306
       },
       {
         "name": "\u043f\u0440\u043e\u0431\u043e\u0439 10-\u0441\u0432\u0435\u0447\u043d\u043e\u0433\u043e \u043c\u0430\u043a\u0441\u0438\u043c\u0443\u043c\u0430 \u00b7 \u043e\u0431\u044a\u0451\u043c \u00d71.5 \u00b7 \u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433 1.0 ATR",
@@ -11120,7 +11025,7 @@
         "closed30": 1,
         "wins30": 0,
         "pnl30": -2.84,
-        "updated": 1797522749252
+        "updated": 1797523710590
       },
       {
         "name": "\u043f\u0440\u043e\u0431\u043e\u0439 40-\u0441\u0432\u0435\u0447\u043d\u043e\u0433\u043e \u043c\u0430\u043a\u0441\u0438\u043c\u0443\u043c\u0430 \u00b7 \u0441\u0442\u043e\u043f 1.5 ATR \u00b7 \u0432\u044b\u0445\u043e\u0434 \u043f\u043e \u043e\u0431\u0440\u0430\u0442",
@@ -11132,7 +11037,7 @@
         "closed30": 1,
         "wins30": 0,
         "pnl30": -3.28,
-        "updated": 1797522745614
+        "updated": 1797523707056
       },
       {
         "name": "\u043f\u0440\u043e\u0431\u043e\u0439 20-\u0441\u0432\u0435\u0447\u043d\u043e\u0433\u043e \u043c\u0430\u043a\u0441\u0438\u043c\u0443\u043c\u0430 \u00b7 \u043e\u0431\u044a\u0451\u043c \u00d71.5 \u00b7 \u0441\u0442\u043e\u043f 1.5 ATR \u00b7 \u0432",
@@ -11144,7 +11049,7 @@
         "closed30": 1,
         "wins30": 0,
         "pnl30": -4.06,
-        "updated": 1797522746320
+        "updated": 1797523707580
       },
       {
         "name": "\u0440\u0430\u0437\u0432\u043e\u0440\u043e\u0442 Supertrend \u00d72 \u00b7 \u0441\u0442\u043e\u043f 1.5 ATR \u00b7 \u0432\u044b\u0445\u043e\u0434 \u043f\u043e \u043e\u0431\u0440\u0430\u0442\u043d\u043e\u043c\u0443 \u043f",
@@ -11156,7 +11061,7 @@
         "closed30": 8,
         "wins30": 0,
         "pnl30": -17.78,
-        "updated": 1797522811541
+        "updated": 1797523704904
       },
       {
         "name": "Liquidity Range MACD",
@@ -11168,7 +11073,7 @@
         "closed30": 1,
         "wins30": 0,
         "pnl30": -25.12,
-        "updated": 1797522702049
+        "updated": 1797523602763
       },
       {
         "name": "\u041f\u0440\u043e\u0431\u043e\u0439 \u043a\u0430\u043d\u0430\u043b\u0430 100 \u00b7 2R",
@@ -11180,19 +11085,19 @@
         "closed30": 39,
         "wins30": 11,
         "pnl30": -86.82,
-        "updated": 1797522668362
+        "updated": 1797523686758
       },
       {
         "name": "ChoCh \u0440\u0430\u0437\u0432\u043e\u0440\u043e\u0442",
         "tf": "1h",
         "exchange": "Bybit",
-        "proof": "\u26a0 \u0441\u043b\u0430\u0431\u044b\u0439 \u043f\u0435\u0440\u0438\u043e\u0434: \u0432\u0436\u0438\u0432\u0443\u044e 30 \u0434\u043d -117.2% (164 \u0441\u0434) \u00b7 1h +103%, 11/12 (\u0432\u0436\u0438\u0432\u0443\u044e \u043f\u043e\u043a\u0430 \u0432 \u043c\u0438\u043d\u0443\u0441\u0435)",
+        "proof": "\u26a0 \u0441\u043b\u0430\u0431\u044b\u0439 \u043f\u0435\u0440\u0438\u043e\u0434: \u0432\u0436\u0438\u0432\u0443\u044e 30 \u0434\u043d -105.6% (162 \u0441\u0434) \u00b7 1h +103%, 11/12 (\u0432\u0436\u0438\u0432\u0443\u044e \u043f\u043e\u043a\u0430 \u0432 \u043c\u0438\u043d\u0443\u0441\u0435)",
         "status": "\u0441\u043b\u0430\u0431\u044b\u0439 \u043f\u0435\u0440\u0438\u043e\u0434",
         "open": 12,
-        "closed30": 164,
-        "wins30": 43,
-        "pnl30": -117.16,
-        "updated": 1797522674909
+        "closed30": 162,
+        "wins30": 45,
+        "pnl30": -105.57,
+        "updated": 1797523582002
       },
       {
         "name": "\u041f\u0440\u043e\u0431\u043e\u0439 4h \u0442\u043e\u043b\u044c\u043a\u043e \u043b\u043e\u043d\u0433",
@@ -11204,7 +11109,7 @@
         "closed30": 32,
         "wins30": 2,
         "pnl30": -175.38,
-        "updated": 1797522694481
+        "updated": 1797523620032
       },
       {
         "name": "RSI + \u0411\u043e\u043b\u043b\u0438\u043d\u0434\u0436\u0435\u0440 \u043b\u043e\u043d\u0433",
@@ -11216,16 +11121,16 @@
         "closed30": 46,
         "wins30": 22,
         "pnl30": -224.05,
-        "updated": 1797522688239
+        "updated": 1797523589630
       }
     ],
-    "now": 1797522811737,
-    "challenge": "\ud83c\udfc6 \u0427\u0415\u041b\u041b\u0415\u041d\u0414\u0416 \u00b7 \u0441\u0432\u043e\u0434\u043a\u0430 17.12\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n\ud83d\udcb0 \u0411\u0430\u043b\u0430\u043d\u0441 <b>9 468 $</b> (-5.32% \u043e\u0442 \u0441\u0442\u0430\u0440\u0442\u0430 10 000 $)\n\ud83c\udfaf \u0414\u043e \u0446\u0435\u043b\u0438 +5%: 1 032 $\n\ud83d\udee1 \u0414\u043e \u043f\u0440\u043e\u0432\u0430\u043b\u0430: 468 $ \u00b7 \u0434\u043d\u0435\u0432\u043d\u043e\u0439 \u043b\u0438\u043c\u0438\u0442 500 $\n\ud83d\udcc5 \u0422\u043e\u0440\u0433\u043e\u0432\u044b\u0445 \u0434\u043d\u0435\u0439: 2 \u0438\u0437 5\n\ud83d\udcca \u0412\u0447\u0435\u0440\u0430: \u0441\u0434\u0435\u043b\u043e\u043a \u043d\u0435 \u0437\u0430\u043f\u0438\u0441\u0430\u043d\u043e\n\u2696\ufe0f \u0420\u0438\u0441\u043a \u043d\u0430 \u0441\u0434\u0435\u043b\u043a\u0443 \u0441\u0435\u0439\u0447\u0430\u0441: 25 $ (0.25% \u043f\u043e \u043f\u043b\u0430\u043d\u0443)\n\ud83d\udcc2 \u041e\u0442\u043a\u0440\u044b\u0442\u043e \u0441\u0438\u0433\u043d\u0430\u043b\u043e\u0432 \u0431\u043e\u0442\u0430: 13 (\u043b\u043e\u043d\u0433 0 / \u0448\u043e\u0440\u0442 13)\n\u0411\u0430\u043b\u0430\u043d\u0441 \u0431\u0435\u0440\u0451\u0442\u0441\u044f \u0438\u0437 \u043a\u0430\u0440\u0442\u043e\u0447\u043a\u0438 \u00ab\u0427\u0435\u043b\u043b\u0435\u043d\u0434\u0436\u00bb \u2014 \u043e\u0431\u043d\u043e\u0432\u043b\u044f\u0439 \u0435\u0433\u043e \u043f\u043e\u0441\u043b\u0435 \u0437\u0430\u043a\u0440\u044b\u0442\u0438\u044f \u0441\u0434\u0435\u043b\u043e\u043a.",
+    "now": 1797523715753,
+    "challenge": "\ud83c\udfc6 \u0427\u0415\u041b\u041b\u0415\u041d\u0414\u0416 \u00b7 \u0441\u0432\u043e\u0434\u043a\u0430 17.12\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n\ud83d\udcb0 \u0411\u0430\u043b\u0430\u043d\u0441 <b>9 468 $</b> (-5.32% \u043e\u0442 \u0441\u0442\u0430\u0440\u0442\u0430 10 000 $)\n\ud83c\udfaf \u0414\u043e \u0446\u0435\u043b\u0438 +5%: 1 032 $\n\ud83d\udee1 \u0414\u043e \u043f\u0440\u043e\u0432\u0430\u043b\u0430: 468 $ \u00b7 \u0434\u043d\u0435\u0432\u043d\u043e\u0439 \u043b\u0438\u043c\u0438\u0442 500 $\n\ud83d\udcc5 \u0422\u043e\u0440\u0433\u043e\u0432\u044b\u0445 \u0434\u043d\u0435\u0439: 2 \u0438\u0437 5\n\ud83d\udcca \u0412\u0447\u0435\u0440\u0430: \u0441\u0434\u0435\u043b\u043e\u043a \u043d\u0435 \u0437\u0430\u043f\u0438\u0441\u0430\u043d\u043e\n\u2696\ufe0f \u0420\u0438\u0441\u043a \u043d\u0430 \u0441\u0434\u0435\u043b\u043a\u0443 \u0441\u0435\u0439\u0447\u0430\u0441: 25 $ (0.25% \u043f\u043e \u043f\u043b\u0430\u043d\u0443)\n\ud83d\udcc2 \u041e\u0442\u043a\u0440\u044b\u0442\u043e \u0441\u0438\u0433\u043d\u0430\u043b\u043e\u0432 \u0431\u043e\u0442\u0430: 10 (\u043b\u043e\u043d\u0433 0 / \u0448\u043e\u0440\u0442 10)\n\u0411\u0430\u043b\u0430\u043d\u0441 \u0431\u0435\u0440\u0451\u0442\u0441\u044f \u0438\u0437 \u043a\u0430\u0440\u0442\u043e\u0447\u043a\u0438 \u00ab\u0427\u0435\u043b\u043b\u0435\u043d\u0434\u0436\u00bb \u2014 \u043e\u0431\u043d\u043e\u0432\u043b\u044f\u0439 \u0435\u0433\u043e \u043f\u043e\u0441\u043b\u0435 \u0437\u0430\u043a\u0440\u044b\u0442\u0438\u044f \u0441\u0434\u0435\u043b\u043e\u043a.",
     "demo": {
       "open": 14,
       "pending": 0,
       "closed": 300,
-      "r": -33.86,
+      "r": -34.46,
       "by_tag": {
         "Ga84483": {
           "n": 13,
@@ -11247,10 +11152,6 @@
           "n": 8,
           "r": 2.17
         },
-        "CH2h": {
-          "n": 71,
-          "r": 0.06
-        },
         "TU2h": {
           "n": 11,
           "r": 0.0
@@ -11262,6 +11163,10 @@
         "DC4h": {
           "n": 1,
           "r": 0.0
+        },
+        "CH2h": {
+          "n": 71,
+          "r": -0.54
         },
         "G5c10a7": {
           "n": 1,
@@ -11344,109 +11249,9 @@
       "readiness": null,
       "discipline_days": 46
     },
-    "weekly": "\ud83d\udcca <b>\u041d\u0435\u0434\u0435\u043b\u044f \u0447\u0435\u043b\u043b\u0435\u043d\u0434\u0436\u0430</b> (10.12 \u2013 17.12)\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n\u0421\u0434\u0435\u043b\u043e\u043a \u0437\u0430 \u043d\u0435\u0434\u0435\u043b\u044e \u043d\u0435 \u0437\u0430\u043f\u0438\u0441\u0430\u043d\u043e. \u0417\u0430\u043f\u0438\u0441\u044b\u0432\u0430\u0439: /hh \u041c\u041e\u041d\u0415\u0422\u0410 long|short \u00b1$ (\u043d\u0430\u043f\u0440\u0438\u043c\u0435\u0440 /hh LINK long -35).\n\ud83d\udcb0 \u0411\u0430\u043b\u0430\u043d\u0441 9 468 $ (-5.32% \u043e\u0442 \u0441\u0442\u0430\u0440\u0442\u0430)\n\ud83e\uddea \u0414\u0435\u043c\u043e-\u0431\u043e\u0442\u044b \u0437\u0430 \u043d\u0435\u0434\u0435\u043b\u044e: 41 \u0441\u0434 \u00b7 -2.9R\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n\u0421\u043e\u0441\u0442\u043e\u044f\u043d\u0438\u0435: <b>\ud83d\udfe1 \u0421\u0442\u0430\u0431\u0438\u043b\u044c\u043d\u043e\u0441\u0442\u044c</b> \u2014 \u0411\u044b\u043b\u0438 \u043e\u0448\u0438\u0431\u043a\u0438, \u043a\u043e\u043d\u0442\u0440\u043e\u043b\u044c \u0441\u043e\u0445\u0440\u0430\u043d\u044f\u0435\u0442\u0441\u044f \u2014 \u0442\u043e\u043b\u044c\u043a\u043e \u0441\u0438\u0433\u043d\u0430\u043b\u044b, \u0440\u0438\u0441\u043a \u043f\u043e \u043f\u043b\u0430\u043d\u0443.",
+    "weekly": "\ud83d\udcca <b>\u041d\u0435\u0434\u0435\u043b\u044f \u0447\u0435\u043b\u043b\u0435\u043d\u0434\u0436\u0430</b> (10.12 \u2013 17.12)\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n\u0421\u0434\u0435\u043b\u043e\u043a \u0437\u0430 \u043d\u0435\u0434\u0435\u043b\u044e \u043d\u0435 \u0437\u0430\u043f\u0438\u0441\u0430\u043d\u043e. \u0417\u0430\u043f\u0438\u0441\u044b\u0432\u0430\u0439: /hh \u041c\u041e\u041d\u0415\u0422\u0410 long|short \u00b1$ (\u043d\u0430\u043f\u0440\u0438\u043c\u0435\u0440 /hh LINK long -35).\n\ud83d\udcb0 \u0411\u0430\u043b\u0430\u043d\u0441 9 468 $ (-5.32% \u043e\u0442 \u0441\u0442\u0430\u0440\u0442\u0430)\n\ud83e\uddea \u0414\u0435\u043c\u043e-\u0431\u043e\u0442\u044b \u0437\u0430 \u043d\u0435\u0434\u0435\u043b\u044e: 42 \u0441\u0434 \u00b7 -3.5R\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n\u0421\u043e\u0441\u0442\u043e\u044f\u043d\u0438\u0435: <b>\ud83d\udfe1 \u0421\u0442\u0430\u0431\u0438\u043b\u044c\u043d\u043e\u0441\u0442\u044c</b> \u2014 \u0411\u044b\u043b\u0438 \u043e\u0448\u0438\u0431\u043a\u0438, \u043a\u043e\u043d\u0442\u0440\u043e\u043b\u044c \u0441\u043e\u0445\u0440\u0430\u043d\u044f\u0435\u0442\u0441\u044f \u2014 \u0442\u043e\u043b\u044c\u043a\u043e \u0441\u0438\u0433\u043d\u0430\u043b\u044b, \u0440\u0438\u0441\u043a \u043f\u043e \u043f\u043b\u0430\u043d\u0443.",
     "note": "\u0422\u043e\u043b\u044c\u043a\u043e \u0441\u0442\u0440\u0430\u0442\u0435\u0433\u0438\u0438, \u043f\u0440\u043e\u0448\u0435\u0434\u0448\u0438\u0435 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443. \u0412\u0445\u043e\u0434/\u0441\u0442\u043e\u043f/\u0442\u0435\u0439\u043a \u2014 \u043f\u043e \u043f\u0440\u0430\u0432\u0438\u043b\u0430\u043c \u0441\u0442\u0440\u0430\u0442\u0435\u0433\u0438\u0438, \u043d\u0435 \u043f\u043e ATR.",
     "active": [
-      {
-        "symbol": "ADAUSDT",
-        "side": "LONG",
-        "name": "\u041f\u0440\u043e\u0431\u043e\u0439 20 4h",
-        "entry": 0.1288,
-        "sl": 0.12020841380004961,
-        "tp": null,
-        "since": 1797494400000,
-        "v": "warn",
-        "vt": "\u043f\u0440\u043e\u0442\u0438\u0432 \u0442\u0440\u0435\u043d\u0434\u0430 BTC \u2014 \u043f\u043e \u0442\u0435\u0441\u0442\u0443 7 \u043b\u0435\u0442 \u0442\u0430\u043a\u0438\u0435 \u0441\u0434\u0435\u043b\u043a\u0438 \u043f\u043e\u0447\u0442\u0438 \u0432 \u043d\u043e\u043b\u044c (+0.05R). \u041f\u0440\u043e\u043f\u0443\u0441\u0442\u0438 \u0438\u043b\u0438 \u0440\u0438\u0441\u043a \u00d70.5",
-        "size": {
-          "boost": {
-            "risk": 25.0,
-            "usd": 375,
-            "lev": 1,
-            "streak": 2,
-            "cut": false
-          },
-          "wsct": {
-            "risk": 25.0,
-            "usd": 375,
-            "lev": 1,
-            "streak": 4,
-            "cut": false
-          },
-          "bybit": {
-            "risk": 1.5,
-            "usd": 22,
-            "lev": 1,
-            "streak": 0,
-            "cut": false
-          },
-          "okx": {
-            "risk": 1.5,
-            "usd": 22,
-            "lev": 1,
-            "streak": 0,
-            "cut": false
-          }
-        },
-        "hh": true,
-        "okx": false,
-        "dur": {
-          "n": 39,
-          "med_h": 40.0,
-          "win_h": 140.0,
-          "loss_h": 40.0
-        },
-        "bot": "brk4l_paper_4h"
-      },
-      {
-        "symbol": "TAOUSDT",
-        "side": "LONG",
-        "name": "\u041f\u0440\u043e\u0431\u043e\u0439 20 4h",
-        "entry": 160.9,
-        "sl": 146.00055940178933,
-        "tp": null,
-        "since": 1797494400000,
-        "v": "warn",
-        "vt": "\u043f\u0440\u043e\u0442\u0438\u0432 \u0442\u0440\u0435\u043d\u0434\u0430 BTC \u2014 \u043f\u043e \u0442\u0435\u0441\u0442\u0443 7 \u043b\u0435\u0442 \u0442\u0430\u043a\u0438\u0435 \u0441\u0434\u0435\u043b\u043a\u0438 \u043f\u043e\u0447\u0442\u0438 \u0432 \u043d\u043e\u043b\u044c (+0.05R). \u041f\u0440\u043e\u043f\u0443\u0441\u0442\u0438 \u0438\u043b\u0438 \u0440\u0438\u0441\u043a \u00d70.5",
-        "size": {
-          "boost": {
-            "risk": 25.0,
-            "usd": 270,
-            "lev": 1,
-            "streak": 2,
-            "cut": false
-          },
-          "wsct": {
-            "risk": 25.0,
-            "usd": 270,
-            "lev": 1,
-            "streak": 4,
-            "cut": false
-          },
-          "bybit": {
-            "risk": 1.5,
-            "usd": 16,
-            "lev": 1,
-            "streak": 0,
-            "cut": false
-          },
-          "okx": {
-            "risk": 1.5,
-            "usd": 16,
-            "lev": 1,
-            "streak": 0,
-            "cut": false
-          }
-        },
-        "hh": true,
-        "okx": false,
-        "dur": {
-          "n": 39,
-          "med_h": 40.0,
-          "win_h": 140.0,
-          "loss_h": 40.0
-        },
-        "bot": "brk4l_paper_4h"
-      },
       {
         "symbol": "SOLUSDT",
         "side": "SHORT",
@@ -11550,24 +11355,24 @@
       {
         "symbol": "XRPUSDT",
         "side": "SHORT",
-        "name": "\u041f\u0440\u043e\u0431\u043e\u0439 \u043a\u0430\u043d\u0430\u043b\u0430 2h",
-        "entry": 0.7455,
-        "sl": 0.778088930693069,
-        "tp": 0.6803221386138623,
-        "since": 1797285600000,
+        "name": "\u0427\u0435\u0440\u0435\u043f\u0430\u0445\u0438 40/30 4h",
+        "entry": 1.2065,
+        "sl": 1.2601303614607655,
+        "tp": null,
+        "since": 1793908800000,
         "v": "late",
-        "vt": "\u0441\u0438\u0433\u043d\u0430\u043b \u0441\u0442\u0430\u0440\u044b\u0439 (2.7 \u0434\u043d) \u2014 \u0441\u0442\u0440\u0430\u0442\u0435\u0433\u0438\u044f \u0432\u0445\u043e\u0434\u0438\u043b\u0430 66 \u0447 \u043d\u0430\u0437\u0430\u0434, \u0441\u0435\u0439\u0447\u0430\u0441 \u043d\u0435 \u0432\u0445\u043e\u0434\u0438\u0442\u044c",
+        "vt": "\u0441\u0438\u0433\u043d\u0430\u043b \u0441\u0442\u0430\u0440\u044b\u0439 (41.8 \u0434\u043d) \u2014 \u0441\u0442\u0440\u0430\u0442\u0435\u0433\u0438\u044f \u0432\u0445\u043e\u0434\u0438\u043b\u0430 1004 \u0447 \u043d\u0430\u0437\u0430\u0434, \u0441\u0435\u0439\u0447\u0430\u0441 \u043d\u0435 \u0432\u0445\u043e\u0434\u0438\u0442\u044c",
         "size": {
           "boost": {
             "risk": 25.0,
-            "usd": 572,
+            "usd": 562,
             "lev": 1,
             "streak": 2,
             "cut": false
           },
           "wsct": {
             "risk": 25.0,
-            "usd": 572,
+            "usd": 562,
             "lev": 1,
             "streak": 4,
             "cut": false
@@ -11590,12 +11395,12 @@
         "hh": true,
         "okx": false,
         "dur": {
-          "n": 157,
-          "med_h": 28.0,
-          "win_h": 42.0,
+          "n": 23,
+          "med_h": 136.0,
+          "win_h": 652.0,
           "loss_h": 24.0
         },
-        "bot": "chan_paper_2h"
+        "bot": "turtle_paper_4h"
       },
       {
         "symbol": "MAGICUSDT",
@@ -11950,7 +11755,7 @@
         "tp": 16.430067187744825,
         "since": 1796913000000,
         "v": "late",
-        "vt": "\u0441\u0438\u0433\u043d\u0430\u043b \u0441\u0442\u0430\u0440\u044b\u0439 (7.1 \u0434\u043d) \u2014 \u0441\u0442\u0440\u0430\u0442\u0435\u0433\u0438\u044f \u0432\u0445\u043e\u0434\u0438\u043b\u0430 169 \u0447 \u043d\u0430\u0437\u0430\u0434, \u0441\u0435\u0439\u0447\u0430\u0441 \u043d\u0435 \u0432\u0445\u043e\u0434\u0438\u0442\u044c",
+        "vt": "\u0441\u0438\u0433\u043d\u0430\u043b \u0441\u0442\u0430\u0440\u044b\u0439 (7.1 \u0434\u043d) \u2014 \u0441\u0442\u0440\u0430\u0442\u0435\u0433\u0438\u044f \u0432\u0445\u043e\u0434\u0438\u043b\u0430 170 \u0447 \u043d\u0430\u0437\u0430\u0434, \u0441\u0435\u0439\u0447\u0430\u0441 \u043d\u0435 \u0432\u0445\u043e\u0434\u0438\u0442\u044c",
         "size": {
           "boost": {
             "risk": 12.5,
@@ -11986,7 +11791,7 @@
         "tp": 6.703693162798471,
         "since": 1796740200000,
         "v": "late",
-        "vt": "\u0441\u0438\u0433\u043d\u0430\u043b \u0441\u0442\u0430\u0440\u044b\u0439 (9.1 \u0434\u043d) \u2014 \u0441\u0442\u0440\u0430\u0442\u0435\u0433\u0438\u044f \u0432\u0445\u043e\u0434\u0438\u043b\u0430 217 \u0447 \u043d\u0430\u0437\u0430\u0434, \u0441\u0435\u0439\u0447\u0430\u0441 \u043d\u0435 \u0432\u0445\u043e\u0434\u0438\u0442\u044c",
+        "vt": "\u0441\u0438\u0433\u043d\u0430\u043b \u0441\u0442\u0430\u0440\u044b\u0439 (9.1 \u0434\u043d) \u2014 \u0441\u0442\u0440\u0430\u0442\u0435\u0433\u0438\u044f \u0432\u0445\u043e\u0434\u0438\u043b\u0430 218 \u0447 \u043d\u0430\u0437\u0430\u0434, \u0441\u0435\u0439\u0447\u0430\u0441 \u043d\u0435 \u0432\u0445\u043e\u0434\u0438\u0442\u044c",
         "size": {
           "boost": {
             "risk": 12.5,
@@ -12022,7 +11827,7 @@
         "tp": null,
         "since": 1796653800000,
         "v": "late",
-        "vt": "\u0441\u0438\u0433\u043d\u0430\u043b \u0441\u0442\u0430\u0440\u044b\u0439 (10.1 \u0434\u043d) \u2014 \u0441\u0442\u0440\u0430\u0442\u0435\u0433\u0438\u044f \u0432\u0445\u043e\u0434\u0438\u043b\u0430 241 \u0447 \u043d\u0430\u0437\u0430\u0434, \u0441\u0435\u0439\u0447\u0430\u0441 \u043d\u0435 \u0432\u0445\u043e\u0434\u0438\u0442\u044c",
+        "vt": "\u0441\u0438\u0433\u043d\u0430\u043b \u0441\u0442\u0430\u0440\u044b\u0439 (10.1 \u0434\u043d) \u2014 \u0441\u0442\u0440\u0430\u0442\u0435\u0433\u0438\u044f \u0432\u0445\u043e\u0434\u0438\u043b\u0430 242 \u0447 \u043d\u0430\u0437\u0430\u0434, \u0441\u0435\u0439\u0447\u0430\u0441 \u043d\u0435 \u0432\u0445\u043e\u0434\u0438\u0442\u044c",
         "size": {
           "boost": {
             "risk": 12.5,
@@ -12188,6 +11993,106 @@
           "loss_h": 44.0
         },
         "bot": "okx_chan4h"
+      },
+      {
+        "symbol": "ADAUSDT",
+        "side": "LONG",
+        "name": "\u041f\u0440\u043e\u0431\u043e\u0439 20 4h",
+        "entry": 0.1288,
+        "sl": 0.12020841380004961,
+        "tp": null,
+        "since": 1797494400000,
+        "v": "late",
+        "vt": "\u0441\u0438\u0433\u043d\u0430\u043b \u0441\u0442\u0430\u0440\u044b\u0439 (0.3 \u0434\u043d) \u2014 \u0441\u0442\u0440\u0430\u0442\u0435\u0433\u0438\u044f \u0432\u0445\u043e\u0434\u0438\u043b\u0430 8 \u0447 \u043d\u0430\u0437\u0430\u0434, \u0441\u0435\u0439\u0447\u0430\u0441 \u043d\u0435 \u0432\u0445\u043e\u0434\u0438\u0442\u044c",
+        "size": {
+          "boost": {
+            "risk": 25.0,
+            "usd": 375,
+            "lev": 1,
+            "streak": 2,
+            "cut": false
+          },
+          "wsct": {
+            "risk": 25.0,
+            "usd": 375,
+            "lev": 1,
+            "streak": 4,
+            "cut": false
+          },
+          "bybit": {
+            "risk": 1.5,
+            "usd": 22,
+            "lev": 1,
+            "streak": 0,
+            "cut": false
+          },
+          "okx": {
+            "risk": 1.5,
+            "usd": 22,
+            "lev": 1,
+            "streak": 0,
+            "cut": false
+          }
+        },
+        "hh": true,
+        "okx": false,
+        "dur": {
+          "n": 39,
+          "med_h": 40.0,
+          "win_h": 140.0,
+          "loss_h": 40.0
+        },
+        "bot": "brk4l_paper_4h"
+      },
+      {
+        "symbol": "TAOUSDT",
+        "side": "LONG",
+        "name": "\u041f\u0440\u043e\u0431\u043e\u0439 20 4h",
+        "entry": 160.9,
+        "sl": 146.00055940178933,
+        "tp": null,
+        "since": 1797494400000,
+        "v": "late",
+        "vt": "\u0441\u0438\u0433\u043d\u0430\u043b \u0441\u0442\u0430\u0440\u044b\u0439 (0.3 \u0434\u043d) \u2014 \u0441\u0442\u0440\u0430\u0442\u0435\u0433\u0438\u044f \u0432\u0445\u043e\u0434\u0438\u043b\u0430 8 \u0447 \u043d\u0430\u0437\u0430\u0434, \u0441\u0435\u0439\u0447\u0430\u0441 \u043d\u0435 \u0432\u0445\u043e\u0434\u0438\u0442\u044c",
+        "size": {
+          "boost": {
+            "risk": 25.0,
+            "usd": 270,
+            "lev": 1,
+            "streak": 2,
+            "cut": false
+          },
+          "wsct": {
+            "risk": 25.0,
+            "usd": 270,
+            "lev": 1,
+            "streak": 4,
+            "cut": false
+          },
+          "bybit": {
+            "risk": 1.5,
+            "usd": 16,
+            "lev": 1,
+            "streak": 0,
+            "cut": false
+          },
+          "okx": {
+            "risk": 1.5,
+            "usd": 16,
+            "lev": 1,
+            "streak": 0,
+            "cut": false
+          }
+        },
+        "hh": true,
+        "okx": false,
+        "dur": {
+          "n": 39,
+          "med_h": 40.0,
+          "win_h": 140.0,
+          "loss_h": 40.0
+        },
+        "bot": "brk4l_paper_4h"
       },
       {
         "symbol": "LINKUSDT",
@@ -19892,19 +19797,31 @@
       }
     },
     "fresh": {
-      "generated": "2026-12-17 18:40",
+      "generated": "2026-12-17 18:55",
       "coins": 88,
       "items": [
+        {
+          "symbol": "DOGEUSDT",
+          "strat": "chan",
+          "name": "\u041f\u0440\u043e\u0431\u043e\u0439 \u043a\u0430\u043d\u0430\u043b\u0430 2h",
+          "tf": "2h",
+          "side": "LONG",
+          "entry": 0.04653,
+          "sl": 0.044498,
+          "tp": 0.050594,
+          "risk_pct": 4.37,
+          "bar": "1970-01-01 00:29"
+        },
         {
           "symbol": "SUIUSDT",
           "strat": "chan",
           "name": "\u041f\u0440\u043e\u0431\u043e\u0439 \u043a\u0430\u043d\u0430\u043b\u0430 2h",
           "tf": "2h",
           "side": "LONG",
-          "entry": 0.5645,
-          "sl": 0.534432,
-          "tp": 0.624637,
-          "risk_pct": 5.33,
+          "entry": 0.5641,
+          "sl": 0.534416,
+          "tp": 0.623468,
+          "risk_pct": 5.26,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -19913,10 +19830,10 @@
           "name": "\u0427\u0435\u0440\u0435\u043f\u0430\u0445\u0438 4h (\u043f\u0440\u043e\u0431\u043e\u0439 40)",
           "tf": "4h",
           "side": "LONG",
-          "entry": 42.19,
-          "sl": 38.1167,
+          "entry": 42.64,
+          "sl": 38.5667,
           "tp": null,
-          "risk_pct": 9.65,
+          "risk_pct": 9.55,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -19925,10 +19842,22 @@
           "name": "\u0427\u0435\u0440\u0435\u043f\u0430\u0445\u0438 2h (\u043f\u0440\u043e\u0431\u043e\u0439 55)",
           "tf": "2h",
           "side": "LONG",
-          "entry": 42.19,
-          "sl": 39.2994,
+          "entry": 42.61,
+          "sl": 39.7194,
           "tp": null,
-          "risk_pct": 6.85,
+          "risk_pct": 6.78,
+          "bar": "1970-01-01 00:29"
+        },
+        {
+          "symbol": "FIGHTUSDT",
+          "strat": "ut",
+          "name": "UT Bot 4h",
+          "tf": "4h",
+          "side": "SHORT",
+          "entry": 0.03496,
+          "sl": 0.041426,
+          "tp": null,
+          "risk_pct": 18.5,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -19937,10 +19866,10 @@
           "name": "\u0427\u0435\u0440\u0435\u043f\u0430\u0445\u0438 4h (\u043f\u0440\u043e\u0431\u043e\u0439 40)",
           "tf": "4h",
           "side": "LONG",
-          "entry": 133.31,
-          "sl": 127.43,
+          "entry": 134.16,
+          "sl": 128.28,
           "tp": null,
-          "risk_pct": 4.41,
+          "risk_pct": 4.38,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -19949,10 +19878,10 @@
           "name": "\u0427\u0435\u0440\u0435\u043f\u0430\u0445\u0438 2h (\u043f\u0440\u043e\u0431\u043e\u0439 55)",
           "tf": "2h",
           "side": "LONG",
-          "entry": 133.3,
-          "sl": 129.2,
+          "entry": 134.16,
+          "sl": 130.06,
           "tp": null,
-          "risk_pct": 3.08,
+          "risk_pct": 3.06,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -19961,10 +19890,10 @@
           "name": "\u0427\u0435\u0440\u0435\u043f\u0430\u0445\u0438 4h (\u043f\u0440\u043e\u0431\u043e\u0439 40)",
           "tf": "4h",
           "side": "LONG",
-          "entry": 937.45,
-          "sl": 891.6,
+          "entry": 939.59,
+          "sl": 893.69,
           "tp": null,
-          "risk_pct": 4.89,
+          "risk_pct": 4.88,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -19973,10 +19902,10 @@
           "name": "Donchian 4h",
           "tf": "4h",
           "side": "LONG",
-          "entry": 937.45,
+          "entry": 939.59,
           "sl": 879.12,
-          "tp": 1112.43,
-          "risk_pct": 6.22,
+          "tp": 1120.99,
+          "risk_pct": 6.44,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -19985,10 +19914,10 @@
           "name": "\u0427\u0435\u0440\u0435\u043f\u0430\u0445\u0438 2h (\u043f\u0440\u043e\u0431\u043e\u0439 55)",
           "tf": "2h",
           "side": "LONG",
-          "entry": 937.45,
-          "sl": 906.27,
+          "entry": 939.59,
+          "sl": 908.36,
           "tp": null,
-          "risk_pct": 3.33,
+          "risk_pct": 3.32,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -19997,10 +19926,22 @@
           "name": "\u041f\u0440\u043e\u0431\u043e\u0439 \u043a\u0430\u043d\u0430\u043b\u0430 2h",
           "tf": "2h",
           "side": "LONG",
-          "entry": 937.45,
-          "sl": 876.01,
-          "tp": 1060.33,
-          "risk_pct": 6.55,
+          "entry": 939.59,
+          "sl": 876.1,
+          "tp": 1066.58,
+          "risk_pct": 6.76,
+          "bar": "1970-01-01 00:29"
+        },
+        {
+          "symbol": "MSTRUSDT",
+          "strat": "chan",
+          "name": "\u041f\u0440\u043e\u0431\u043e\u0439 \u043a\u0430\u043d\u0430\u043b\u0430 2h",
+          "tf": "2h",
+          "side": "LONG",
+          "entry": 58.24,
+          "sl": 54.7103,
+          "tp": 65.2993,
+          "risk_pct": 6.06,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20009,10 +19950,10 @@
           "name": "\u0427\u0435\u0440\u0435\u043f\u0430\u0445\u0438 4h (\u043f\u0440\u043e\u0431\u043e\u0439 40)",
           "tf": "4h",
           "side": "SHORT",
-          "entry": 36.39,
-          "sl": 42.52,
+          "entry": 35.97,
+          "sl": 42.1,
           "tp": null,
-          "risk_pct": 16.85,
+          "risk_pct": 17.04,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20021,10 +19962,10 @@
           "name": "\u0427\u0435\u0440\u0435\u043f\u0430\u0445\u0438 2h (\u043f\u0440\u043e\u0431\u043e\u0439 55)",
           "tf": "2h",
           "side": "SHORT",
-          "entry": 36.38,
-          "sl": 40.5828,
+          "entry": 35.94,
+          "sl": 40.1428,
           "tp": null,
-          "risk_pct": 11.55,
+          "risk_pct": 11.69,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20033,10 +19974,10 @@
           "name": "\u041f\u0440\u043e\u0431\u043e\u0439 \u043a\u0430\u043d\u0430\u043b\u0430 2h",
           "tf": "2h",
           "side": "LONG",
-          "entry": 0.00661,
-          "sl": 0.005997,
-          "tp": 0.007835,
-          "risk_pct": 9.27,
+          "entry": 0.00657,
+          "sl": 0.005996,
+          "tp": 0.007719,
+          "risk_pct": 8.74,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20045,10 +19986,10 @@
           "name": "\u041f\u0440\u043e\u0431\u043e\u0439 \u043a\u0430\u043d\u0430\u043b\u0430 2h",
           "tf": "2h",
           "side": "LONG",
-          "entry": 6.59,
-          "sl": 5.7738,
-          "tp": 8.2223,
-          "risk_pct": 12.38,
+          "entry": 6.61,
+          "sl": 5.7746,
+          "tp": 8.2807,
+          "risk_pct": 12.64,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20057,8 +19998,8 @@
           "name": "\u0427\u0435\u0440\u0435\u043f\u0430\u0445\u0438 4h (\u043f\u0440\u043e\u0431\u043e\u0439 40)",
           "tf": "4h",
           "side": "LONG",
-          "entry": 133.48,
-          "sl": 127.21,
+          "entry": 133.7,
+          "sl": 127.43,
           "tp": null,
           "risk_pct": 4.69,
           "bar": "1970-01-01 00:29"
@@ -20069,10 +20010,10 @@
           "name": "Donchian 4h",
           "tf": "4h",
           "side": "LONG",
-          "entry": 133.48,
+          "entry": 133.7,
           "sl": 124.09,
-          "tp": 161.65,
-          "risk_pct": 7.03,
+          "tp": 162.53,
+          "risk_pct": 7.19,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20081,10 +20022,10 @@
           "name": "\u0427\u0435\u0440\u0435\u043f\u0430\u0445\u0438 2h (\u043f\u0440\u043e\u0431\u043e\u0439 55)",
           "tf": "2h",
           "side": "LONG",
-          "entry": 133.46,
-          "sl": 129.1,
+          "entry": 133.73,
+          "sl": 129.37,
           "tp": null,
-          "risk_pct": 3.27,
+          "risk_pct": 3.26,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20093,10 +20034,10 @@
           "name": "\u041f\u0440\u043e\u0431\u043e\u0439 \u043a\u0430\u043d\u0430\u043b\u0430 2h",
           "tf": "2h",
           "side": "LONG",
-          "entry": 133.46,
-          "sl": 124.93,
-          "tp": 150.52,
-          "risk_pct": 6.39,
+          "entry": 133.73,
+          "sl": 124.94,
+          "tp": 151.31,
+          "risk_pct": 6.57,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20105,10 +20046,10 @@
           "name": "\u0427\u0435\u0440\u0435\u043f\u0430\u0445\u0438 4h (\u043f\u0440\u043e\u0431\u043e\u0439 40)",
           "tf": "4h",
           "side": "LONG",
-          "entry": 0.11727,
-          "sl": 0.108623,
+          "entry": 0.11723,
+          "sl": 0.108583,
           "tp": null,
-          "risk_pct": 7.37,
+          "risk_pct": 7.38,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20117,10 +20058,10 @@
           "name": "Donchian 4h",
           "tf": "4h",
           "side": "LONG",
-          "entry": 0.11727,
+          "entry": 0.11723,
           "sl": 0.104185,
-          "tp": 0.156525,
-          "risk_pct": 11.16,
+          "tp": 0.156365,
+          "risk_pct": 11.13,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20129,10 +20070,22 @@
           "name": "\u0427\u0435\u0440\u0435\u043f\u0430\u0445\u0438 2h (\u043f\u0440\u043e\u0431\u043e\u0439 55)",
           "tf": "2h",
           "side": "LONG",
-          "entry": 0.11727,
-          "sl": 0.110887,
+          "entry": 0.11723,
+          "sl": 0.110847,
           "tp": null,
           "risk_pct": 5.44,
+          "bar": "1970-01-01 00:29"
+        },
+        {
+          "symbol": "CLUSDT",
+          "strat": "turtle_2h",
+          "name": "\u0427\u0435\u0440\u0435\u043f\u0430\u0445\u0438 2h (\u043f\u0440\u043e\u0431\u043e\u0439 55)",
+          "tf": "2h",
+          "side": "LONG",
+          "entry": 80.7,
+          "sl": 79.4647,
+          "tp": null,
+          "risk_pct": 1.53,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20141,10 +20094,10 @@
           "name": "\u0427\u0435\u0440\u0435\u043f\u0430\u0445\u0438 4h (\u043f\u0440\u043e\u0431\u043e\u0439 40)",
           "tf": "4h",
           "side": "SHORT",
-          "entry": 3.9635,
-          "sl": 4.4809,
+          "entry": 3.9576,
+          "sl": 4.4779,
           "tp": null,
-          "risk_pct": 13.05,
+          "risk_pct": 13.15,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20153,10 +20106,10 @@
           "name": "\u0427\u0435\u0440\u0435\u043f\u0430\u0445\u0438 2h (\u043f\u0440\u043e\u0431\u043e\u0439 55)",
           "tf": "2h",
           "side": "SHORT",
-          "entry": 3.9631,
-          "sl": 4.3322,
+          "entry": 3.9597,
+          "sl": 4.3318,
           "tp": null,
-          "risk_pct": 9.31,
+          "risk_pct": 9.4,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20165,8 +20118,8 @@
           "name": "UT Bot 4h",
           "tf": "4h",
           "side": "LONG",
-          "entry": 0.9522,
-          "sl": 0.800053,
+          "entry": 0.9519,
+          "sl": 0.799753,
           "tp": null,
           "risk_pct": 15.98,
           "bar": "1970-01-01 00:29"
@@ -20177,10 +20130,10 @@
           "name": "\u0427\u0435\u0440\u0435\u043f\u0430\u0445\u0438 4h (\u043f\u0440\u043e\u0431\u043e\u0439 40)",
           "tf": "4h",
           "side": "LONG",
-          "entry": 658.8,
-          "sl": 645.63,
+          "entry": 660.27,
+          "sl": 647.1,
           "tp": null,
-          "risk_pct": 2.0,
+          "risk_pct": 1.99,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20189,10 +20142,10 @@
           "name": "Donchian 4h",
           "tf": "4h",
           "side": "LONG",
-          "entry": 658.8,
+          "entry": 660.27,
           "sl": 637.97,
-          "tp": 721.29,
-          "risk_pct": 3.16,
+          "tp": 727.17,
+          "risk_pct": 3.38,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20201,10 +20154,10 @@
           "name": "\u0427\u0435\u0440\u0435\u043f\u0430\u0445\u0438 2h (\u043f\u0440\u043e\u0431\u043e\u0439 55)",
           "tf": "2h",
           "side": "LONG",
-          "entry": 658.8,
-          "sl": 649.54,
+          "entry": 660.27,
+          "sl": 651.01,
           "tp": null,
-          "risk_pct": 1.41,
+          "risk_pct": 1.4,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20213,10 +20166,10 @@
           "name": "\u041f\u0440\u043e\u0431\u043e\u0439 \u043a\u0430\u043d\u0430\u043b\u0430 2h",
           "tf": "2h",
           "side": "LONG",
-          "entry": 658.8,
-          "sl": 639.12,
-          "tp": 698.15,
-          "risk_pct": 2.99,
+          "entry": 660.27,
+          "sl": 639.18,
+          "tp": 702.45,
+          "risk_pct": 3.19,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20225,10 +20178,22 @@
           "name": "\u0427\u0435\u0440\u0435\u043f\u0430\u0445\u0438 4h (\u043f\u0440\u043e\u0431\u043e\u0439 40)",
           "tf": "4h",
           "side": "LONG",
-          "entry": 102.23,
-          "sl": 95.4874,
+          "entry": 103.14,
+          "sl": 96.3974,
           "tp": null,
-          "risk_pct": 6.6,
+          "risk_pct": 6.54,
+          "bar": "1970-01-01 00:29"
+        },
+        {
+          "symbol": "NBISUSDT",
+          "strat": "donch",
+          "name": "Donchian 4h",
+          "tf": "4h",
+          "side": "LONG",
+          "entry": 103.14,
+          "sl": 90.845,
+          "tp": 140.03,
+          "risk_pct": 11.92,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20237,10 +20202,10 @@
           "name": "\u0427\u0435\u0440\u0435\u043f\u0430\u0445\u0438 2h (\u043f\u0440\u043e\u0431\u043e\u0439 55)",
           "tf": "2h",
           "side": "LONG",
-          "entry": 102.23,
-          "sl": 97.3115,
+          "entry": 103.14,
+          "sl": 98.2215,
           "tp": null,
-          "risk_pct": 4.81,
+          "risk_pct": 4.77,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20249,10 +20214,10 @@
           "name": "\u0427\u0435\u0440\u0435\u043f\u0430\u0445\u0438 4h (\u043f\u0440\u043e\u0431\u043e\u0439 40)",
           "tf": "4h",
           "side": "LONG",
-          "entry": 42.95,
-          "sl": 41.162,
+          "entry": 43.07,
+          "sl": 41.282,
           "tp": null,
-          "risk_pct": 4.16,
+          "risk_pct": 4.15,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20261,10 +20226,10 @@
           "name": "Donchian 4h",
           "tf": "4h",
           "side": "LONG",
-          "entry": 42.95,
+          "entry": 43.07,
           "sl": 40.23,
-          "tp": 51.11,
-          "risk_pct": 6.33,
+          "tp": 51.59,
+          "risk_pct": 6.59,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20273,10 +20238,10 @@
           "name": "\u0427\u0435\u0440\u0435\u043f\u0430\u0445\u0438 2h (\u043f\u0440\u043e\u0431\u043e\u0439 55)",
           "tf": "2h",
           "side": "LONG",
-          "entry": 42.95,
-          "sl": 41.7161,
+          "entry": 43.07,
+          "sl": 41.8361,
           "tp": null,
-          "risk_pct": 2.87,
+          "risk_pct": 2.86,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20285,10 +20250,10 @@
           "name": "\u041f\u0440\u043e\u0431\u043e\u0439 \u043a\u0430\u043d\u0430\u043b\u0430 2h",
           "tf": "2h",
           "side": "LONG",
-          "entry": 42.95,
-          "sl": 40.4158,
-          "tp": 48.0185,
-          "risk_pct": 5.9,
+          "entry": 43.07,
+          "sl": 40.4205,
+          "tp": 48.369,
+          "risk_pct": 6.15,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20297,10 +20262,10 @@
           "name": "\u0427\u0435\u0440\u0435\u043f\u0430\u0445\u0438 4h (\u043f\u0440\u043e\u0431\u043e\u0439 40)",
           "tf": "4h",
           "side": "LONG",
-          "entry": 277.21,
-          "sl": 270.54,
+          "entry": 278.21,
+          "sl": 271.46,
           "tp": null,
-          "risk_pct": 2.4,
+          "risk_pct": 2.43,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20309,10 +20274,10 @@
           "name": "\u0427\u0435\u0440\u0435\u043f\u0430\u0445\u0438 2h (\u043f\u0440\u043e\u0431\u043e\u0439 55)",
           "tf": "2h",
           "side": "LONG",
-          "entry": 277.21,
-          "sl": 272.65,
+          "entry": 278.21,
+          "sl": 273.57,
           "tp": null,
-          "risk_pct": 1.64,
+          "risk_pct": 1.67,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20321,10 +20286,10 @@
           "name": "\u041f\u0440\u043e\u0431\u043e\u0439 \u043a\u0430\u043d\u0430\u043b\u0430 2h",
           "tf": "2h",
           "side": "LONG",
-          "entry": 277.21,
-          "sl": 265.0,
-          "tp": 301.62,
-          "risk_pct": 4.4,
+          "entry": 278.21,
+          "sl": 265.04,
+          "tp": 304.55,
+          "risk_pct": 4.73,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20333,10 +20298,10 @@
           "name": "\u0427\u0435\u0440\u0435\u043f\u0430\u0445\u0438 2h (\u043f\u0440\u043e\u0431\u043e\u0439 55)",
           "tf": "2h",
           "side": "LONG",
-          "entry": 5.019,
-          "sl": 4.8368,
+          "entry": 4.995,
+          "sl": 4.8128,
           "tp": null,
-          "risk_pct": 3.63,
+          "risk_pct": 3.65,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20345,10 +20310,22 @@
           "name": "\u0427\u0435\u0440\u0435\u043f\u0430\u0445\u0438 4h (\u043f\u0440\u043e\u0431\u043e\u0439 40)",
           "tf": "4h",
           "side": "LONG",
-          "entry": 49.64,
-          "sl": 46.8904,
+          "entry": 49.94,
+          "sl": 47.1904,
           "tp": null,
-          "risk_pct": 5.54,
+          "risk_pct": 5.51,
+          "bar": "1970-01-01 00:29"
+        },
+        {
+          "symbol": "TQQQUSDT",
+          "strat": "donch",
+          "name": "Donchian 4h",
+          "tf": "4h",
+          "side": "LONG",
+          "entry": 49.94,
+          "sl": 45.18,
+          "tp": 64.22,
+          "risk_pct": 9.53,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20357,10 +20334,10 @@
           "name": "\u0427\u0435\u0440\u0435\u043f\u0430\u0445\u0438 2h (\u043f\u0440\u043e\u0431\u043e\u0439 55)",
           "tf": "2h",
           "side": "LONG",
-          "entry": 49.64,
-          "sl": 47.7093,
+          "entry": 49.94,
+          "sl": 48.0093,
           "tp": null,
-          "risk_pct": 3.89,
+          "risk_pct": 3.87,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20369,10 +20346,10 @@
           "name": "\u041f\u0440\u043e\u0431\u043e\u0439 \u043a\u0430\u043d\u0430\u043b\u0430 2h",
           "tf": "2h",
           "side": "LONG",
-          "entry": 49.64,
-          "sl": 45.3278,
-          "tp": 58.2644,
-          "risk_pct": 8.69,
+          "entry": 49.94,
+          "sl": 45.3396,
+          "tp": 59.1408,
+          "risk_pct": 9.21,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20381,10 +20358,10 @@
           "name": "\u0427\u0435\u0440\u0435\u043f\u0430\u0445\u0438 4h (\u043f\u0440\u043e\u0431\u043e\u0439 40)",
           "tf": "4h",
           "side": "LONG",
-          "entry": 0.2287,
-          "sl": 0.211643,
+          "entry": 0.2255,
+          "sl": 0.208415,
           "tp": null,
-          "risk_pct": 7.46,
+          "risk_pct": 7.58,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20393,10 +20370,10 @@
           "name": "\u0427\u0435\u0440\u0435\u043f\u0430\u0445\u0438 2h (\u043f\u0440\u043e\u0431\u043e\u0439 55)",
           "tf": "2h",
           "side": "LONG",
-          "entry": 0.2289,
-          "sl": 0.215846,
+          "entry": 0.2255,
+          "sl": 0.212417,
           "tp": null,
-          "risk_pct": 5.7,
+          "risk_pct": 5.8,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20405,10 +20382,10 @@
           "name": "\u0427\u0435\u0440\u0435\u043f\u0430\u0445\u0438 4h (\u043f\u0440\u043e\u0431\u043e\u0439 40)",
           "tf": "4h",
           "side": "LONG",
-          "entry": 57.24,
-          "sl": 54.6458,
+          "entry": 57.52,
+          "sl": 54.9258,
           "tp": null,
-          "risk_pct": 4.53,
+          "risk_pct": 4.51,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20417,10 +20394,10 @@
           "name": "\u0427\u0435\u0440\u0435\u043f\u0430\u0445\u0438 2h (\u043f\u0440\u043e\u0431\u043e\u0439 55)",
           "tf": "2h",
           "side": "LONG",
-          "entry": 57.24,
-          "sl": 55.2741,
+          "entry": 57.52,
+          "sl": 55.5541,
           "tp": null,
-          "risk_pct": 3.43,
+          "risk_pct": 3.42,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20429,10 +20406,10 @@
           "name": "\u041f\u0440\u043e\u0431\u043e\u0439 \u043a\u0430\u043d\u0430\u043b\u0430 2h",
           "tf": "2h",
           "side": "LONG",
-          "entry": 57.24,
-          "sl": 53.1336,
-          "tp": 65.4528,
-          "risk_pct": 7.17,
+          "entry": 57.52,
+          "sl": 53.1446,
+          "tp": 66.2707,
+          "risk_pct": 7.61,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20441,10 +20418,10 @@
           "name": "\u041f\u0440\u043e\u0431\u043e\u0439 \u043a\u0430\u043d\u0430\u043b\u0430 2h",
           "tf": "2h",
           "side": "LONG",
-          "entry": 711.36,
-          "sl": 695.59,
-          "tp": 742.89,
-          "risk_pct": 2.22,
+          "entry": 712.1,
+          "sl": 695.62,
+          "tp": 745.06,
+          "risk_pct": 2.31,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20453,10 +20430,10 @@
           "name": "\u0427\u0435\u0440\u0435\u043f\u0430\u0445\u0438 4h (\u043f\u0440\u043e\u0431\u043e\u0439 40)",
           "tf": "4h",
           "side": "LONG",
-          "entry": 0.10539,
-          "sl": 0.099126,
+          "entry": 0.10434,
+          "sl": 0.098076,
           "tp": null,
-          "risk_pct": 5.94,
+          "risk_pct": 6.0,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20465,10 +20442,10 @@
           "name": "\u0427\u0435\u0440\u0435\u043f\u0430\u0445\u0438 2h (\u043f\u0440\u043e\u0431\u043e\u0439 55)",
           "tf": "2h",
           "side": "LONG",
-          "entry": 0.10539,
-          "sl": 0.100676,
+          "entry": 0.10434,
+          "sl": 0.099626,
           "tp": null,
-          "risk_pct": 4.47,
+          "risk_pct": 4.52,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20477,10 +20454,22 @@
           "name": "\u0427\u0435\u0440\u0435\u043f\u0430\u0445\u0438 4h (\u043f\u0440\u043e\u0431\u043e\u0439 40)",
           "tf": "4h",
           "side": "SHORT",
-          "entry": 0.007463,
-          "sl": 0.008991,
+          "entry": 0.007404,
+          "sl": 0.008932,
           "tp": null,
-          "risk_pct": 20.47,
+          "risk_pct": 20.63,
+          "bar": "1970-01-01 00:29"
+        },
+        {
+          "symbol": "BLESSUSDT",
+          "strat": "turtle_2h",
+          "name": "\u0427\u0435\u0440\u0435\u043f\u0430\u0445\u0438 2h (\u043f\u0440\u043e\u0431\u043e\u0439 55)",
+          "tf": "2h",
+          "side": "SHORT",
+          "entry": 0.007404,
+          "sl": 0.008288,
+          "tp": null,
+          "risk_pct": 11.94,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20489,10 +20478,10 @@
           "name": "\u041f\u0440\u043e\u0431\u043e\u0439 \u043a\u0430\u043d\u0430\u043b\u0430 2h",
           "tf": "2h",
           "side": "LONG",
-          "entry": 43.42,
-          "sl": 40.8483,
-          "tp": 48.5634,
-          "risk_pct": 5.92,
+          "entry": 44.1,
+          "sl": 40.8751,
+          "tp": 50.5498,
+          "risk_pct": 7.31,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20501,10 +20490,10 @@
           "name": "\u041f\u0440\u043e\u0431\u043e\u0439 \u043a\u0430\u043d\u0430\u043b\u0430 2h",
           "tf": "2h",
           "side": "LONG",
-          "entry": 0.5612,
-          "sl": 0.542505,
-          "tp": 0.598589,
-          "risk_pct": 3.33,
+          "entry": 0.5597,
+          "sl": 0.542446,
+          "tp": 0.594207,
+          "risk_pct": 3.08,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20513,10 +20502,10 @@
           "name": "\u0427\u0435\u0440\u0435\u043f\u0430\u0445\u0438 4h (\u043f\u0440\u043e\u0431\u043e\u0439 40)",
           "tf": "4h",
           "side": "LONG",
-          "entry": 212.26,
-          "sl": 200.77,
+          "entry": 215.34,
+          "sl": 203.79,
           "tp": null,
-          "risk_pct": 5.41,
+          "risk_pct": 5.36,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20525,10 +20514,10 @@
           "name": "Donchian 4h",
           "tf": "4h",
           "side": "LONG",
-          "entry": 212.26,
+          "entry": 215.34,
           "sl": 189.1,
-          "tp": 281.74,
-          "risk_pct": 10.91,
+          "tp": 294.06,
+          "risk_pct": 12.19,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20537,22 +20526,10 @@
           "name": "\u0427\u0435\u0440\u0435\u043f\u0430\u0445\u0438 2h (\u043f\u0440\u043e\u0431\u043e\u0439 55)",
           "tf": "2h",
           "side": "LONG",
-          "entry": 212.26,
-          "sl": 203.75,
+          "entry": 215.34,
+          "sl": 206.77,
           "tp": null,
-          "risk_pct": 4.01,
-          "bar": "1970-01-01 00:29"
-        },
-        {
-          "symbol": "HYPERUSDT",
-          "strat": "chan",
-          "name": "\u041f\u0440\u043e\u0431\u043e\u0439 \u043a\u0430\u043d\u0430\u043b\u0430 2h",
-          "tf": "2h",
-          "side": "LONG",
-          "entry": 0.032,
-          "sl": 0.030769,
-          "tp": 0.034462,
-          "risk_pct": 3.85,
+          "risk_pct": 3.98,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20561,10 +20538,10 @@
           "name": "\u0427\u0435\u0440\u0435\u043f\u0430\u0445\u0438 4h (\u043f\u0440\u043e\u0431\u043e\u0439 40)",
           "tf": "4h",
           "side": "LONG",
-          "entry": 0.2704,
-          "sl": 0.255758,
+          "entry": 0.2693,
+          "sl": 0.254658,
           "tp": null,
-          "risk_pct": 5.41,
+          "risk_pct": 5.44,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20573,34 +20550,10 @@
           "name": "\u0427\u0435\u0440\u0435\u043f\u0430\u0445\u0438 2h (\u043f\u0440\u043e\u0431\u043e\u0439 55)",
           "tf": "2h",
           "side": "LONG",
-          "entry": 0.2704,
-          "sl": 0.260838,
+          "entry": 0.2693,
+          "sl": 0.259738,
           "tp": null,
-          "risk_pct": 3.54,
-          "bar": "1970-01-01 00:29"
-        },
-        {
-          "symbol": "DOTUSDT",
-          "strat": "turtle_4h",
-          "name": "\u0427\u0435\u0440\u0435\u043f\u0430\u0445\u0438 4h (\u043f\u0440\u043e\u0431\u043e\u0439 40)",
-          "tf": "4h",
-          "side": "LONG",
-          "entry": 0.5789,
-          "sl": 0.547209,
-          "tp": null,
-          "risk_pct": 5.47,
-          "bar": "1970-01-01 00:29"
-        },
-        {
-          "symbol": "DOTUSDT",
-          "strat": "turtle_2h",
-          "name": "\u0427\u0435\u0440\u0435\u043f\u0430\u0445\u0438 2h (\u043f\u0440\u043e\u0431\u043e\u0439 55)",
-          "tf": "2h",
-          "side": "LONG",
-          "entry": 0.5789,
-          "sl": 0.555504,
-          "tp": null,
-          "risk_pct": 4.04,
+          "risk_pct": 3.55,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20609,10 +20562,10 @@
           "name": "\u041f\u0440\u043e\u0431\u043e\u0439 \u043a\u0430\u043d\u0430\u043b\u0430 2h",
           "tf": "2h",
           "side": "LONG",
-          "entry": 0.5789,
-          "sl": 0.550421,
-          "tp": 0.635858,
-          "risk_pct": 4.92,
+          "entry": 0.5739,
+          "sl": 0.550224,
+          "tp": 0.621253,
+          "risk_pct": 4.13,
           "bar": "1970-01-01 00:29"
         },
         {
@@ -20621,10 +20574,10 @@
           "name": "\u041f\u0440\u043e\u0431\u043e\u0439 \u043a\u0430\u043d\u0430\u043b\u0430 2h",
           "tf": "2h",
           "side": "LONG",
-          "entry": 0.04708,
-          "sl": 0.045099,
-          "tp": 0.051043,
-          "risk_pct": 4.21,
+          "entry": 0.04672,
+          "sl": 0.045084,
+          "tp": 0.049991,
+          "risk_pct": 3.5,
           "bar": "1970-01-01 00:29"
         }
       ],
