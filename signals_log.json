@@ -752,7 +752,10 @@
         "short": 10,
         "neutral": 21
       },
-      "outcome": null
+      "outcome": "loss",
+      "outcome_pct": -4.942,
+      "outcome_close": 4.969,
+      "outcome_candle": 1797508800000
     },
     {
       "id": "ARBUSDT|60|1797418800000|SHORT",
@@ -9362,13 +9365,13 @@
       "outcome_candle": 1796443200000
     }
   ],
-  "updated_at": "2026-12-17 14:51:54",
+  "updated_at": "2026-12-17 15:07:00",
   "stats": {
     "total": 500,
-    "pending": 47,
-    "checked": 453,
+    "pending": 46,
+    "checked": 454,
     "wins": 233,
-    "win_pct": 51.4,
+    "win_pct": 51.3,
     "by_symbol": {
       "TIAUSDT": {
         "total": 96,
@@ -9378,9 +9381,9 @@
       },
       "INJUSDT": {
         "total": 106,
-        "checked": 94,
+        "checked": 95,
         "wins": 48,
-        "win_pct": 51.1
+        "win_pct": 50.5
       },
       "ARBUSDT": {
         "total": 91,
