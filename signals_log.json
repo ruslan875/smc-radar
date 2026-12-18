@@ -3,6 +3,22 @@
   "check_candles": 24,
   "signals": [
     {
+      "id": "SOLUSDT|60|1797606000000|LONG",
+      "ts": 1797610380,
+      "candle": 1797606000000,
+      "symbol": "SOLUSDT",
+      "side": "LONG",
+      "entry": 56.3,
+      "tp": 57.785714285714285,
+      "sl": 55.40857142857143,
+      "votes": {
+        "long": 11,
+        "short": 4,
+        "neutral": 19
+      },
+      "outcome": null
+    },
+    {
       "id": "TIAUSDT|60|1797602400000|LONG",
       "ts": 1797606641,
       "candle": 1797602400000,
@@ -9356,40 +9372,27 @@
       "outcome_pct": -1.207,
       "outcome_close": 1388.98,
       "outcome_candle": 1796536800000
-    },
-    {
-      "id": "TIAUSDT|60|1796446800000|LONG",
-      "ts": 1796450483,
-      "candle": 1796446800000,
-      "symbol": "TIAUSDT",
-      "side": "LONG",
-      "entry": 0.2357,
-      "tp": 0.26659285714285713,
-      "sl": 0.2171642857142857,
-      "votes": {
-        "long": 10,
-        "short": 3,
-        "neutral": 21
-      },
-      "outcome": "win",
-      "outcome_pct": 0.382,
-      "outcome_close": 0.2366,
-      "outcome_candle": 1796533200000
     }
   ],
-  "updated_at": "2026-12-18 18:57:26",
+  "updated_at": "2026-12-18 19:13:30",
   "stats": {
     "total": 500,
-    "pending": 42,
-    "checked": 458,
-    "wins": 252,
-    "win_pct": 55.0,
+    "pending": 43,
+    "checked": 457,
+    "wins": 251,
+    "win_pct": 54.9,
     "by_symbol": {
+      "SOLUSDT": {
+        "total": 101,
+        "checked": 94,
+        "wins": 60,
+        "win_pct": 63.8
+      },
       "TIAUSDT": {
-        "total": 91,
-        "checked": 84,
-        "wins": 48,
-        "win_pct": 57.1
+        "total": 90,
+        "checked": 83,
+        "wins": 47,
+        "win_pct": 56.6
       },
       "INJUSDT": {
         "total": 109,
@@ -9402,12 +9405,6 @@
         "checked": 84,
         "wins": 34,
         "win_pct": 40.5
-      },
-      "SOLUSDT": {
-        "total": 100,
-        "checked": 94,
-        "wins": 60,
-        "win_pct": 63.8
       },
       "ETHUSDT": {
         "total": 108,
