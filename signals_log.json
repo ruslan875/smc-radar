@@ -448,7 +448,10 @@
         "short": 9,
         "neutral": 23
       },
-      "outcome": null
+      "outcome": "win",
+      "outcome_pct": 1.655,
+      "outcome_close": 1535.98,
+      "outcome_candle": 1797782400000
     },
     {
       "id": "SOLUSDT|60|1797692400000|SHORT",
@@ -9419,13 +9422,13 @@
       "outcome_candle": 1796706000000
     }
   ],
-  "updated_at": "2026-12-20 18:55:49",
+  "updated_at": "2026-12-20 19:10:48",
   "stats": {
     "total": 500,
-    "pending": 28,
-    "checked": 472,
-    "wins": 250,
-    "win_pct": 53.0,
+    "pending": 27,
+    "checked": 473,
+    "wins": 251,
+    "win_pct": 53.1,
     "by_symbol": {
       "INJUSDT": {
         "total": 102,
@@ -9441,9 +9444,9 @@
       },
       "ETHUSDT": {
         "total": 113,
-        "checked": 107,
-        "wins": 57,
-        "win_pct": 53.3
+        "checked": 108,
+        "wins": 58,
+        "win_pct": 53.7
       },
       "TIAUSDT": {
         "total": 87,
