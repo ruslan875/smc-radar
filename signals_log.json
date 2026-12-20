@@ -432,7 +432,10 @@
         "short": 12,
         "neutral": 20
       },
-      "outcome": null
+      "outcome": "win",
+      "outcome_pct": 1.148,
+      "outcome_close": 4.993,
+      "outcome_candle": 1797786000000
     },
     {
       "id": "ETHUSDT|60|1797696000000|SHORT",
@@ -9422,19 +9425,19 @@
       "outcome_candle": 1796706000000
     }
   ],
-  "updated_at": "2026-12-20 19:57:53",
+  "updated_at": "2026-12-20 20:13:02",
   "stats": {
     "total": 500,
-    "pending": 27,
-    "checked": 473,
-    "wins": 251,
-    "win_pct": 53.1,
+    "pending": 26,
+    "checked": 474,
+    "wins": 252,
+    "win_pct": 53.2,
     "by_symbol": {
       "INJUSDT": {
         "total": 102,
-        "checked": 94,
-        "wins": 52,
-        "win_pct": 55.3
+        "checked": 95,
+        "wins": 53,
+        "win_pct": 55.8
       },
       "SOLUSDT": {
         "total": 100,
