@@ -3,6 +3,22 @@
   "check_candles": 24,
   "signals": [
     {
+      "id": "ARBUSDT|60|1797919200000|LONG",
+      "ts": 1797922846,
+      "candle": 1797919200000,
+      "symbol": "ARBUSDT",
+      "side": "LONG",
+      "entry": 0.10121,
+      "tp": 0.10403499999999999,
+      "sl": 0.09951499999999999,
+      "votes": {
+        "long": 11,
+        "short": 5,
+        "neutral": 18
+      },
+      "outcome": null
+    },
+    {
       "id": "INJUSDT|60|1797915600000|SHORT",
       "ts": 1797919234,
       "candle": 1797915600000,
@@ -9344,35 +9360,22 @@
       "outcome_pct": 7.092,
       "outcome_close": 57.9,
       "outcome_candle": 1796943600000
-    },
-    {
-      "id": "ETHUSDT|60|1796857200000|SHORT",
-      "ts": 1796861647,
-      "candle": 1796857200000,
-      "symbol": "ETHUSDT",
-      "side": "SHORT",
-      "entry": 1509.36,
-      "tp": 1443.8707142857143,
-      "sl": 1548.6535714285712,
-      "votes": {
-        "long": 2,
-        "short": 8,
-        "neutral": 24
-      },
-      "outcome": "win",
-      "outcome_pct": 4.243,
-      "outcome_close": 1445.32,
-      "outcome_candle": 1796943600000
     }
   ],
-  "updated_at": "2026-12-22 09:45:58",
+  "updated_at": "2026-12-22 10:01:01",
   "stats": {
     "total": 500,
-    "pending": 46,
-    "checked": 454,
-    "wins": 237,
-    "win_pct": 52.2,
+    "pending": 47,
+    "checked": 453,
+    "wins": 236,
+    "win_pct": 52.1,
     "by_symbol": {
+      "ARBUSDT": {
+        "total": 94,
+        "checked": 84,
+        "wins": 33,
+        "win_pct": 39.3
+      },
       "INJUSDT": {
         "total": 101,
         "checked": 94,
@@ -9386,22 +9389,16 @@
         "win_pct": 61.5
       },
       "ETHUSDT": {
-        "total": 114,
-        "checked": 105,
-        "wins": 52,
-        "win_pct": 49.5
+        "total": 113,
+        "checked": 104,
+        "wins": 51,
+        "win_pct": 49.0
       },
       "TIAUSDT": {
         "total": 91,
         "checked": 80,
         "wins": 40,
         "win_pct": 50.0
-      },
-      "ARBUSDT": {
-        "total": 93,
-        "checked": 84,
-        "wins": 33,
-        "win_pct": 39.3
       }
     }
   }
