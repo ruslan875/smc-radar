@@ -592,7 +592,10 @@
         "short": 3,
         "neutral": 19
       },
-      "outcome": null
+      "outcome": "win",
+      "outcome_pct": 2.437,
+      "outcome_close": 4.96,
+      "outcome_candle": 1798030800000
     },
     {
       "id": "ARBUSDT|60|1797940800000|LONG",
@@ -9392,19 +9395,19 @@
       "outcome_candle": 1797066000000
     }
   ],
-  "updated_at": "2026-12-23 16:15:12",
+  "updated_at": "2026-12-23 16:30:45",
   "stats": {
     "total": 500,
-    "pending": 37,
-    "checked": 463,
-    "wins": 250,
-    "win_pct": 54.0,
+    "pending": 36,
+    "checked": 464,
+    "wins": 251,
+    "win_pct": 54.1,
     "by_symbol": {
       "INJUSDT": {
         "total": 101,
-        "checked": 91,
-        "wins": 55,
-        "win_pct": 60.4
+        "checked": 92,
+        "wins": 56,
+        "win_pct": 60.9
       },
       "SOLUSDT": {
         "total": 97,
