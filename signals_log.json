@@ -672,7 +672,10 @@
         "short": 2,
         "neutral": 24
       },
-      "outcome": null
+      "outcome": "win",
+      "outcome_pct": 1.082,
+      "outcome_close": 0.2335,
+      "outcome_candle": 1797994800000
     },
     {
       "id": "TIAUSDT|60|1797904800000|LONG",
@@ -9377,13 +9380,13 @@
       "outcome_candle": 1797033600000
     }
   ],
-  "updated_at": "2026-12-23 05:47:02",
+  "updated_at": "2026-12-23 06:02:24",
   "stats": {
     "total": 500,
-    "pending": 42,
-    "checked": 458,
-    "wins": 241,
-    "win_pct": 52.6,
+    "pending": 41,
+    "checked": 459,
+    "wins": 242,
+    "win_pct": 52.7,
     "by_symbol": {
       "INJUSDT": {
         "total": 101,
@@ -9393,9 +9396,9 @@
       },
       "TIAUSDT": {
         "total": 94,
-        "checked": 84,
-        "wins": 41,
-        "win_pct": 48.8
+        "checked": 85,
+        "wins": 42,
+        "win_pct": 49.4
       },
       "SOLUSDT": {
         "total": 97,
