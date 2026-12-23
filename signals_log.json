@@ -608,7 +608,10 @@
         "short": 3,
         "neutral": 20
       },
-      "outcome": null
+      "outcome": "win",
+      "outcome_pct": 2.118,
+      "outcome_close": 0.2362,
+      "outcome_candle": 1798020000000
     },
     {
       "id": "ETHUSDT|60|1797933600000|LONG",
@@ -624,7 +627,10 @@
         "short": 3,
         "neutral": 19
       },
-      "outcome": null
+      "outcome": "win",
+      "outcome_pct": 2.775,
+      "outcome_close": 1519.17,
+      "outcome_candle": 1798020000000
     },
     {
       "id": "TIAUSDT|60|1797930000000|LONG",
@@ -9386,13 +9392,13 @@
       "outcome_candle": 1797066000000
     }
   ],
-  "updated_at": "2026-12-23 12:55:49",
+  "updated_at": "2026-12-23 13:11:09",
   "stats": {
     "total": 500,
-    "pending": 39,
-    "checked": 461,
-    "wins": 248,
-    "win_pct": 53.8,
+    "pending": 37,
+    "checked": 463,
+    "wins": 250,
+    "win_pct": 54.0,
     "by_symbol": {
       "INJUSDT": {
         "total": 100,
@@ -9408,9 +9414,9 @@
       },
       "TIAUSDT": {
         "total": 94,
-        "checked": 85,
-        "wins": 45,
-        "win_pct": 52.9
+        "checked": 86,
+        "wins": 46,
+        "win_pct": 53.5
       },
       "ARBUSDT": {
         "total": 94,
@@ -9420,9 +9426,9 @@
       },
       "ETHUSDT": {
         "total": 114,
-        "checked": 108,
-        "wins": 53,
-        "win_pct": 49.1
+        "checked": 109,
+        "wins": 54,
+        "win_pct": 49.5
       }
     }
   }
