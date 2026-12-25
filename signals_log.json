@@ -3,6 +3,22 @@
   "check_candles": 24,
   "signals": [
     {
+      "id": "INJUSDT|60|1798218000000|SHORT",
+      "ts": 1798222495,
+      "candle": 1798218000000,
+      "symbol": "INJUSDT",
+      "side": "SHORT",
+      "entry": 5.181,
+      "tp": 5.039571428571429,
+      "sl": 5.265857142857143,
+      "votes": {
+        "long": 2,
+        "short": 10,
+        "neutral": 22
+      },
+      "outcome": null
+    },
+    {
       "id": "TIAUSDT|60|1798210800000|SHORT",
       "ts": 1798214893,
       "candle": 1798210800000,
@@ -9464,46 +9480,27 @@
       "outcome_pct": -1.081,
       "outcome_close": 0.10097,
       "outcome_candle": 1797145200000
-    },
-    {
-      "id": "SOLUSDT|60|1797058800000|SHORT",
-      "ts": 1797062628,
-      "candle": 1797058800000,
-      "symbol": "SOLUSDT",
-      "side": "SHORT",
-      "entry": 57.83,
-      "tp": 56.66392857142857,
-      "sl": 58.52964285714286,
-      "votes": {
-        "long": 2,
-        "short": 12,
-        "neutral": 20
-      },
-      "outcome": "loss",
-      "outcome_pct": -0.086,
-      "outcome_close": 57.88,
-      "outcome_candle": 1797145200000
     }
   ],
-  "updated_at": "2026-12-25 20:59:11",
+  "updated_at": "2026-12-25 21:14:59",
   "stats": {
     "total": 500,
-    "pending": 6,
-    "checked": 494,
+    "pending": 7,
+    "checked": 493,
     "wins": 252,
-    "win_pct": 51.0,
+    "win_pct": 51.1,
     "by_symbol": {
+      "INJUSDT": {
+        "total": 98,
+        "checked": 96,
+        "wins": 57,
+        "win_pct": 59.4
+      },
       "TIAUSDT": {
         "total": 101,
         "checked": 99,
         "wins": 50,
         "win_pct": 50.5
-      },
-      "INJUSDT": {
-        "total": 97,
-        "checked": 96,
-        "wins": 57,
-        "win_pct": 59.4
       },
       "ETHUSDT": {
         "total": 112,
@@ -9512,10 +9509,10 @@
         "win_pct": 48.2
       },
       "SOLUSDT": {
-        "total": 99,
-        "checked": 98,
+        "total": 98,
+        "checked": 97,
         "wins": 55,
-        "win_pct": 56.1
+        "win_pct": 56.7
       },
       "ARBUSDT": {
         "total": 91,
