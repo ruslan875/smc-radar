@@ -3,6 +3,22 @@
   "check_candles": 24,
   "signals": [
     {
+      "id": "TIAUSDT|60|1798210800000|SHORT",
+      "ts": 1798214893,
+      "candle": 1798210800000,
+      "symbol": "TIAUSDT",
+      "side": "SHORT",
+      "entry": 0.2444,
+      "tp": 0.23707857142857144,
+      "sl": 0.24879285714285715,
+      "votes": {
+        "long": 1,
+        "short": 12,
+        "neutral": 21
+      },
+      "outcome": null
+    },
+    {
       "id": "INJUSDT|60|1798207200000|SHORT",
       "ts": 1798211084,
       "candle": 1798207200000,
@@ -9467,35 +9483,22 @@
       "outcome_pct": -0.086,
       "outcome_close": 57.88,
       "outcome_candle": 1797145200000
-    },
-    {
-      "id": "ETHUSDT|60|1797058800000|SHORT",
-      "ts": 1797062627,
-      "candle": 1797058800000,
-      "symbol": "ETHUSDT",
-      "side": "SHORT",
-      "entry": 1458.88,
-      "tp": 1437.4317857142858,
-      "sl": 1471.7489285714287,
-      "votes": {
-        "long": 1,
-        "short": 12,
-        "neutral": 21
-      },
-      "outcome": "loss",
-      "outcome_pct": -1.716,
-      "outcome_close": 1483.91,
-      "outcome_candle": 1797145200000
     }
   ],
-  "updated_at": "2026-12-25 18:52:21",
+  "updated_at": "2026-12-25 19:08:15",
   "stats": {
     "total": 500,
-    "pending": 5,
-    "checked": 495,
+    "pending": 6,
+    "checked": 494,
     "wins": 252,
-    "win_pct": 50.9,
+    "win_pct": 51.0,
     "by_symbol": {
+      "TIAUSDT": {
+        "total": 101,
+        "checked": 99,
+        "wins": 50,
+        "win_pct": 50.5
+      },
       "INJUSDT": {
         "total": 97,
         "checked": 96,
@@ -9503,16 +9506,10 @@
         "win_pct": 59.4
       },
       "ETHUSDT": {
-        "total": 113,
-        "checked": 111,
+        "total": 112,
+        "checked": 110,
         "wins": 53,
-        "win_pct": 47.7
-      },
-      "TIAUSDT": {
-        "total": 100,
-        "checked": 99,
-        "wins": 50,
-        "win_pct": 50.5
+        "win_pct": 48.2
       },
       "SOLUSDT": {
         "total": 99,
