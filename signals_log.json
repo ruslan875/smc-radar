@@ -480,7 +480,10 @@
         "short": 11,
         "neutral": 19
       },
-      "outcome": null
+      "outcome": "win",
+      "outcome_pct": 0.695,
+      "outcome_close": 0.2429,
+      "outcome_candle": 1798315200000
     },
     {
       "id": "INJUSDT|60|1798228800000|SHORT",
@@ -496,7 +499,10 @@
         "short": 10,
         "neutral": 20
       },
-      "outcome": null
+      "outcome": "loss",
+      "outcome_pct": -0.097,
+      "outcome_close": 5.164,
+      "outcome_candle": 1798315200000
     },
     {
       "id": "ARBUSDT|60|1798221600000|LONG",
@@ -9410,12 +9416,12 @@
       "outcome_candle": 1797217200000
     }
   ],
-  "updated_at": "2026-12-26 22:52:28",
+  "updated_at": "2026-12-26 23:07:27",
   "stats": {
     "total": 500,
-    "pending": 31,
-    "checked": 469,
-    "wins": 247,
+    "pending": 29,
+    "checked": 471,
+    "wins": 248,
     "win_pct": 52.7,
     "by_symbol": {
       "ETHUSDT": {
@@ -9426,15 +9432,15 @@
       },
       "TIAUSDT": {
         "total": 103,
-        "checked": 95,
-        "wins": 48,
-        "win_pct": 50.5
+        "checked": 96,
+        "wins": 49,
+        "win_pct": 51.0
       },
       "INJUSDT": {
         "total": 98,
-        "checked": 93,
+        "checked": 94,
         "wins": 59,
-        "win_pct": 63.4
+        "win_pct": 62.8
       },
       "SOLUSDT": {
         "total": 97,
