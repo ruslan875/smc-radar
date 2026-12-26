@@ -3,6 +3,22 @@
   "check_candles": 24,
   "signals": [
     {
+      "id": "ARBUSDT|60|1798250400000|SHORT",
+      "ts": 1798254811,
+      "candle": 1798250400000,
+      "symbol": "ARBUSDT",
+      "side": "SHORT",
+      "entry": 0.10773,
+      "tp": 0.10441928571428571,
+      "sl": 0.10971642857142858,
+      "votes": {
+        "long": 3,
+        "short": 9,
+        "neutral": 22
+      },
+      "outcome": null
+    },
+    {
       "id": "SOLUSDT|60|1798243200000|SHORT",
       "ts": 1798247153,
       "candle": 1798243200000,
@@ -9440,35 +9456,22 @@
       "outcome_pct": 0.793,
       "outcome_close": 57.52,
       "outcome_candle": 1797159600000
-    },
-    {
-      "id": "ETHUSDT|60|1797073200000|SHORT",
-      "ts": 1797077572,
-      "candle": 1797073200000,
-      "symbol": "ETHUSDT",
-      "side": "SHORT",
-      "entry": 1463.27,
-      "tp": 1444.837857142857,
-      "sl": 1474.3292857142858,
-      "votes": {
-        "long": 2,
-        "short": 10,
-        "neutral": 22
-      },
-      "outcome": "loss",
-      "outcome_pct": -0.656,
-      "outcome_close": 1472.87,
-      "outcome_candle": 1797159600000
     }
   ],
-  "updated_at": "2026-12-26 05:57:38",
+  "updated_at": "2026-12-26 06:13:38",
   "stats": {
     "total": 500,
-    "pending": 14,
-    "checked": 486,
+    "pending": 15,
+    "checked": 485,
     "wins": 251,
-    "win_pct": 51.6,
+    "win_pct": 51.8,
     "by_symbol": {
+      "ARBUSDT": {
+        "total": 92,
+        "checked": 89,
+        "wins": 37,
+        "win_pct": 41.6
+      },
       "SOLUSDT": {
         "total": 97,
         "checked": 95,
@@ -9481,17 +9484,11 @@
         "wins": 57,
         "win_pct": 59.4
       },
-      "ARBUSDT": {
-        "total": 91,
-        "checked": 89,
-        "wins": 37,
-        "win_pct": 41.6
-      },
       "ETHUSDT": {
-        "total": 111,
-        "checked": 108,
+        "total": 110,
+        "checked": 107,
         "wins": 53,
-        "win_pct": 49.1
+        "win_pct": 49.5
       },
       "TIAUSDT": {
         "total": 101,
