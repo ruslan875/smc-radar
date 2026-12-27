@@ -3,6 +3,22 @@
   "check_candles": 24,
   "signals": [
     {
+      "id": "TIAUSDT|60|1798398000000|LONG",
+      "ts": 1798401791,
+      "candle": 1798398000000,
+      "symbol": "TIAUSDT",
+      "side": "LONG",
+      "entry": 0.2425,
+      "tp": 0.24951785714285712,
+      "sl": 0.2382892857142857,
+      "votes": {
+        "long": 9,
+        "short": 3,
+        "neutral": 22
+      },
+      "outcome": null
+    },
+    {
       "id": "INJUSDT|60|1798390800000|LONG",
       "ts": 1798395352,
       "candle": 1798390800000,
@@ -9386,35 +9402,22 @@
       "outcome_pct": -5.949,
       "outcome_close": 1387.35,
       "outcome_candle": 1797292800000
-    },
-    {
-      "id": "SOLUSDT|60|1797202800000|SHORT",
-      "ts": 1797207274,
-      "candle": 1797202800000,
-      "symbol": "SOLUSDT",
-      "side": "SHORT",
-      "entry": 57.43,
-      "tp": 56.285357142857144,
-      "sl": 58.11678571428571,
-      "votes": {
-        "long": 3,
-        "short": 9,
-        "neutral": 22
-      },
-      "outcome": "win",
-      "outcome_pct": 3.813,
-      "outcome_close": 55.24,
-      "outcome_candle": 1797289200000
     }
   ],
-  "updated_at": "2026-12-27 22:49:59",
+  "updated_at": "2026-12-27 23:03:21",
   "stats": {
     "total": 500,
-    "pending": 32,
-    "checked": 468,
-    "wins": 252,
-    "win_pct": 53.8,
+    "pending": 33,
+    "checked": 467,
+    "wins": 251,
+    "win_pct": 53.7,
     "by_symbol": {
+      "TIAUSDT": {
+        "total": 101,
+        "checked": 95,
+        "wins": 48,
+        "win_pct": 50.5
+      },
       "INJUSDT": {
         "total": 102,
         "checked": 94,
@@ -9428,22 +9431,16 @@
         "win_pct": 42.5
       },
       "SOLUSDT": {
-        "total": 95,
-        "checked": 90,
-        "wins": 53,
-        "win_pct": 58.9
+        "total": 94,
+        "checked": 89,
+        "wins": 52,
+        "win_pct": 58.4
       },
       "ETHUSDT": {
         "total": 108,
         "checked": 102,
         "wins": 53,
         "win_pct": 52.0
-      },
-      "TIAUSDT": {
-        "total": 100,
-        "checked": 95,
-        "wins": 48,
-        "win_pct": 50.5
       }
     }
   }
