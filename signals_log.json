@@ -3,6 +3,22 @@
   "check_candles": 24,
   "signals": [
     {
+      "id": "ETHUSDT|60|1798686000000|SHORT",
+      "ts": 1798690093,
+      "candle": 1798686000000,
+      "symbol": "ETHUSDT",
+      "side": "SHORT",
+      "entry": 1644.75,
+      "tp": 1591.7910714285715,
+      "sl": 1676.525357142857,
+      "votes": {
+        "long": 5,
+        "short": 12,
+        "neutral": 17
+      },
+      "outcome": null
+    },
+    {
       "id": "TIAUSDT|60|1798678800000|SHORT",
       "ts": 1798682693,
       "candle": 1798678800000,
@@ -640,7 +656,10 @@
         "short": 4,
         "neutral": 20
       },
-      "outcome": null
+      "outcome": "win",
+      "outcome_pct": 5.753,
+      "outcome_close": 5.257,
+      "outcome_candle": 1798689600000
     },
     {
       "id": "INJUSDT|60|1798599600000|SHORT",
@@ -9362,28 +9381,9 @@
       "outcome_pct": -1.977,
       "outcome_close": 1430.1,
       "outcome_candle": 1797580800000
-    },
-    {
-      "id": "INJUSDT|60|1797490800000|SHORT",
-      "ts": 1797494676,
-      "candle": 1797490800000,
-      "symbol": "INJUSDT",
-      "side": "SHORT",
-      "entry": 4.886,
-      "tp": 4.731892857142857,
-      "sl": 4.978464285714286,
-      "votes": {
-        "long": 4,
-        "short": 12,
-        "neutral": 18
-      },
-      "outcome": "win",
-      "outcome_pct": 2.129,
-      "outcome_close": 4.782,
-      "outcome_candle": 1797577200000
     }
   ],
-  "updated_at": "2026-12-31 06:53:14",
+  "updated_at": "2026-12-31 07:08:42",
   "stats": {
     "total": 500,
     "pending": 40,
@@ -9391,6 +9391,12 @@
     "wins": 247,
     "win_pct": 53.7,
     "by_symbol": {
+      "ETHUSDT": {
+        "total": 100,
+        "checked": 91,
+        "wins": 52,
+        "win_pct": 57.1
+      },
       "TIAUSDT": {
         "total": 102,
         "checked": 94,
@@ -9398,7 +9404,7 @@
         "win_pct": 45.7
       },
       "INJUSDT": {
-        "total": 99,
+        "total": 98,
         "checked": 93,
         "wins": 59,
         "win_pct": 63.4
@@ -9408,12 +9414,6 @@
         "checked": 91,
         "wins": 39,
         "win_pct": 42.9
-      },
-      "ETHUSDT": {
-        "total": 99,
-        "checked": 91,
-        "wins": 52,
-        "win_pct": 57.1
       },
       "SOLUSDT": {
         "total": 100,
