@@ -3,6 +3,22 @@
   "check_candles": 24,
   "signals": [
     {
+      "id": "ETHUSDT|60|1798797600000|SHORT",
+      "ts": 1798801919,
+      "candle": 1798797600000,
+      "symbol": "ETHUSDT",
+      "side": "SHORT",
+      "entry": 1618.75,
+      "tp": 1593.5375000000001,
+      "sl": 1633.8775,
+      "votes": {
+        "long": 4,
+        "short": 10,
+        "neutral": 20
+      },
+      "outcome": null
+    },
+    {
       "id": "ARBUSDT|60|1798794000000|LONG",
       "ts": 1798798226,
       "candle": 1798794000000,
@@ -9395,35 +9411,22 @@
       "outcome_pct": 6.088,
       "outcome_close": 0.11066,
       "outcome_candle": 1797681600000
-    },
-    {
-      "id": "ETHUSDT|60|1797595200000|SHORT",
-      "ts": 1797599248,
-      "candle": 1797595200000,
-      "symbol": "ETHUSDT",
-      "side": "SHORT",
-      "entry": 1430.77,
-      "tp": 1388.4914285714285,
-      "sl": 1456.1371428571429,
-      "votes": {
-        "long": 3,
-        "short": 10,
-        "neutral": 21
-      },
-      "outcome": "loss",
-      "outcome_pct": -9.175,
-      "outcome_close": 1562.04,
-      "outcome_candle": 1797681600000
     }
   ],
-  "updated_at": "2027-01-01 13:56:54",
+  "updated_at": "2027-01-01 14:12:23",
   "stats": {
     "total": 500,
-    "pending": 29,
-    "checked": 471,
+    "pending": 30,
+    "checked": 470,
     "wins": 258,
-    "win_pct": 54.8,
+    "win_pct": 54.9,
     "by_symbol": {
+      "ETHUSDT": {
+        "total": 96,
+        "checked": 91,
+        "wins": 58,
+        "win_pct": 63.7
+      },
       "ARBUSDT": {
         "total": 101,
         "checked": 96,
@@ -9441,12 +9444,6 @@
         "checked": 91,
         "wins": 54,
         "win_pct": 59.3
-      },
-      "ETHUSDT": {
-        "total": 96,
-        "checked": 92,
-        "wins": 58,
-        "win_pct": 63.0
       },
       "SOLUSDT": {
         "total": 95,
