@@ -3,6 +3,22 @@
   "check_candles": 24,
   "signals": [
     {
+      "id": "TIAUSDT|60|1798786800000|SHORT",
+      "ts": 1798790848,
+      "candle": 1798786800000,
+      "symbol": "TIAUSDT",
+      "side": "SHORT",
+      "entry": 0.2541,
+      "tp": 0.24611785714285714,
+      "sl": 0.2588892857142857,
+      "votes": {
+        "long": 4,
+        "short": 12,
+        "neutral": 18
+      },
+      "outcome": null
+    },
+    {
       "id": "INJUSDT|60|1798783200000|LONG",
       "ts": 1798787160,
       "candle": 1798783200000,
@@ -544,7 +560,10 @@
         "short": 10,
         "neutral": 20
       },
-      "outcome": null
+      "outcome": "loss",
+      "outcome_pct": -0.553,
+      "outcome_close": 0.2546,
+      "outcome_candle": 1798790400000
     },
     {
       "id": "INJUSDT|60|1798704000000|SHORT",
@@ -560,7 +579,10 @@
         "short": 10,
         "neutral": 21
       },
-      "outcome": null
+      "outcome": "win",
+      "outcome_pct": 4.814,
+      "outcome_close": 5.003,
+      "outcome_candle": 1798790400000
     },
     {
       "id": "ARBUSDT|60|1798704000000|SHORT",
@@ -576,7 +598,10 @@
         "short": 9,
         "neutral": 23
       },
-      "outcome": null
+      "outcome": "win",
+      "outcome_pct": 5.112,
+      "outcome_close": 0.09448,
+      "outcome_candle": 1798790400000
     },
     {
       "id": "ETHUSDT|60|1798704000000|SHORT",
@@ -592,7 +617,10 @@
         "short": 9,
         "neutral": 22
       },
-      "outcome": null
+      "outcome": "win",
+      "outcome_pct": 2.113,
+      "outcome_close": 1601.34,
+      "outcome_candle": 1798790400000
     },
     {
       "id": "TIAUSDT|60|1798700400000|SHORT",
@@ -9371,58 +9399,39 @@
       "outcome_pct": 8.684,
       "outcome_close": 60.2,
       "outcome_candle": 1797674400000
-    },
-    {
-      "id": "INJUSDT|60|1797584400000|LONG",
-      "ts": 1797588156,
-      "candle": 1797584400000,
-      "symbol": "INJUSDT",
-      "side": "LONG",
-      "entry": 4.721,
-      "tp": 4.886892857142857,
-      "sl": 4.621464285714286,
-      "votes": {
-        "long": 10,
-        "short": 4,
-        "neutral": 20
-      },
-      "outcome": "win",
-      "outcome_pct": 7.456,
-      "outcome_close": 5.073,
-      "outcome_candle": 1797670800000
     }
   ],
-  "updated_at": "2027-01-01 10:52:20",
+  "updated_at": "2027-01-01 11:07:41",
   "stats": {
     "total": 500,
-    "pending": 37,
-    "checked": 463,
-    "wins": 252,
-    "win_pct": 54.4,
+    "pending": 34,
+    "checked": 466,
+    "wins": 254,
+    "win_pct": 54.5,
     "by_symbol": {
+      "TIAUSDT": {
+        "total": 108,
+        "checked": 98,
+        "wins": 47,
+        "win_pct": 48.0
+      },
       "INJUSDT": {
-        "total": 101,
+        "total": 100,
         "checked": 90,
         "wins": 53,
         "win_pct": 58.9
       },
       "ETHUSDT": {
         "total": 96,
-        "checked": 90,
-        "wins": 56,
-        "win_pct": 62.2
-      },
-      "TIAUSDT": {
-        "total": 107,
-        "checked": 97,
-        "wins": 47,
-        "win_pct": 48.5
+        "checked": 91,
+        "wins": 57,
+        "win_pct": 62.6
       },
       "ARBUSDT": {
         "total": 100,
-        "checked": 94,
-        "wins": 45,
-        "win_pct": 47.9
+        "checked": 95,
+        "wins": 46,
+        "win_pct": 48.4
       },
       "SOLUSDT": {
         "total": 96,
