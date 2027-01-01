@@ -512,7 +512,10 @@
         "short": 5,
         "neutral": 17
       },
-      "outcome": null
+      "outcome": "win",
+      "outcome_pct": 2.882,
+      "outcome_close": 5.14,
+      "outcome_candle": 1798822800000
     },
     {
       "id": "ARBUSDT|60|1798736400000|LONG",
@@ -528,7 +531,10 @@
         "short": 4,
         "neutral": 19
       },
-      "outcome": null
+      "outcome": "win",
+      "outcome_pct": 1.817,
+      "outcome_close": 0.09583,
+      "outcome_candle": 1798822800000
     },
     {
       "id": "ARBUSDT|60|1798732800000|LONG",
@@ -9404,25 +9410,25 @@
       "outcome_candle": 1797699600000
     }
   ],
-  "updated_at": "2027-01-01 19:49:34",
+  "updated_at": "2027-01-01 20:04:45",
   "stats": {
     "total": 500,
-    "pending": 33,
-    "checked": 467,
-    "wins": 252,
-    "win_pct": 54.0,
+    "pending": 31,
+    "checked": 469,
+    "wins": 254,
+    "win_pct": 54.2,
     "by_symbol": {
       "INJUSDT": {
         "total": 98,
-        "checked": 90,
-        "wins": 53,
-        "win_pct": 58.9
+        "checked": 91,
+        "wins": 54,
+        "win_pct": 59.3
       },
       "ARBUSDT": {
         "total": 100,
-        "checked": 95,
-        "wins": 46,
-        "win_pct": 48.4
+        "checked": 96,
+        "wins": 47,
+        "win_pct": 49.0
       },
       "SOLUSDT": {
         "total": 96,
