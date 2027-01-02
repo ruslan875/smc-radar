@@ -3,6 +3,22 @@
   "check_candles": 24,
   "signals": [
     {
+      "id": "TIAUSDT|60|1798844400000|LONG",
+      "ts": 1798849082,
+      "candle": 1798844400000,
+      "symbol": "TIAUSDT",
+      "side": "LONG",
+      "entry": 0.242,
+      "tp": 0.25557142857142856,
+      "sl": 0.23385714285714285,
+      "votes": {
+        "long": 10,
+        "short": 4,
+        "neutral": 20
+      },
+      "outcome": null
+    },
+    {
       "id": "ARBUSDT|60|1798844400000|LONG",
       "ts": 1798848150,
       "candle": 1798844400000,
@@ -9398,40 +9414,27 @@
       "outcome_pct": -6.751,
       "outcome_close": 5.202,
       "outcome_candle": 1797717600000
-    },
-    {
-      "id": "ARBUSDT|60|1797631200000|SHORT",
-      "ts": 1797635174,
-      "candle": 1797631200000,
-      "symbol": "ARBUSDT",
-      "side": "SHORT",
-      "entry": 0.10878,
-      "tp": 0.10472107142857143,
-      "sl": 0.11121535714285716,
-      "votes": {
-        "long": 2,
-        "short": 10,
-        "neutral": 22
-      },
-      "outcome": "loss",
-      "outcome_pct": -0.745,
-      "outcome_close": 0.10959,
-      "outcome_candle": 1797717600000
     }
   ],
-  "updated_at": "2027-01-02 03:02:44",
+  "updated_at": "2027-01-02 03:18:12",
   "stats": {
     "total": 500,
-    "pending": 28,
-    "checked": 472,
+    "pending": 29,
+    "checked": 471,
     "wins": 263,
-    "win_pct": 55.7,
+    "win_pct": 55.8,
     "by_symbol": {
+      "TIAUSDT": {
+        "total": 110,
+        "checked": 103,
+        "wins": 49,
+        "win_pct": 47.6
+      },
       "ARBUSDT": {
-        "total": 99,
-        "checked": 96,
+        "total": 98,
+        "checked": 95,
         "wins": 48,
-        "win_pct": 50.0
+        "win_pct": 50.5
       },
       "SOLUSDT": {
         "total": 96,
@@ -9450,12 +9453,6 @@
         "checked": 88,
         "wins": 59,
         "win_pct": 67.0
-      },
-      "TIAUSDT": {
-        "total": 109,
-        "checked": 103,
-        "wins": 49,
-        "win_pct": 47.6
       }
     }
   }
